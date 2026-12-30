@@ -1,0 +1,90 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "घर में मान नहीं रहा, क्या चले जाएँ?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "First refrain: थक गया मन, कान्हा, छाँव देना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "Verse 1: घर में ही अपने हो गया मेहमाँ",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns, one more instrument",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "Verse 2: रथ की लगामें हाथ सँभाले",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "विदुर ने अपना धनुष द्वार पर क्यों रख दिया?",
+   "opens": [
+    "story"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Verse 3 with story pictures: धनुष को रखकर चल दिया था जो, उसने ही पाया फिर से वो आसमाँ",
+   "opens": [],
+   "closes": [
+    "story"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "What small step can I take today? साँस ये आए, साँस ये जाए",
+   "opens": [
+    "step"
+   ],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "Refrain changes: छाँव मिली है, कान्हा, मन ये ठहरा. Then a calm chant",
+   "opens": [],
+   "closes": [
+    "step",
+    "main"
+   ]
+  }
+ ]
+}

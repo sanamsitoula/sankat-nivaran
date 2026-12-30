@@ -1,0 +1,90 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "शादी में बराबरी नहीं लगती?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "First refrain: हूँ अकेला, कान्हा, पास आना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "Verse 1: दोनों ही थकते, दोनों ही आते",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns, one more instrument",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "Verse 2: रथ की लगामें हाथ सँभाले",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "सत्यभामा ने द्रौपदी से कौन सा मंत्र पूछा?",
+   "opens": [
+    "story"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Verse 3 with story pictures: मंत्र नहीं है, बात है सीधी, साथ उठाते, साथ निभाते",
+   "opens": [],
+   "closes": [
+    "story"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "What small step can I take today? आज मैं पहले बात करूँगा",
+   "opens": [
+    "step"
+   ],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "Refrain changes: अब अकेला मैं नहीं, कान्हा. Then a calm chant",
+   "opens": [],
+   "closes": [
+    "step",
+    "main"
+   ]
+  }
+ ]
+}

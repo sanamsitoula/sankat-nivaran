@@ -1,0 +1,381 @@
+# Sankat Nivaran
+
+> Hindi devotional project: 365 everyday problems, each with a suggested mantra, a story and its source. No result is promised.
+
+- [365 topics: the full plan](https://sanamsitoula.github.io/sankat-nivaran/plan/): The full plan: every problem, mantra, story and source, and the topics to make next.
+- [References](https://sanamsitoula.github.io/sankat-nivaran/references/): Sources for the first seven topics, with links and what is still not confirmed.
+- [SEO guide](https://sanamsitoula.github.io/sankat-nivaran/seo-guide/): Title, tag, description and thumbnail rules used for every video.
+- [Brand guidelines](https://sanamsitoula.github.io/sankat-nivaran/brand/): Colours, voice, logo, pictures and care rules of Sankat Nivaran.
+- [Production standard](https://sanamsitoula.github.io/sankat-nivaran/production/): What every video must have before it is made and published.
+- [Sanskrit pronunciation](https://sanamsitoula.github.io/sankat-nivaran/pronunciation/): How to speak and sing the Sanskrit lines clearly.
+- [Sanskrit quality check](https://sanamsitoula.github.io/sankat-nivaran/quality-check/): Checks to make after a song is downloaded.
+- [Channel setup](https://sanamsitoula.github.io/sankat-nivaran/channel-setup/): Channel name, description, keywords and playlists.
+- [Competitor study](https://sanamsitoula.github.io/sankat-nivaran/competitors/): What similar devotional channels do, and what we use or leave out.
+
+## Topics
+
+- [अकेलापन महसूस हो रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/01-gajendra/): गजेंद्र और नारायण
+- [रात में डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/02-prahlada/): प्रह्लाद और नरसिंह
+- [काम बार-बार अटक जाता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/03-ekadanta/): एकदंत गणेश
+- [घर में कोई बीमार है, और मन डरता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/04-markandeya/): मार्कण्डेय और शिव
+- [हिम्मत टूट गई है?](https://sanamsitoula.github.io/sankat-nivaran/topics/05-hanuman/): हनुमान की भूली शक्ति
+- [रात को मन शांत नहीं होता?](https://sanamsitoula.github.io/sankat-nivaran/topics/06-krishna/): अर्जुन का सवाल, कृष्ण का उत्तर
+- [अच्छे लोगों के साथ बुरा क्यों होता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/07-draupadi/): द्रौपदी का सवाल और कुंती की प्रार्थना
+- [अपने ही घर में अपमान हुआ?](https://sanamsitoula.github.io/sankat-nivaran/topics/008-dhruva-stepmother/): ध्रुव और पिता की गोद
+- [रास्ते में हर कोई रोकता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/009-hanuman-surasa/): हनुमान और सुरसा
+- [ताक़त का घमंड टूट गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/010-bhima-hanuman-tail/): भीम और हनुमान की पूँछ
+- [कोई बड़ा होकर रास्ता रोके?](https://sanamsitoula.github.io/sankat-nivaran/topics/011-agastya-vindhya/): अगस्त्य और विंध्य पर्वत
+- [दूसरे के डर में साथ कौन दे?](https://sanamsitoula.github.io/sankat-nivaran/topics/012-baka-demon/): भीम और एकचक्रा नगरी
+- [घर में ही ख़तरा लगे?](https://sanamsitoula.github.io/sankat-nivaran/topics/013-lac-house/): लाख का घर और विदुर
+- [अनजाना डर हर समय साथ चले?](https://sanamsitoula.github.io/sankat-nivaran/topics/014-narayana-kavacha/): इंद्र और नारायण कवच
+- [मेरा दुख किसी के काम आएगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/015-vritra-bone/): दधीचि का दान
+- [थकान उतरती ही नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/016-muchukunda-sleep/): मुचुकुंद की लंबी नींद
+- [किसी की कड़वी बातें ज़हर लगें?](https://sanamsitoula.github.io/sankat-nivaran/topics/017-kaliya-dance/): कालिय और यमुना
+- [जो अच्छा दिखा, वही धोखा निकला?](https://sanamsitoula.github.io/sankat-nivaran/topics/018-aghasura/): अघासुर का मुँह
+- [चारों ओर संकट ही दिखे?](https://sanamsitoula.github.io/sankat-nivaran/topics/019-forest-fire/): वन की आग
+- [एक मुश्किल ख़त्म हो, दस और आएँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/020-raktabija/): काली और रक्तबीज
+- [बिना ग़लती के किसी ने अपमान किया?](https://sanamsitoula.github.io/sankat-nivaran/topics/021-bhrigu-kick/): भृगु और विष्णु
+- [मदद की, और वही उल्टा पड़ गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/022-vrikasura/): शिव और वृकासुर
+- [एक ग़लती की बड़ी सज़ा मिली?](https://sanamsitoula.github.io/sankat-nivaran/topics/023-jaya-vijaya/): जय और विजय
+- [किसी के गुस्से से डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/024-ambarisha/): अंबरीष और दुर्वासा
+- [अनजाने में किसी का नुकसान हो गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/025-nriga-lizard/): राजा नृग और एक गाय
+- [घमंड में रिश्ते बिगड़ गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/026-yamalarjuna/): दो पेड़ जो कभी राजकुमार थे
+- [ज़िंदगी भाग रही है, पर कहाँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/027-puranjana/): राजा पुरंजन और नौ द्वार
+- [बुरा समय कब बदलेगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/028-shani-dasharatha/): दशरथ और शनि
+- [अहंकार में बड़ी भूल हो गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/029-bhairava-kashi/): भैरव और काशी
+- [मज़ाक किसी को चुभ गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/030-chitraketu-pride/): चित्रकेतु और पार्वती
+- [इलाज लंबा चल रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/031-dhanvantari-pot/): धन्वंतरि और अमृत कलश
+- [आँखों के सामने अँधेरा छा जाए?](https://sanamsitoula.github.io/sankat-nivaran/topics/032-upamanyu-ashvins/): उपमन्यु और अश्विनीकुमार
+- [बीमार साथी की सेवा से थक गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/033-sukanya-chyavana/): सुकन्या और च्यवन
+- [दवा ढूँढते ढूँढते हार गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/034-sanjivani-mountain/): हनुमान और औषधि पर्वत
+- [शरीर दिन पर दिन कमज़ोर लगे?](https://sanamsitoula.github.io/sankat-nivaran/topics/035-soma-waning/): चंद्रमा क्यों घटता है
+- [मन की कड़वाहट भीतर ही रह जाती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/036-neelkanth/): नीलकंठ
+- [माँ के लिए कुछ भी कर जाएँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/037-garuda-amrita/): गरुड़ और माँ की आज़ादी
+- [लोग शरीर पर हँसते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/038-kubja/): कुब्जा और चंदन
+- [दर्द में रात कटती नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/039-bhishma-arrows/): भीष्म और बाणों की शय्या
+- [ख़ुद भूखे रहकर दूसरों को दें?](https://sanamsitoula.github.io/sankat-nivaran/topics/040-rantideva-water/): रंतिदेव और एक घूँट पानी
+- [किसी कमज़ोर को बचाना भारी पड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/041-shibi-dove/): राजा शिबि और कबूतर
+- [थककर हार मानने का मन करे?](https://sanamsitoula.github.io/sankat-nivaran/topics/042-aditya-hridaya/): राम और आदित्य हृदय
+- [हमने पूरी कोशिश की, फिर भी न बचा पाए?](https://sanamsitoula.github.io/sankat-nivaran/topics/043-jatayu-care/): जटायु की आख़िरी लड़ाई
+- [शरीर की कमी राह रोके?](https://sanamsitoula.github.io/sankat-nivaran/topics/044-ashtavakra/): अष्टावक्र और राजा जनक
+- [वचन दिया, अब निभ नहीं रहा?](https://sanamsitoula.github.io/sankat-nivaran/topics/045-harishchandra-varuna/): हरिश्चंद्र और वरुण का वचन
+- [उम्र बढ़ने का डर सताए?](https://sanamsitoula.github.io/sankat-nivaran/topics/046-yayati-old-age/): ययाति और उधार की जवानी
+- [अपने ही छोड़ गए, अब कौन निकाले?](https://sanamsitoula.github.io/sankat-nivaran/topics/047-trita-well/): त्रित और सूखा कुआँ
+- [लोग हमें बेकार समझते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/048-jada-bharata/): जड़ भरत और पालकी
+- [आराम करने पर अपराधबोध हो?](https://sanamsitoula.github.io/sankat-nivaran/topics/049-mainaka-rest/): मैनाक पर्वत का न्योता
+- [भूख प्यास में आशा टूट गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/050-swayamprabha/): स्वयंप्रभा की गुफा
+- [बच्चे को खोने का दुख?](https://sanamsitoula.github.io/sankat-nivaran/topics/051-devaki-six-sons/): देवकी के छह पुत्र
+- [आने वाले बच्चे की चिंता?](https://sanamsitoula.github.io/sankat-nivaran/topics/052-uttara-womb/): उत्तरा और गर्भ का बालक
+- [समय कम बचा हो, तो क्या करें?](https://sanamsitoula.github.io/sankat-nivaran/topics/053-parikshit-seven-days/): परीक्षित के सात दिन
+- [एक के बाद एक परेशानी बरस रही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/054-govardhan-shelter/): गोवर्धन के नीचे सात दिन
+- [बच्चा सँभलता ही नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/055-damodara-rope/): दो अंगुल छोटी रस्सी
+- [ग़रीबी में मित्र से मिलने में शर्म आए?](https://sanamsitoula.github.io/sankat-nivaran/topics/056-sudama-rice/): सुदामा की पोटली
+- [मेहनत का पूरा दाम नहीं मिलता?](https://sanamsitoula.github.io/sankat-nivaran/topics/057-fruit-seller/): फल वाली और नन्हे हाथ
+- [मेहमान बहुत, राशन कम?](https://sanamsitoula.github.io/sankat-nivaran/topics/058-akshaya-patra/): द्रौपदी और एक दाना
+- [जो मिला, उसकी क़द्र नहीं की?](https://sanamsitoula.github.io/sankat-nivaran/topics/059-indra-loses-lakshmi/): इंद्र और एक माला
+- [नींव ही डगमगा रही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/060-kurma-support/): कूर्म अवतार
+- [खेत और मौसम ने साथ नहीं दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/061-prithu-earth/): राजा पृथु और धरती
+- [पीढ़ियों का अधूरा काम कंधे पर है?](https://sanamsitoula.github.io/sankat-nivaran/topics/062-bhagiratha/): भगीरथ और गंगा
+- [इतना बड़ा काम, हाथ इतने छोटे?](https://sanamsitoula.github.io/sankat-nivaran/topics/063-nala-setu/): नल और सेतु
+- [ईमानदारी से धंधा नहीं चलता?](https://sanamsitoula.github.io/sankat-nivaran/topics/064-tuladhara/): जाजलि और तराज़ू वाला
+- [जुए ने सब छीन लिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/065-nala-damayanti/): नल, दमयंती और पासे
+- [पैसा गया, तो रिश्ते भी गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/066-avanti-brahmin/): अवंती का ब्राह्मण
+- [झूठा इल्ज़ाम लगा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/067-syamantaka/): स्यमंतक मणि
+- [मेरा काम लोगों को छोटा लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/068-dharma-vyadha/): धर्मव्याध
+- [दो नौकरियों में कौन सी चुनें?](https://sanamsitoula.github.io/sankat-nivaran/topics/069-arjuna-chooses-krishna/): सेना या सारथी
+- [जिसका इंतज़ार था, वह नहीं आया?](https://sanamsitoula.github.io/sankat-nivaran/topics/070-pingala/): पिंगला की रात
+- [परिवार की संपत्ति में हिस्सा नहीं मिला?](https://sanamsitoula.github.io/sankat-nivaran/topics/071-nabhaga/): नाभाग की सच्चाई
+- [छोटा दान भी मायने रखता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/072-mongoose-gold/): सुनहरा नेवला
+- [हुनर है, पर पहचान नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/073-garland-maker/): मथुरा का माली सुदामा
+- [घर में अन्न की चिंता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/074-annapurna-shiva/): शिव और अन्नपूर्णा
+- [सच बोलने से नुकसान हो रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/075-harishchandra-truth/): सत्यवादी हरिश्चंद्र
+- [बड़ा बनकर छोटा काम कैसे करें?](https://sanamsitoula.github.io/sankat-nivaran/topics/076-krishna-washes-feet/): कृष्ण ने कौन सा काम चुना
+- [नया घर बसाना है, पर डर है?](https://sanamsitoula.github.io/sankat-nivaran/topics/077-vishvakarma-dwarka/): रातों रात द्वारका
+- [ज़रूरत है, पर माँगने में झिझक है?](https://sanamsitoula.github.io/sankat-nivaran/topics/078-kanakadhara/): एक आँवला और कनकधारा
+- [अपने परिवार के बारे में बताने में झिझक हो?](https://sanamsitoula.github.io/sankat-nivaran/topics/079-satyakama/): सत्यकाम जाबाल
+- [मन में सवाल हैं, पर सब टाल देते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/080-nachiketa/): नचिकेता और यमराज
+- [पढ़ा सब, पर समझ नहीं आया?](https://sanamsitoula.github.io/sankat-nivaran/topics/081-shvetaketu-salt/): श्वेतकेतु और नमक का पानी
+- [काम छोटा है, पर टिकना मुश्किल?](https://sanamsitoula.github.io/sankat-nivaran/topics/082-aruni-dam/): आरुणि और खेत की मेड़
+- [पढ़ते समय ध्यान भटकता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/083-arjuna-bird-eye/): चिड़िया की आँख
+- [अभ्यास से बोरियत होती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/084-arjuna-dark-practice/): अँधेरे में खाना, अँधेरे में तीर
+- [दुख को शब्द नहीं मिलते?](https://sanamsitoula.github.io/sankat-nivaran/topics/085-valmiki-shloka/): पहला श्लोक
+- [डिग्री है, फिर भी मन ख़ाली?](https://sanamsitoula.github.io/sankat-nivaran/topics/086-narada-knows-words/): नारद और सनत्कुमार
+- [हर बार उत्तर अधूरा लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/087-bhrigu-think-again/): भृगु और बार बार का सवाल
+- [जो दिखता हूँ, क्या मैं वही हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/088-indra-virochana/): इंद्र और विरोचन का दर्पण
+- [साधारण दिखने वाले को कम आँका?](https://sanamsitoula.github.io/sankat-nivaran/topics/089-raikva-cart/): राजा और गाड़ी वाले रैक्व
+- [सफलता का श्रेय अकेले ले लिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/090-kena-yaksha/): यक्ष और घास का तिनका
+- [टीम में कौन सबसे ज़रूरी है?](https://sanamsitoula.github.io/sankat-nivaran/topics/091-prana-contest/): इंद्रियों का झगड़ा
+- [एक ही सलाह सबको अलग लगती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/092-da-da-da/): द, द, द
+- [एक मन दौड़ता है, एक थक कर देखता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/093-two-birds/): एक पेड़ पर दो पंछी
+- [इच्छाएँ खींचती हैं, दिशा नहीं मिलती?](https://sanamsitoula.github.io/sankat-nivaran/topics/094-katha-chariot/): शरीर एक रथ है
+- [सब कर लिया, फिर भी संतोष नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/095-vyasa-unsatisfied/): व्यास जी उदास क्यों थे
+- [परीक्षा में घबराहट होती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/096-shuka-janaka/): शुकदेव और राजा जनक का द्वार
+- [आधी तैयारी से डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/097-abhimanyu-half/): अभिमन्यु और चक्रव्यूह
+- [हर सवाल पर दबाव बन जाता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/098-yaksha-prashna/): यक्ष के प्रश्न
+- [बार बार असफल हो रहे हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/099-vishvamitra-again/): विश्वामित्र का लंबा रास्ता
+- [बड़े होकर फिर से सीखने में शर्म आए?](https://sanamsitoula.github.io/sankat-nivaran/topics/100-krishna-sandipani/): कृष्ण गुरुकुल में
+- [सीखने गए थे, रिश्ते उलझ गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/101-kacha-devayani/): कच और देवयानी
+- [योग्यता है, पर घर नहीं चलता?](https://sanamsitoula.github.io/sankat-nivaran/topics/102-drona-poverty/): द्रोण और आटे का दूध
+- [बहुत सारे शिक्षक, किसकी सुनें?](https://sanamsitoula.github.io/sankat-nivaran/topics/103-bee-guru/): दत्तात्रेय की मधुमक्खी
+- [शोर में काम नहीं हो पाता?](https://sanamsitoula.github.io/sankat-nivaran/topics/104-arrow-maker/): तीर बनाने वाला
+- [साथ रहने में बहस ही बहस?](https://sanamsitoula.github.io/sankat-nivaran/topics/105-bangle-guru/): एक चूड़ी
+- [आगे क्या होगा, यह सोचकर घबराहट?](https://sanamsitoula.github.io/sankat-nivaran/topics/106-python-guru/): अजगर से क्या सीखा
+- [फ़ोन और रील्स से हाथ नहीं हटता?](https://sanamsitoula.github.io/sankat-nivaran/topics/107-moth-fire/): पतंगा और दीया
+- [नई नौकरी का पहला दिन?](https://sanamsitoula.github.io/sankat-nivaran/topics/108-bala-atibala/): राम का पहला सफ़र
+- [अपनी क़ीमत बताने में झिझक?](https://sanamsitoula.github.io/sankat-nivaran/topics/109-yajnavalkya-cows/): याज्ञवल्क्य और हज़ार गायें
+- [सभा में बोलने से डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/110-gargi-asks/): गार्गी का प्रश्न
+- [जीवनसाथी बीमार है, हिम्मत कहाँ से लाऊँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/111-savitri-yama/): सावित्री और यमराज
+- [शादी की बात बार बार टूट जाती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/112-parvati-tapas/): पार्वती का धैर्य
+- [मायके में पति का अपमान हुआ?](https://sanamsitoula.github.io/sankat-nivaran/topics/113-sati-daksha/): सती और दक्ष का यज्ञ
+- [मन की बात कह न पाए?](https://sanamsitoula.github.io/sankat-nivaran/topics/114-rukmini-letter/): रुक्मिणी का पत्र
+- [साथी के काम में हम पीछे छूट गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/115-kardama-devahuti/): कर्दम और देवहूति
+- [जिसने वादा किया, वह भूल गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/116-shakuntala/): शकुंतला और दुष्यंत
+- [साथ होकर भी दूर रहना पड़ता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/117-urmila/): उर्मिला के चौदह बरस
+- [भाई के लिए अपना हक़ छोड़ना पड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/118-bharata-sandals/): भरत और चरण पादुका
+- [किसी के कान भरने से घर टूटा?](https://sanamsitoula.github.io/sankat-nivaran/topics/119-kaikeyi-manthara/): कैकेयी और मंथरा
+- [एक ग़लतफ़हमी ने भाई को दूर किया?](https://sanamsitoula.github.io/sankat-nivaran/topics/120-vali-sugriva/): वाली और सुग्रीव की गुफा
+- [माँ बाप अकेले रह गए हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/121-shravan-kumar/): श्रवण और अंधे माता पिता
+- [परिवार का राज़ भारी पड़ रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/122-kunti-karna/): कुंती और कर्ण
+- [बच्चे की ग़लती पर आँख मूँद लेते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/123-dhritarashtra-love/): धृतराष्ट्र का मोह
+- [एक बच्चे को कम समझा जाता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/124-ganesha-race/): गणेश की परिक्रमा
+- [पालने वाली माँ का मान नहीं होता?](https://sanamsitoula.github.io/sankat-nivaran/topics/125-kartikeya-six-mothers/): छह माताओं का बालक
+- [बच्चा झूठ बोलने लगा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/126-yashoda-universe/): यशोदा ने मुँह में क्या देखा
+- [प्यार में बिछड़ने का दर्द?](https://sanamsitoula.github.io/sankat-nivaran/topics/127-gopi-separation/): उद्धव और गोपियाँ
+- [शादी में बराबरी नहीं लगती?](https://sanamsitoula.github.io/sankat-nivaran/topics/128-draupadi-satyabhama/): सत्यभामा का सवाल
+- [शादी के बाद नया घर अपना नहीं लगता?](https://sanamsitoula.github.io/sankat-nivaran/topics/129-anasuya-sita/): अनसूया और सीता
+- [एक ग़लती के बाद लोग माफ़ नहीं करते?](https://sanamsitoula.github.io/sankat-nivaran/topics/130-ahalya/): अहल्या का इंतज़ार
+- [घर ख़र्च पर रोज़ झगड़ा?](https://sanamsitoula.github.io/sankat-nivaran/topics/131-lopamudra-agastya/): लोपामुद्रा और अगस्त्य
+- [बच्चों का हक़ छिन गया, माँ क्या करे?](https://sanamsitoula.github.io/sankat-nivaran/topics/132-aditi-vrata/): अदिति का व्रत
+- [साथी कुछ छिपा रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/133-shantanu-ganga/): शांतनु और गंगा
+- [परिवार के लिए अपना सपना छोड़ा?](https://sanamsitoula.github.io/sankat-nivaran/topics/134-bhishma-vow/): देवव्रत की प्रतिज्ञा
+- [दूर के प्यार में भरोसा डगमगाए?](https://sanamsitoula.github.io/sankat-nivaran/topics/135-usha-aniruddha/): उषा का सपना
+- [मज़ाक में कही बात से साथी रूठा?](https://sanamsitoula.github.io/sankat-nivaran/topics/136-rukmini-tease/): कृष्ण का मज़ाक
+- [दूसरों का परिवार देखकर मन ललचाए?](https://sanamsitoula.github.io/sankat-nivaran/topics/137-saubhari/): सौभरि मुनि और मछलियाँ
+- [शादी के लिए परिवार का दबाव?](https://sanamsitoula.github.io/sankat-nivaran/topics/138-jaratkaru/): जरत्कारु और लटके पूर्वज
+- [जिससे प्यार है, उसके लिए क्या दे सकते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/139-ruru-pramadvara/): रुरु और प्रमद्वरा
+- [मुसीबत में बच्चों को छोड़ना पड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/140-mandapala-birds/): आग और चार नन्हे पंछी
+- [माता पिता से बरसों बाद मिलना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/141-devaki-vasudeva-free/): कृष्ण की माफ़ी
+- [बहुत ग़लत किया, क्या अब लौट सकता हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/142-ajamila/): अजामिल की आख़िरी पुकार
+- [बस थोड़ा समय बचा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/143-khatvanga/): खट्वांग के दो घड़ी
+- [जो चला गया, उससे एक बार बात हो पाती?](https://sanamsitoula.github.io/sankat-nivaran/topics/144-chitraketu-son/): चित्रकेतु के पुत्र की बात
+- [मोह छूटता नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/145-bharata-deer/): राजा भरत और हिरण का बच्चा
+- [कोई वफ़ादार साथी बूढ़ा हो गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/146-yudhishthira-dog/): युधिष्ठिर और कुत्ता
+- [अच्छे लोगों के साथ बुरा क्यों?](https://sanamsitoula.github.io/sankat-nivaran/topics/147-yudhishthira-hell/): युधिष्ठिर ने स्वर्ग में किसे देखा
+- [किसी की मौत का दोष किसे दूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/148-gautami-snake/): गौतमी और साँप
+- [ख़तरे में भी आदत नहीं छूटती?](https://sanamsitoula.github.io/sankat-nivaran/topics/149-well-of-honey/): कुएँ में लटका आदमी और शहद
+- [बरसों की प्रतीक्षा व्यर्थ तो नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/150-shabari/): शबरी की प्रतीक्षा
+- [भीतर का राक्षस शांत नहीं होता?](https://sanamsitoula.github.io/sankat-nivaran/topics/151-kabandha/): कबंध की मुक्ति
+- [सुंदर दिखने वाला सब सही नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/152-maricha-deer/): सोने का हिरण
+- [गलत के साथ परिवार खड़ा हो, तो क्या करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/153-kumbhakarna/): कुंभकर्ण ने रावण से क्या कहा
+- [क्रोध में कुछ कह दिया, वापस कैसे लूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/154-jaya-anger-samika/): शमीक और उनका बेटा
+- [घर में मान नहीं रहा, क्या चले जाएँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/155-vidura-leaves/): विदुर का घर छोड़ना
+- [बचपन की गलती का बोझ अब भी है?](https://sanamsitoula.github.io/sankat-nivaran/topics/156-mandavya/): माण्डव्य और धर्मराज
+- [और बेहतर की दौड़ थका रही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/157-mudgala/): मुद्गल ने स्वर्ग लौटा दिया
+- [मेरे बाद मुझे कौन याद रखेगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/158-indradyumna-tortoise/): इंद्रद्युम्न और बूढ़ा कछुआ
+- [मृत्यु से डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/159-mrityu-weeps/): मृत्यु देवी रोई क्यों
+- [जो हुनर था, अब हाथ में नहीं रहा?](https://sanamsitoula.github.io/sankat-nivaran/topics/160-arjuna-loses-strength/): अर्जुन का धनुष क्यों नहीं चला
+- [अनजाने में बड़ा नुकसान कर दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/161-jara-hunter/): जरा शिकारी
+- [कोई अपना हमेशा के लिए दूर जा रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/162-uddhava-farewell/): उद्धव की विदाई
+- [बच्चों के सुख में भी मन शांत नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/163-kunti-forest/): कुंती ने महल क्यों छोड़ा
+- [हार पक्की हो, तब भी डटे रहें?](https://sanamsitoula.github.io/sankat-nivaran/topics/164-vritra-prayer/): वृत्रासुर की प्रार्थना
+- [बुरे रास्ते गए अपने को कैसे माफ़ करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/165-gokarna/): गोकर्ण और धुंधुकारी
+- [एक पल की जल्दबाज़ी का पछतावा?](https://sanamsitoula.github.io/sankat-nivaran/topics/166-pandu-regret/): पांडु का एक तीर
+- [दुख में किसी को बद्दुआ दे दी?](https://sanamsitoula.github.io/sankat-nivaran/topics/167-gandhari-curse/): गांधारी और कृष्ण
+- [ओहदा मिला तो लोग दूर हो गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/168-nahusha-python/): नहुष अजगर क्यों बने
+- [परिवार आपस में ही लड़कर बिखर गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/169-yadava-end/): यादवों का अंत
+- [बदले की आग बुझती नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/170-astika-snakes/): आस्तीक ने नाग बचाए
+- [जिससे मनमुटाव रहा, उससे अंतिम बार मिलें?](https://sanamsitoula.github.io/sankat-nivaran/topics/171-bhishma-forgive/): कर्ण और भीष्म
+- [तेज़ स्वभाव से अपने दूर होते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/172-surya-sanjna/): सूर्य और संज्ञा की छाया
+- [जल्दबाज़ी में काम बिगड़ गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/173-aruna/): अरुण और अधूरा अंडा
+- [कोई भेस बदलकर घर में घुसा?](https://sanamsitoula.github.io/sankat-nivaran/topics/174-rahu-amrita/): राहु और अमृत
+- [दो परिवारों के बीच फँसा बच्चा?](https://sanamsitoula.github.io/sankat-nivaran/topics/175-budha-birth/): बुध किसका पुत्र
+- [साढ़ेसाती का डर सताता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/176-shani-hanuman/): शनि और हनुमान
+- [एक ग़लत बात ने सब पलट दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/177-shani-vikram/): शनि और राजा विक्रम
+- [गुरु या बड़े का मान नहीं रखा?](https://sanamsitoula.github.io/sankat-nivaran/topics/178-brihaspati-leaves/): बृहस्पति चले गए
+- [सच की सलाह ने दुश्मन बना दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/179-shukra-eye/): शुक्राचार्य की चेतावनी
+- [काम में डूबकर सेहत गँवाई?](https://sanamsitoula.github.io/sankat-nivaran/topics/180-shukra-sanjivani/): शुक्राचार्य की विद्या
+- [किसी पर हँसे, और रिश्ता टूटा?](https://sanamsitoula.github.io/sankat-nivaran/topics/181-chandra-ganesha/): चंद्रमा की हँसी
+- [मन चाँद जैसा घटता बढ़ता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/182-chandra-shiva/): शिव के सिर पर चाँद
+- [ज़रूरत से ज़्यादा दे देते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/183-karna-armor/): कर्ण का कवच
+- [क़ीमती चीज़ ने रिश्ता बिगाड़ा?](https://sanamsitoula.github.io/sankat-nivaran/topics/184-satrajit-sun/): सूर्य का उपहार
+- [रोज़ खाना बनाते बनाते थक गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/185-draupadi-sun-prayer/): युधिष्ठिर और ताँबे का बर्तन
+- [बच्चे के बड़े सपने पर सब हँसते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/186-hanuman-sun/): सूरज को फल समझा
+- [कभी ऊँचे उड़े थे, अब ज़मीन पर हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/187-sampati/): सम्पाति के जले पंख
+- [अंधेरे दौर में कोई राह नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/188-atri-sun/): अत्रि ने रोशनी लौटाई
+- [सुबह उठना मुश्किल लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/189-gayatri-vishvamitra/): भोर की प्रार्थना
+- [भाई बहन में बात कम हो गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/190-yamuna-yama/): यमुना और यम
+- [हर चीज़ बदल रही है, टिकूँ किस पर?](https://sanamsitoula.github.io/sankat-nivaran/topics/191-dhruva-star/): ध्रुव तारा
+- [दिन छोटा, काम ज़्यादा?](https://sanamsitoula.github.io/sankat-nivaran/topics/192-priyavrata/): प्रियव्रत का रथ
+- [मैं इतना छोटा, मेरा क्या महत्व?](https://sanamsitoula.github.io/sankat-nivaran/topics/193-shishumara/): तारों का विराट रूप
+- [गुस्सा जल्दी आ जाता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/194-mangala-earth/): धरती का लाल पुत्र मंगल
+- [अतीत पीछा नहीं छोड़ता?](https://sanamsitoula.github.io/sankat-nivaran/topics/195-ketu-letting-go/): केतु और पीछे देखना
+- [भविष्यवाणी सुनकर डर गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/196-narada-shani-fate/): उम्र और नियति का प्रश्न
+- [शर्त और ज़िद ने फँसा दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/197-kadru-vinata-bet/): सूर्य के घोड़े की पूँछ
+- [भाई बहनों में जलन?](https://sanamsitoula.github.io/sankat-nivaran/topics/198-rohini-krittika/): रोहिणी और बाक़ी तारे
+- [त्वचा की बीमारी से लोग दूर हटते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/199-samba-sun/): सांब और सूर्य
+- [ग्रहों के नाम पर डराया जाता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/200-navagraha-humility/): नवग्रह की परिक्रमा
+- [साल बीत गया, कुछ नहीं किया?](https://sanamsitoula.github.io/sankat-nivaran/topics/201-samvatsara-time/): सूर्य का बारह महीने का रथ
+- [जिससे सब डरते हैं, उसका सामना कैसे करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/202-mahishasura/): महिषासुर और देवी
+- [जिन्होंने निकाला, उन्हीं की चिंता होती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/203-suratha-samadhi/): राजा सुरथ और वैश्य समाधि
+- [काम शुरू करते ही डर हमला करे?](https://sanamsitoula.github.io/sankat-nivaran/topics/204-madhu-kaitabha/): मधु और कैटभ
+- [कोई ज़बरदस्ती हाँ कराना चाहे?](https://sanamsitoula.github.io/sankat-nivaran/topics/205-dhumralochana/): शुंभ का प्रस्ताव
+- [सब कहते हैं, तुम दूसरों के सहारे जीती हो?](https://sanamsitoula.github.io/sankat-nivaran/topics/206-shumbha-alone/): मैं एक ही हूँ
+- [ख़ुद में कुछ अच्छा नहीं दिखता?](https://sanamsitoula.github.io/sankat-nivaran/topics/207-devi-in-all/): देवी हर रूप में
+- [सूखा पड़ा है, मन भी सूखा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/208-shakambhari/): शाकंभरी का वचन
+- [टूटकर फिर से शुरू करना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/209-shailaputri/): शैलपुत्री का दूसरा जन्म
+- [लक्ष्य दूर है, सब्र टूट रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/210-brahmacharini/): ब्रह्मचारिणी के नंगे पाँव
+- [अचानक की आवाज़ से चौंक जाते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/211-chandraghanta/): चंद्रघंटा की घंटी
+- [घर में हँसी ही नहीं रही?](https://sanamsitoula.github.io/sankat-nivaran/topics/212-kushmanda/): कूष्मांडा की मुस्कान
+- [बच्चे और काम, दोनों कैसे सँभालूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/213-skandamata/): स्कंदमाता की गोद
+- [शादी की इच्छा कहने में शर्म?](https://sanamsitoula.github.io/sankat-nivaran/topics/214-katyayani-gopis/): कात्यायनी व्रत
+- [रात में अकेले डर लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/215-kalaratri/): कालरात्रि का शुभ रूप
+- [बीते बदनाम दिनों का दाग़ धुलेगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/216-mahagauri/): गौरी का उजला रूप
+- [सफलता मिली, अब आगे क्या?](https://sanamsitoula.github.io/sankat-nivaran/topics/217-siddhidatri/): सिद्धिदात्री, नौवाँ दिन
+- [कोई मुझे क्यों चुनेगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/218-lakshmi-chooses/): लक्ष्मी जी ने किसे चुना
+- [परदेस में अपना कोई नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/219-lakshmi-bali-rakhi/): लक्ष्मी जी और राजा बलि की राखी
+- [बेटी होने पर लोग चुप हो गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/220-vindhyavasini/): कंस के हाथ से छूटी कन्या
+- [बड़े फ़ैसले से पहले मन काँपे?](https://sanamsitoula.github.io/sankat-nivaran/topics/221-rukmini-ambika/): रुक्मिणी और अंबिका मंदिर
+- [मुक़ाबले से पहले हिम्मत चाहिए?](https://sanamsitoula.github.io/sankat-nivaran/topics/222-arjuna-durga/): अर्जुन की दुर्गा स्तुति
+- [लोगों की नज़र में मैं अजीब हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/223-minakshi/): मीनाक्षी का जन्म
+- [शादी टूट गई, जीवन रुक गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/224-kanyakumari/): कन्याकुमारी का इंतज़ार
+- [कोई पीछा करे, तो क्या करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/225-vaishno-devi/): वैष्णवी और भैरोंनाथ
+- [माहवारी को अशुद्ध कहते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/226-kamakhya/): कामाख्या का अंबुबाची
+- [बच्चे को बुख़ार है, घबराहट है?](https://sanamsitoula.github.io/sankat-nivaran/topics/227-shitala/): शीतला माता का ठंडा घड़ा
+- [परिवार के नाम पर हिंसा होती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/228-renuka/): रेणुका की कथा का कठिन प्रश्न
+- [सबने कहा, अब कुछ नहीं हो सकता?](https://sanamsitoula.github.io/sankat-nivaran/topics/229-manasa-behula/): बेहुला का बेड़ा
+- [लोग बुद्धू कहते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/230-kalidasa-kali/): कालिदास की कथा
+- [मेहनत दिखती नहीं, कोई पूछता नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/231-saraswati-river/): सरस्वती नदी कहाँ गई
+- [रिश्ते में साथ चलना भूल गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/232-arundhati/): वसिष्ठ और अरुंधती तारा
+- [सही कहा, तो अपनों ने निकाल दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/233-vibhishana/): विभीषण की शरण
+- [मेरा योगदान बहुत छोटा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/234-squirrel/): गिलहरी और सेतु
+- [शांति से कहा, किसी ने सुना नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/235-sagara-anger/): राम और चुप सागर
+- [दबाव में पीछे हटने को कहें?](https://sanamsitoula.github.io/sankat-nivaran/topics/236-angada-foot/): अंगद का पाँव
+- [सब ओर से बुरी बात ही सुनाई दे?](https://sanamsitoula.github.io/sankat-nivaran/topics/237-trijata-dream/): त्रिजटा का सपना
+- [इतना खोजा, कुछ नहीं मिला?](https://sanamsitoula.github.io/sankat-nivaran/topics/238-hanuman-despair/): हनुमान जी की निराशा
+- [भरोसा कैसे करें, सब झूठ लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/239-ring-proof/): अँगूठी और विश्वास
+- [गुस्से में अपना ही नुकसान कर बैठे?](https://sanamsitoula.github.io/sankat-nivaran/topics/240-lanka-regret/): लंका जलाने के बाद
+- [पहली ही कोशिश में रोक दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/241-lankini/): लंका की द्वारपालिका
+- [बड़े लोगों में अपना कोई नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/242-guha-boat/): गुह और राम
+- [मेहनत का मोल माँगने में झिझक?](https://sanamsitoula.github.io/sankat-nivaran/topics/243-kevat/): केवट की शर्त
+- [बुरी ख़बर मुझे ही देनी है?](https://sanamsitoula.github.io/sankat-nivaran/topics/244-sumantra-return/): सुमंत्र का ख़ाली रथ
+- [नए लोगों से बात कैसे शुरू करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/245-first-meeting-hanuman/): राम और हनुमान की पहली बात
+- [उम्मीद छोड़ने ही वाले थे?](https://sanamsitoula.github.io/sankat-nivaran/topics/246-hanuman-bharata/): भरत के द्वार पर हनुमान
+- [हर ओर से बँधा महसूस हो?](https://sanamsitoula.github.io/sankat-nivaran/topics/247-nagapasha-garuda/): नागपाश और गरुड़
+- [मुसीबत पाँच तरफ़ से एक साथ?](https://sanamsitoula.github.io/sankat-nivaran/topics/248-ahiravana/): पंचमुखी हनुमान
+- [प्यार साबित करना पड़ता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/249-hanuman-heart/): हनुमान जी के हृदय में
+- [भोली बात पर लोग हँसते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/250-hanuman-sindoor/): सिंदूर से रँगे हनुमान
+- [सीखने के लिए समय नहीं मिलता?](https://sanamsitoula.github.io/sankat-nivaran/topics/251-hanuman-garland-surya-guru/): चलते सूरज से पढ़ाई
+- [सब बह जाएगा, क्या बचाऊँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/252-matsya/): मत्स्य और नाव
+- [बहुत नीचे गिर गए, कौन उठाएगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/253-varaha-earth/): वराह ने धरती को उठाया
+- [याद किया हुआ सब भूल गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/254-hayagriva/): हयग्रीव और खोए वेद
+- [दिया हुआ वचन महँगा पड़ रहा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/255-vamana-bali/): तीसरा कदम
+- [बड़े अनुभवी के सामने अपनी बात कैसे रखूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/256-parashurama-rama/): परशुराम और राम
+- [बराबर बाँटने में झगड़ा हो?](https://sanamsitoula.github.io/sankat-nivaran/topics/257-mohini-nectar/): मोहिनी और अमृत का कलश
+- [भगवान के लिए समय नहीं, घर में सेवा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/258-pundarika/): पुंडलिक की ईंट
+- [शादी के क़र्ज़ का बोझ?](https://sanamsitoula.github.io/sankat-nivaran/topics/259-tirupati-loan/): वेंकटेश्वर का क़र्ज़
+- [अधूरा काम लोगों को कैसे दिखाऊँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/260-jagannath-unfinished/): जगन्नाथ के अधूरे हाथ
+- [लंबे दर्द में भी कुछ रच सकता हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/261-narayaneeyam/): भट्टतिरि और गुरुवायूर
+- [बचपन में सब खो दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/262-narada-past-life/): नारद का पिछला जन्म
+- [बच्चे अब मुझसे ज़्यादा जानते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/263-kapila-devahuti/): माँ ने बेटे से सीखा
+- [अचानक आँधी जैसी मुसीबत?](https://sanamsitoula.github.io/sankat-nivaran/topics/264-trinavarta/): आँधी में कान्हा
+- [एक ही दिन दो जगह बुलाया गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/265-shrutadeva/): राजा और ग़रीब, दोनों के घर कृष्ण
+- [मेरी बात पर कोई यक़ीन नहीं करता?](https://sanamsitoula.github.io/sankat-nivaran/topics/266-pashupati-cow/): गाय और पशुपतिनाथ
+- [समस्या बरसों से जमी हुई है?](https://sanamsitoula.github.io/sankat-nivaran/topics/267-manjushri-lake/): मंजुश्री और चोभार
+- [भीड़ में मन को रोशनी नहीं मिलती?](https://sanamsitoula.github.io/sankat-nivaran/topics/268-swayambhu-lotus/): स्वयंभू की ज्योति
+- [पुराने झगड़े में दोनों थक गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/269-changu-garuda/): चांगु नारायण का गरुड़
+- [रोज़ के काम में कोई चमत्कार नहीं दिखता?](https://sanamsitoula.github.io/sankat-nivaran/topics/270-budhanilkantha/): हल और सोए नारायण
+- [मन हल्का करना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/271-muktinath/): मुक्तिनाथ की धाराएँ
+- [जलन शांत नहीं होती?](https://sanamsitoula.github.io/sankat-nivaran/topics/272-gosaikunda/): गोसाईंकुंड का जल
+- [मैं कहाँ से हूँ, यह सवाल सताता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/273-janaki-plough/): जनक को सीता कहाँ मिलीं
+- [बेटी की विदाई में मन भारी है?](https://sanamsitoula.github.io/sankat-nivaran/topics/274-janakpur-wedding/): जनक की विदाई के शब्द
+- [मेरी सच्चाई कोई समझता नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/275-manakamana/): मनकामना देवी
+- [जिसे खोया, उसका अंश कहाँ ढूँढूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/276-guhyeshwari/): गुह्येश्वरी और सती
+- [बच्ची से बड़ों जैसी उम्मीद?](https://sanamsitoula.github.io/sankat-nivaran/topics/277-kumari/): जीवित देवी कुमारी
+- [सब रुका है, बारिश कब होगी?](https://sanamsitoula.github.io/sankat-nivaran/topics/278-machhindranath-rain/): रातो मच्छिंद्रनाथ और वर्षा
+- [ग़लती मान ली, फिर भी शर्म है?](https://sanamsitoula.github.io/sankat-nivaran/topics/279-indra-jatra/): इंद्र जो काठमांडू में पकड़े गए
+- [मेहनत है, पर कुछ पकता नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/280-dolakha-bhimsen/): दोलखा भीमसेन का पत्थर
+- [थोड़ी देर सबसे छिपना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/281-halesi-cave/): हलेसी की गुफा
+- [परिवार दो देशों में बँटा है?](https://sanamsitoula.github.io/sankat-nivaran/topics/282-doleshwar/): केदारनाथ और डोलेश्वर
+- [भटक गया हूँ, कुछ याद नहीं रहा?](https://sanamsitoula.github.io/sankat-nivaran/topics/283-pathibhara/): पाथिभरा और खोई भेड़ें
+- [पिता से कुछ कहना रह गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/284-gokarna-father/): गोकर्ण और बाबा का मुख
+- [झूठ बोला, अब नींद नहीं आती?](https://sanamsitoula.github.io/sankat-nivaran/topics/285-kal-bhairav-truth/): सच का भैरव
+- [सपना देखा है, शुरू कैसे करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/286-patan-krishna-dream/): राजा का सपना और कृष्ण मंदिर
+- [इंतज़ार करते करते उम्र निकल रही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/287-supa-deurali/): सुपा देउराली
+- [मेहमान या ज़रूरतमंद को लौटा दिया?](https://sanamsitoula.github.io/sankat-nivaran/topics/288-tal-barahi/): फेवा ताल की बाराही
+- [दो परिवारों के बीच पिस रहे हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/289-barahakshetra/): कोका और कोशी का संगम
+- [कमज़ोर का साथ दूँ, या जीतने वाले का?](https://sanamsitoula.github.io/sankat-nivaran/topics/290-akash-bhairav-yalambar/): यलंबर और आकाश भैरव
+- [गुस्से वाले को शांत कैसे करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/291-nyatapola/): न्यातपोल और भैरव
+- [वादा किया सामान नहीं मिला?](https://sanamsitoula.github.io/sankat-nivaran/topics/292-kasthamandap/): एक पेड़ से बना काष्ठमंडप
+- [दुख में हँसना गलत लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/293-gai-jatra/): गाई जात्रा और रानी की हँसी
+- [परिवार की पुरानी मुसीबत कौन तोड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/294-bisket-jatra/): बिस्केट जात्रा और दो नाग
+- [मेहमाननवाज़ी बोझ लगती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/295-yomari-kubera/): योमरी और कुबेर
+- [घर और आसपास गंदगी से मन ख़राब?](https://sanamsitoula.github.io/sankat-nivaran/topics/296-sithi-nakha/): सिठी नखः, कुएँ साफ़ करने का दिन
+- [किसी अजनबी की मदद कहाँ तक?](https://sanamsitoula.github.io/sankat-nivaran/topics/297-namobuddha/): नमोबुद्ध और भूखी बाघिन
+- [अपने से छोटा समझकर भिड़ गए?](https://sanamsitoula.github.io/sankat-nivaran/topics/298-kirata-arjuna/): किरात के वेश में शिव
+- [बुरे लोगों का साथ छोड़ना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/299-holi-holika/): होलिका की चादर
+- [त्योहार पर घर ख़ाली लगता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/300-diwali-return/): राम के लौटने की रात
+- [ज्ञान है, पर आदत नहीं छूटती?](https://sanamsitoula.github.io/sankat-nivaran/topics/301-dussehra-ravana/): रावण की हार किससे हुई
+- [जिसे राखी बाँधने वाला कोई नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/302-raksha-indra/): इंद्राणी का धागा
+- [व्रत के दिन बराबरी का सवाल?](https://sanamsitoula.github.io/sankat-nivaran/topics/303-karva-chauth/): वीरावती और झूठा चाँद
+- [शादी घर वाले तय कर रहे हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/304-teej-sakhi/): हरतालिका की सखी
+- [कोई देखे न देखे, मेहनत जारी रखूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/305-chhath/): छठ का डूबता सूरज
+- [आधी रात को उम्मीद टूटती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/306-janmashtami-night/): जेल की वह आधी रात
+- [लंबे समय से संतान की प्रतीक्षा?](https://sanamsitoula.github.io/sankat-nivaran/topics/307-ram-navami/): दशरथ का यज्ञ
+- [अच्छा बनने का इरादा भी नहीं था?](https://sanamsitoula.github.io/sankat-nivaran/topics/308-shivaratri-hunter/): शिकारी और बेलपत्र
+- [जो प्यारा है, उसे जाने देना है?](https://sanamsitoula.github.io/sankat-nivaran/topics/309-ganesh-visarjan/): विसर्जन का अर्थ
+- [दिशा बदलने का समय है?](https://sanamsitoula.github.io/sankat-nivaran/topics/310-makar-sankranti/): भीष्म ने किस दिन की राह देखी
+- [पढ़ाई से बच्चा डरता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/311-vasant-panchami/): पहला अक्षर
+- [जिसने सिखाया, उसे धन्यवाद नहीं कहा?](https://sanamsitoula.github.io/sankat-nivaran/topics/312-guru-purnima/): व्यास का दिन
+- [सोना ख़रीदना ज़रूरी है?](https://sanamsitoula.github.io/sankat-nivaran/topics/313-akshaya-tritiya/): अक्षय क्या है
+- [जिससे डरते हैं, उससे सुलह?](https://sanamsitoula.github.io/sankat-nivaran/topics/314-nag-panchami/): नाग और मनुष्य की सुलह
+- [जो नहीं रहे, उनके लिए क्या करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/315-pitru-paksha-karna/): कर्ण और सोने की थाली
+- [नींद के लिए मन शांत चाहिए?](https://sanamsitoula.github.io/sankat-nivaran/topics/316-sharad-purnima/): को जागर्ति, कौन जाग रहा है
+- [आराम के बाद काम शुरू नहीं होता?](https://sanamsitoula.github.io/sankat-nivaran/topics/317-dev-uthani/): चार महीने बाद जागे विष्णु
+- [नियम निभता नहीं, क्या करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/318-nirjala-bhima/): भूखे भीम की एकादशी
+- [बचा हुआ खाना, बर्बाद होता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/319-annakut/): अन्नकूट
+- [सड़क के जानवरों की फ़िक्र होती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/320-kukur-tihar/): कुत्ते के गले की माला
+- [बड़ों का आशीर्वाद लेने जा नहीं सकते?](https://sanamsitoula.github.io/sankat-nivaran/topics/321-dashain-jamara/): जमरा और टीका
+- [मंदिर तक जा नहीं पाते?](https://sanamsitoula.github.io/sankat-nivaran/topics/322-rath-yatra/): भगवान सड़क पर क्यों आए
+- [छोड़े हुए घर की याद आती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/323-onam-bali/): साल में एक बार राजा बलि
+- [बचाई गई औरतों को घर नहीं मिलता?](https://sanamsitoula.github.io/sankat-nivaran/topics/324-narak-chaturdashi/): नरकासुर की क़ैद
+- [तीन परेशानियाँ जुड़ी हुई हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/325-kartik-tripura/): तीन नगर, एक बाण
+- [आँगन की तुलसी सूख रही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/326-tulsi-vivah/): वृंदा से तुलसी तक
+- [पहली ज़िम्मेदारी से घबराहट है?](https://sanamsitoula.github.io/sankat-nivaran/topics/327-gopashtami/): कृष्ण पहली बार गाय चराने गए
+- [बुरे दिनों में धैर्य कैसे रखूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/328-anant-chaturdashi/): अनंत की चौदह गाँठें
+- [बच्चों की चिंता में माँ सो नहीं पाती?](https://sanamsitoula.github.io/sankat-nivaran/topics/329-ahoi/): अहोई और साही के बच्चे
+- [सबसे कठिन दिन को कैसे याद रखूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/330-rishi-saptarshi-bath/): सात ऋषि, सात तारे
+- [जल्दी सफल होकर अकड़ आ गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/331-ravana-kailasha/): कैलाश के नीचे दबा रावण
+- [सादगी में भी सुंदर लग सकते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/332-peacock-feather/): मुकुट में मोरपंख
+- [इंतज़ार में बैठे रहने का धैर्य?](https://sanamsitoula.github.io/sankat-nivaran/topics/333-nandi/): नंदी किसे देखते रहते हैं
+- [परिवार के झगड़ों से दूर, फिर भी साथ?](https://sanamsitoula.github.io/sankat-nivaran/topics/334-shesha/): शेषनाग ने धरती क्यों उठाई
+- [छोटी चीज़ें परेशान करती रहती हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/335-mooshika/): इतने बड़े गणेश, इतना छोटा वाहन
+- [हमेशा कमज़ोर का साथ देता हूँ, सही है?](https://sanamsitoula.github.io/sankat-nivaran/topics/336-barbarika/): बर्बरीक और तीन बाण
+- [सब चुप हों, तब अकेला बोलूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/337-vikarna/): विकर्ण की आवाज़
+- [परिवार से अलग रास्ता चुनना पड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/338-yuyutsu/): युयुत्सु ने पक्ष बदला
+- [दूसरों का दुख सुनकर ख़ुद थक जाते हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/339-sanjaya-sight/): संजय सब देखते थे
+- [दोनों अपने हैं, किसका पक्ष लूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/340-balarama-pilgrimage/): बलराम युद्ध से दूर क्यों रहे
+- [पिता साथ नहीं रहे, फिर भी उनका मान रखूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/341-ghatotkacha/): घटोत्कच, याद करते ही आ जाना
+- [अलग समाज में प्यार हुआ?](https://sanamsitoula.github.io/sankat-nivaran/topics/342-hidimba/): हिडिंबा का चुनाव
+- [सौतेले रिश्ते में जगह कैसे बने?](https://sanamsitoula.github.io/sankat-nivaran/topics/343-ulupi-chitrangada/): उलूपी ने क्या बचाया
+- [अपनी ही भूख खा जाती है?](https://sanamsitoula.github.io/sankat-nivaran/topics/344-kirtimukha/): मंदिर के द्वार पर वह चेहरा
+- [इधर के रहे न उधर के?](https://sanamsitoula.github.io/sankat-nivaran/topics/345-trishanku/): त्रिशंकु का बीच का आकाश
+- [भूख में नियम टूट गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/346-vishvamitra-dog/): अकाल और विश्वामित्र
+- [मदद ऐसे आई कि पहचान न सके?](https://sanamsitoula.github.io/sankat-nivaran/topics/347-uttanka-water/): उत्तंक और प्यास
+- [खाने पीने से पेट ख़राब रहता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/348-agni-khandava/): अग्नि को अपच क्यों हुआ
+- [दूसरों की हँसी चुभ गई?](https://sanamsitoula.github.io/sankat-nivaran/topics/349-maya-sabha/): मय का महल और दुर्योधन
+- [दो टुकड़ों में बँटा महसूस करता हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/350-jarasandha/): जरासंध के दो हिस्से
+- [कितनी बार माफ़ करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/351-shishupala/): शिशुपाल और सौ अपराध
+- [सीधी टक्कर में हार दिखे?](https://sanamsitoula.github.io/sankat-nivaran/topics/352-kalayavana/): रणछोड़
+- [मैं ही ख़ास हूँ, यह सोचकर अकेले पड़े?](https://sanamsitoula.github.io/sankat-nivaran/topics/353-rasa-pride/): रास से कृष्ण कहाँ गए
+- [परीक्षा लेने वाले ख़ुद हारे?](https://sanamsitoula.github.io/sankat-nivaran/topics/354-brahma-calves/): ब्रह्मा ने बछड़े चुराए
+- [कोई अपना लापता है?](https://sanamsitoula.github.io/sankat-nivaran/topics/355-nanda-varuna/): नंद बाबा कहाँ गए
+- [शक है, सही रास्ते पर हूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/356-akrura-vision/): अक्रूर ने जल में क्या देखा
+- [छोटी शुरुआत से कुछ बड़ा होगा?](https://sanamsitoula.github.io/sankat-nivaran/topics/357-trivikrama-ganga/): गंगा कहाँ से शुरू हुई
+- [समय कहाँ निकल गया?](https://sanamsitoula.github.io/sankat-nivaran/topics/358-narada-maya/): नारद और एक घड़ा पानी
+- [मन और बातें उलझी रहती हैं?](https://sanamsitoula.github.io/sankat-nivaran/topics/359-hamsa-swan/): हंस ने ब्रह्मा को क्या बताया
+- [बच्चों को क्या देकर जाऊँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/360-rishabha/): ऋषभदेव की आख़िरी सीख
+- [दरवाज़े बंद मिले, भक्ति छोड़ दूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/361-gopi-chir-udupi/): कनकदास की खिड़की
+- [मेरा चुना रास्ता सबको ग़लत लगे?](https://sanamsitoula.github.io/sankat-nivaran/topics/362-mirabai/): मीरा का प्याला
+- [लोग कहते हैं, यह तुम्हारे बस का नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/363-tulsidas-manas/): तुलसीदास ने आम भाषा क्यों चुनी
+- [पूजा का समय नहीं, बस काम है?](https://sanamsitoula.github.io/sankat-nivaran/topics/364-kabir-loom/): कबीर का करघा
+- [इस साल को कैसे विदा करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/365-new-year-katha/): नैमिषारण्य में कथा शुरू हुई

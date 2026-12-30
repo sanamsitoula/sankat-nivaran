@@ -1,0 +1,90 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "मदद की, और वही उल्टा पड़ गई?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "First refrain: साँस अटकी, भोलेनाथ, धैर्य देना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "Verse 1: हाथ बढ़ाया, हाथ जला है",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns, one more instrument",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "Verse 2: गंगा को तुमने शीश पे धारा",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "जिसे वरदान दिया, वही शिव जी के पीछे क्यों दौड़ा?",
+   "opens": [
+    "story"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Verse 3 with story pictures: भोले भी दौड़े वर को देकर, सीमा बिना तो प्रेम छला था",
+   "opens": [],
+   "closes": [
+    "story"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "What small step can I take today? मुश्किल बड़ी है, मैं भी खड़ा हूँ",
+   "opens": [
+    "step"
+   ],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "Refrain changes: साँस शांत है, भोलेनाथ, धैर्य आया. Then a calm chant",
+   "opens": [],
+   "closes": [
+    "step",
+    "main"
+   ]
+  }
+ ]
+}

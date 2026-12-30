@@ -1,0 +1,18 @@
+# 320. सड़क के जानवरों की फ़िक्र होती है?
+
+**Mantra:** ॐ धर्मराजाय नमः · **Story:** कुत्ते के गले की माला · **Theme:** त्योहार और व्रत
+
+गली का काला कुत्ता रोज़ उसे स्टॉप तक छोड़ता है। लोग उसे भगाते हैं।
+
+## Files
+
+| Folder | What is inside |
+|---|---|
+| [story/](story/story-script.md) | Story script with times and loop map |
+| [music/](music/song-single.md) | Copy-paste song prompt, lyrics and loop map |
+| [video/](video/song-scene-prompts.md) | Scene prompts for the bhajan, and for the [story](video/shot-prompts.md) |
+| [thumbnail/](thumbnail/thumbnail.md) | Thumbnail words, layout and prompts |
+| [seo/](seo/upload-details.md) | Titles, descriptions, tags, chapters and captions |
+| [references.md](references.md) | Sources and what still needs checking |
+
+**Status:** first draft. No song, picture or video has been made yet.

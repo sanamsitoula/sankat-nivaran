@@ -1,0 +1,90 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "बड़े फ़ैसले से पहले मन काँपे?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "First refrain: थक गया मन, गौरी माँ, छाँव देना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "Verse 1: सीढ़ी पे बैठी, हाथ हैं ठंडे",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns, one more instrument",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "Verse 2: पर्वत की बेटी, धीरज की रानी",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "विवाह के दिन रुक्मिणी ने देवी से बस एक बात कही। क्या?",
+   "opens": [
+    "story"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Verse 3 with story pictures: एक ही बात मैं माँ से कहूँगी, साथ रहो तुम, थामे ये कंधे",
+   "opens": [],
+   "closes": [
+    "story"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "What small step can I take today? मेरे भी भीतर ज्योत जली है",
+   "opens": [
+    "step"
+   ],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "Refrain changes: छाँव मिली है, गौरी माँ, मन ये ठहरा. Then a calm chant",
+   "opens": [],
+   "closes": [
+    "step",
+    "main"
+   ]
+  }
+ ]
+}

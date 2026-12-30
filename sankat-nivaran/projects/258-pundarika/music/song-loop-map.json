@@ -1,0 +1,90 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "भगवान के लिए समय नहीं, घर में सेवा है?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "First refrain: मन ये भारी, कान्हा, थाम लेना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "Verse 1: थाली सजी थी, छूटी है पूजा",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns, one more instrument",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "Verse 2: माखन की हाँडी, हँसती अटारी",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "भगवान द्वार पर आए। भक्त ने उन्हें ईंट पर क्यों खड़ा रखा?",
+   "opens": [
+    "story"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Verse 3 with story pictures: ईंट पे ठहरे द्वार पे तुम ही, सेवा का सुर ही तुमको है सूझा",
+   "opens": [],
+   "closes": [
+    "story"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "What small step can I take today? सेवा में जितना आज करूँगा",
+   "opens": [
+    "step"
+   ],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "Refrain changes: मन है हल्का, कान्हा, साथ हो तुम. Then a calm chant",
+   "opens": [],
+   "closes": [
+    "step",
+    "main"
+   ]
+  }
+ ]
+}

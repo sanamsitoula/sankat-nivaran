@@ -1,0 +1,129 @@
+# 139 music: राह धुँधली, धर्मराज, दीप देना
+
+**For:** जिससे प्यार है, उसके लिए क्या दे सकते हैं? **Mantra:** ॐ धर्मराजाय नमः. **Length:** about 5 minutes. **Status:** first draft of the prompt; song not made yet.
+
+## One prompt: copy all of it
+
+```text
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. Text in [brackets] is direction only: never sing it. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ धर्मराजाय नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ धर्मराजाय नमः = om dhar-ma-raa-jaa-ya na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+LYRICS:
+
+[Intro: solo male voice, tanpura only, starts at once]
+ॐ धर्मराजाय नमः
+
+[Spoken: soft and clear]
+जिससे प्यार है, उसके लिए क्या दे सकते हैं?
+
+[Chorus]
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+राह धुँधली, धर्मराज, दीप देना
+
+[Verse 1: solo voice, light tabla]
+आधी ये साँसें नाम तुम्हारे
+आधे ही दिन हैं, साथ गुज़ारें
+रुरु ने जैसे हँसकर दिया था
+हम भी तो डर को साथ उतारें
+
+[Chorus]
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+राह धुँधली, धर्मराज, दीप देना
+
+[Verse 2: bansuri between lines]
+धर्म के राजा, न्याय तुम्हारा
+समय ने सबको पार उतारा
+जो भी मिला है, प्रेम से जी लें
+इतना सिखा दो, यही सहारा
+
+[Break, spoken: music almost stops]
+रुरु ने अपने जीवन का आधा भाग किसे दिया?
+
+[Verse 3: very soft]
+आधी ये साँसें नाम तुम्हारे
+आधे ही दिन हैं, साथ गुज़ारें
+रुरु ने जैसे हँसकर दिया था
+हम भी तो डर को साथ उतारें
+
+[Instrumental: short bansuri and santoor]
+
+[Verse 4: warm, small chorus joins]
+रूठे हुए को पास बुलाएँ
+भूल हुई जो, मान भी जाएँ
+जहाँ न सुरक्षा, दूर भी जाऊँ
+प्रेम में अपना मान बचाएँ
+
+[Final Chorus: small family chorus]
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+राह दिखी है, धर्मराज, साथ हो तुम
+
+[Chant: steady, voice and small chorus together]
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+ॐ धर्मराजाय नमः
+
+[Outro: solo voice and tanpura, gentle fade]
+ॐ धर्मराजाय नमः
+```
+
+## Retention loop
+
+Calm mode: a new verse, sound or picture, never a sudden effect. Times are estimates until the song is made.
+
+| Time | Stage | What happens |
+|---|---|---|
+| 0:00 | Hook | जिससे प्यार है, उसके लिए क्या दे सकते हैं? |
+| 0:20 | Curiosity | First refrain: राह धुँधली, धर्मराज, दीप देना |
+| 0:48 | Curiosity | Verse 1: आधी ये साँसें नाम तुम्हारे |
+| 1:20 | Curiosity | Refrain returns, one more instrument |
+| 1:48 | Curiosity | Verse 2: धर्म के राजा, न्याय तुम्हारा |
+| 2:20 | Rehook | रुरु ने अपने जीवन का आधा भाग किसे दिया? |
+| 2:32 | Payoff | Verse 3 with story pictures: रुरु ने जैसे हँसकर दिया था, हम भी तो डर को साथ उतारें |
+| 3:16 | Rehook | What small step can I take today? रूठे हुए को पास बुलाएँ |
+| 3:52 | Final | Refrain changes: राह दिखी है, धर्मराज, साथ हो तुम. Then a calm chant |
+
+Timed map: [song-loop-map.json](song-loop-map.json).
+
+## Full video: about 15 minutes
+
+Play the same recording three times. The words stay the same; the pictures change. Keep the video longer than 10 minutes.
+
+| Round | Time | Pictures |
+|---|---|---|
+| 1. The person | 0:00 to 5:00 | A person like the viewer brings the problem |
+| 2. The story | 5:00 to 10:00 | रुरु और प्रमद्वरा, told only in pictures |
+| 3. The prayer | 10:00 to 15:00 | Lamp, यमराज, large lyrics for singing along |
+
+- Near 4:48 show on screen: **रुरु ने अपने जीवन का आधा भाग किसे दिया?**
+- Near 9:48 show on screen: **देवदूत ने क्या शर्त रखी?**
+- Final minute: slow pictures, no new question. End in peace.
+
+## Lyrics recheck
+
+- **Sanskrit:** ॐ धर्मराजाय नमः. A simple name salutation. It means: धर्मराज को नमस्कार. A Sanskrit teacher should check it before recording.
+- **Hindi:** new lyrics written for this channel. Verse 1 belongs only to this topic. Verses 2 and 4 are shared with some other यमराज or "Family and relationships" songs, so do not publish two songs with the same verse close together.
+- After downloading, use the [quality check](../../../sanskrit_quality_check.md) and the [pronunciation guide](../../../sanskrit_pronunciation.md).

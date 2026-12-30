@@ -1,0 +1,156 @@
+{
+ "format": "long",
+ "duration": 148,
+ "bridge": [
+  "blue"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 9,
+   "stage": "hook",
+   "line": "Last day of his life, and he does not run. Why?",
+   "opens": [
+    "why"
+   ],
+   "closes": []
+  },
+  {
+   "start": 9,
+   "end": 21,
+   "stage": "curiosity",
+   "line": "Shiva asks the parents a hard question",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 21,
+   "end": 30,
+   "stage": "rehook",
+   "line": "Long life without virtue, or sixteen good years?",
+   "opens": [
+    "choice"
+   ],
+   "closes": []
+  },
+  {
+   "start": 30,
+   "end": 40,
+   "stage": "payoff",
+   "line": "They choose the virtuous son",
+   "opens": [],
+   "closes": [
+    "choice"
+   ]
+  },
+  {
+   "start": 40,
+   "end": 48,
+   "stage": "rehook",
+   "line": "Why are his parents weeping?",
+   "opens": [
+    "weep"
+   ],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 58,
+   "stage": "payoff",
+   "line": "He learns the truth and goes to Shiva",
+   "opens": [],
+   "closes": [
+    "weep"
+   ]
+  },
+  {
+   "start": 58,
+   "end": 66,
+   "stage": "rehook",
+   "line": "Yama arrives. What will the boy do?",
+   "opens": [
+    "yama"
+   ],
+   "closes": []
+  },
+  {
+   "start": 66,
+   "end": 76,
+   "stage": "payoff",
+   "line": "He holds on; the noose falls around the shivling too",
+   "opens": [
+    "noose"
+   ],
+   "closes": [
+    "yama"
+   ]
+  },
+  {
+   "start": 76,
+   "end": 77,
+   "stage": "rehook",
+   "line": "What will happen now?",
+   "opens": [
+    "now"
+   ],
+   "closes": []
+  },
+  {
+   "start": 77,
+   "end": 93,
+   "stage": "payoff",
+   "line": "Mahadev stops Death",
+   "opens": [],
+   "closes": [
+    "noose",
+    "now",
+    "why"
+   ]
+  },
+  {
+   "start": 93,
+   "end": 99,
+   "stage": "rehook",
+   "line": "If Death stops, how will the world go on?",
+   "opens": [
+    "world"
+   ],
+   "closes": []
+  },
+  {
+   "start": 99,
+   "end": 112,
+   "stage": "payoff",
+   "line": "Yama lives again; it was fear that was removed",
+   "opens": [
+    "me"
+   ],
+   "closes": [
+    "world"
+   ]
+  },
+  {
+   "start": 112,
+   "end": 116,
+   "stage": "rehook",
+   "line": "Someone at home is ill today: what then?",
+   "opens": [
+    "ill"
+   ],
+   "closes": []
+  },
+  {
+   "start": 116,
+   "end": 148,
+   "stage": "final",
+   "line": "Treatment and prayer together, no blame, not alone; next: the blue throat",
+   "opens": [
+    "blue"
+   ],
+   "closes": [
+    "me",
+    "ill"
+   ]
+  }
+ ]
+}

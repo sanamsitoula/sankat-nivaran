@@ -1,0 +1,253 @@
+{
+ "format": "long",
+ "duration": 415,
+ "bridge": [
+  "why1"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 26,
+   "stage": "hook",
+   "line": "Eighteenth refusal; the idol on his desk has a broken tusk. Where did it go?",
+   "opens": [
+    "which",
+    "tusk",
+    "arun"
+   ],
+   "closes": []
+  },
+  {
+   "start": 26,
+   "end": 44,
+   "stage": "curiosity",
+   "line": "Dressed every morning, nowhere to go",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 44,
+   "end": 57,
+   "stage": "rehook",
+   "line": "The prayer is named. Why Ganesha?",
+   "opens": [
+    "first"
+   ],
+   "closes": [
+    "which"
+   ]
+  },
+  {
+   "start": 57,
+   "end": 73,
+   "stage": "curiosity",
+   "line": "Ganesha guards the door, Parashurama arrives",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 73,
+   "end": 84,
+   "stage": "rehook",
+   "line": "Who could make Parashurama wait?",
+   "opens": [
+    "door"
+   ],
+   "closes": []
+  },
+  {
+   "start": 84,
+   "end": 95,
+   "stage": "payoff",
+   "line": "Nobody: words become war, the axe flies",
+   "opens": [],
+   "closes": [
+    "door"
+   ]
+  },
+  {
+   "start": 95,
+   "end": 105,
+   "stage": "rehook",
+   "line": "It is his father's axe. Will he stop it?",
+   "opens": [
+    "axe"
+   ],
+   "closes": []
+  },
+  {
+   "start": 105,
+   "end": 133,
+   "stage": "payoff",
+   "line": "He took the blow to honour his father's gift",
+   "opens": [],
+   "closes": [
+    "axe"
+   ]
+  },
+  {
+   "start": 133,
+   "end": 149,
+   "stage": "rehook",
+   "line": "Is a broken thing of any use?",
+   "opens": [
+    "use"
+   ],
+   "closes": []
+  },
+  {
+   "start": 149,
+   "end": 160,
+   "stage": "rehook",
+   "line": "Vyasa is stuck too. Who will write?",
+   "opens": [
+    "who"
+   ],
+   "closes": []
+  },
+  {
+   "start": 160,
+   "end": 167,
+   "stage": "payoff",
+   "line": "Ganesha comes",
+   "opens": [],
+   "closes": [
+    "who"
+   ]
+  },
+  {
+   "start": 167,
+   "end": 179,
+   "stage": "rehook",
+   "line": "He sets an almost impossible condition",
+   "opens": [
+    "cond"
+   ],
+   "closes": []
+  },
+  {
+   "start": 179,
+   "end": 190,
+   "stage": "payoff",
+   "line": "Vyasa answers with one of his own",
+   "opens": [],
+   "closes": [
+    "cond"
+   ]
+  },
+  {
+   "start": 190,
+   "end": 207,
+   "stage": "curiosity",
+   "line": "Hard verses make even Ganesha pause",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 207,
+   "end": 216,
+   "stage": "rehook",
+   "line": "The pen breaks. Writing must not stop",
+   "opens": [
+    "brk"
+   ],
+   "closes": []
+  },
+  {
+   "start": 216,
+   "end": 236,
+   "stage": "payoff",
+   "line": "The broken tusk becomes the pen",
+   "opens": [],
+   "closes": [
+    "brk",
+    "tusk",
+    "use",
+    "first"
+   ]
+  },
+  {
+   "start": 236,
+   "end": 301,
+   "stage": "rehook",
+   "line": "Its first word says where to begin. Which word?",
+   "opens": [
+    "sing"
+   ],
+   "closes": []
+  },
+  {
+   "start": 301,
+   "end": 315,
+   "stage": "payoff",
+   "line": "Bow first: pause, then begin",
+   "opens": [],
+   "closes": [
+    "sing"
+   ]
+  },
+  {
+   "start": 315,
+   "end": 318,
+   "stage": "rehook",
+   "line": "How should this mantra be chanted?",
+   "opens": [
+    "how"
+   ],
+   "closes": []
+  },
+  {
+   "start": 318,
+   "end": 351,
+   "stage": "payoff",
+   "line": "Meaning, why, how, and where the full mantra is",
+   "opens": [],
+   "closes": [
+    "how"
+   ]
+  },
+  {
+   "start": 351,
+   "end": 356,
+   "stage": "rehook",
+   "line": "Next morning he did not send the nineteenth application. Why?",
+   "opens": [
+    "nine"
+   ],
+   "closes": []
+  },
+  {
+   "start": 356,
+   "end": 378,
+   "stage": "payoff",
+   "line": "The refusals held the next lesson",
+   "opens": [],
+   "closes": [
+    "nine",
+    "arun"
+   ]
+  },
+  {
+   "start": 378,
+   "end": 385,
+   "stage": "rehook",
+   "line": "And your own stuck work?",
+   "opens": [
+    "you"
+   ],
+   "closes": []
+  },
+  {
+   "start": 385,
+   "end": 415,
+   "stage": "final",
+   "line": "Pausing is not defeat; next: why is he worshipped first?",
+   "opens": [
+    "why1"
+   ],
+   "closes": [
+    "you"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "When nobody listens, who will hear?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Refrain: the plea",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "rehook",
+   "line": "Everyone has left. What remains?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "payoff",
+   "line": "Trust remains",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 140,
+   "end": 150,
+   "stage": "rehook",
+   "line": "Will my call reach Him?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 150,
+   "end": 196,
+   "stage": "curiosity",
+   "line": "No bargain, only one request",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 196,
+   "end": 213,
+   "stage": "payoff",
+   "line": "He heard the elephant's call and came",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 213,
+   "end": 230,
+   "stage": "rehook",
+   "line": "Will He hear mine too?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 230,
+   "end": 300,
+   "stage": "final",
+   "line": "\"No one is with me\" becomes \"You are with me\"; then a calm chant",
+   "opens": [],
+   "closes": [
+    "c",
+    "main"
+   ]
+  }
+ ]
+}

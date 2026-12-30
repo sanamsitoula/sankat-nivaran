@@ -1,0 +1,94 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "When courage breaks, who will remind me?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Refrain: the plea",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "rehook",
+   "line": "I doubt myself. Did Hanuman ever sit silent too?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "payoff",
+   "line": "Yes. He sat apart, his own strength forgotten",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 140,
+   "end": 150,
+   "stage": "rehook",
+   "line": "Is there any strength in me too?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 150,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Reminded, he rose and crossed the sea",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 230,
+   "stage": "rehook",
+   "line": "Will you remind me too?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 230,
+   "end": 300,
+   "stage": "final",
+   "line": "\"My heart has lost\" becomes \"courage has come\"; then a calm chant",
+   "opens": [],
+   "closes": [
+    "c",
+    "main"
+   ]
+  }
+ ]
+}

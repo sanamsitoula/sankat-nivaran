@@ -1,0 +1,226 @@
+{
+ "format": "long",
+ "duration": 167,
+ "bridge": [
+  "song"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 5,
+   "stage": "hook",
+   "line": "Why did the one who could leap sit silent?",
+   "opens": [
+    "silent"
+   ],
+   "closes": []
+  },
+  {
+   "start": 5,
+   "end": 14,
+   "stage": "curiosity",
+   "line": "You too: others see it, you do not",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 14,
+   "end": 21,
+   "stage": "curiosity",
+   "line": "The mantra for broken courage",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 21,
+   "end": 28,
+   "stage": "curiosity",
+   "line": "Even Hanuman needed a reminder",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 28,
+   "end": 35,
+   "stage": "curiosity",
+   "line": "A hundred yojanas of water",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 35,
+   "end": 39,
+   "stage": "rehook",
+   "line": "Who can cross?",
+   "opens": [
+    "cross"
+   ],
+   "closes": []
+  },
+  {
+   "start": 39,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Each one falls short",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 54,
+   "stage": "payoff",
+   "line": "Angada can reach, but may not return",
+   "opens": [],
+   "closes": [
+    "cross"
+   ]
+  },
+  {
+   "start": 54,
+   "end": 58,
+   "stage": "rehook",
+   "line": "Will the search end here?",
+   "opens": [
+    "end"
+   ],
+   "closes": []
+  },
+  {
+   "start": 58,
+   "end": 65,
+   "stage": "curiosity",
+   "line": "Jambavan turns to the silent one",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 65,
+   "end": 69,
+   "stage": "rehook",
+   "line": "Why had he said nothing?",
+   "opens": [
+    "why"
+   ],
+   "closes": []
+  },
+  {
+   "start": 69,
+   "end": 79,
+   "stage": "curiosity",
+   "line": "A child full of mischief",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 79,
+   "end": 87,
+   "stage": "curiosity",
+   "line": "He will forget his strength",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 87,
+   "end": 92,
+   "stage": "payoff",
+   "line": "It was not gone, only forgotten",
+   "opens": [],
+   "closes": [
+    "why",
+    "silent"
+   ]
+  },
+  {
+   "start": 92,
+   "end": 95,
+   "stage": "rehook",
+   "line": "What did Jambavan say?",
+   "opens": [
+    "say"
+   ],
+   "closes": []
+  },
+  {
+   "start": 95,
+   "end": 105,
+   "stage": "payoff",
+   "line": "He reminds, he does not scold",
+   "opens": [],
+   "closes": [
+    "say"
+   ]
+  },
+  {
+   "start": 105,
+   "end": 109,
+   "stage": "curiosity",
+   "line": "Everyone looks to him",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 109,
+   "end": 117,
+   "stage": "curiosity",
+   "line": "He rises, the sea seems small",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 117,
+   "end": 121,
+   "stage": "payoff",
+   "line": "The leap",
+   "opens": [],
+   "closes": [
+    "end"
+   ]
+  },
+  {
+   "start": 121,
+   "end": 128,
+   "stage": "rehook",
+   "line": "What use is this to us?",
+   "opens": [
+    "us"
+   ],
+   "closes": []
+  },
+  {
+   "start": 128,
+   "end": 136,
+   "stage": "curiosity",
+   "line": "Asleep, not gone",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 136,
+   "end": 143,
+   "stage": "curiosity",
+   "line": "Eleven names, one small step",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 143,
+   "end": 153,
+   "stage": "curiosity",
+   "line": "Support is not defeat",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 153,
+   "end": 167,
+   "stage": "final",
+   "line": "Be their Jambavan today; the mantra bhajan is next",
+   "opens": [
+    "song"
+   ],
+   "closes": [
+    "us"
+   ]
+  }
+ ]
+}

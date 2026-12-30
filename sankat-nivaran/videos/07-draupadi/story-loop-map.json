@@ -1,0 +1,189 @@
+{
+ "format": "long",
+ "duration": 614,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 8,
+   "stage": "hook",
+   "line": "She did no wrong. Why did wrong come to her?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 8,
+   "end": 27,
+   "stage": "curiosity",
+   "line": "Draupadi asked the same about God's justice, and the answer may surprise you",
+   "opens": [
+    "ans"
+   ],
+   "closes": []
+  },
+  {
+   "start": 27,
+   "end": 42,
+   "stage": "curiosity",
+   "line": "One signature: Sita trusts, and pays for it",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 42,
+   "end": 70,
+   "stage": "curiosity",
+   "line": "He posts pictures with a new car; the bank calls her",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 70,
+   "end": 98,
+   "stage": "curiosity",
+   "line": "A queen sits on the forest floor while the wrongdoer enjoys the palace",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 98,
+   "end": 127,
+   "stage": "curiosity",
+   "line": "Draupadi says what people still fear to say",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 127,
+   "end": 137,
+   "stage": "curiosity",
+   "line": "Good people suffer, the wicked are happy",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 137,
+   "end": 147,
+   "stage": "rehook",
+   "line": "She questioned God's justice. Was she punished?",
+   "opens": [
+    "pun"
+   ],
+   "closes": []
+  },
+  {
+   "start": 147,
+   "end": 163,
+   "stage": "payoff",
+   "line": "No. Scripture kept her whole question",
+   "opens": [],
+   "closes": [
+    "pun"
+   ]
+  },
+  {
+   "start": 163,
+   "end": 175,
+   "stage": "rehook",
+   "line": "Did Yudhishthira blame her past sins?",
+   "opens": [
+    "sin"
+   ],
+   "closes": []
+  },
+  {
+   "start": 175,
+   "end": 225,
+   "stage": "payoff",
+   "line": "No. Actions bear fruit, but their full secret is a mystery even to the gods",
+   "opens": [],
+   "closes": [
+    "sin"
+   ]
+  },
+  {
+   "start": 225,
+   "end": 236,
+   "stage": "rehook",
+   "line": "If the fruit cannot be seen, why stay good?",
+   "opens": [
+    "why"
+   ],
+   "closes": []
+  },
+  {
+   "start": 236,
+   "end": 275,
+   "stage": "payoff",
+   "line": "Goodness is not a trade; it is who you are",
+   "opens": [],
+   "closes": [
+    "why",
+    "ans"
+   ]
+  },
+  {
+   "start": 275,
+   "end": 282,
+   "stage": "rehook",
+   "line": "So must a good person silently bear everything?",
+   "opens": [
+    "bear"
+   ],
+   "closes": []
+  },
+  {
+   "start": 282,
+   "end": 316,
+   "stage": "payoff",
+   "line": "No. The Pandavas stood up for their right, and Sita takes out the papers",
+   "opens": [],
+   "closes": [
+    "bear"
+   ]
+  },
+  {
+   "start": 316,
+   "end": 339,
+   "stage": "rehook",
+   "line": "The war is won, but five sons are gone. What can anyone say to God?",
+   "opens": [
+    "god"
+   ],
+   "closes": []
+  },
+  {
+   "start": 339,
+   "end": 390,
+   "stage": "payoff",
+   "line": "Kunti remembers every danger, and who stood with them",
+   "opens": [],
+   "closes": [
+    "god"
+   ]
+  },
+  {
+   "start": 390,
+   "end": 399,
+   "stage": "rehook",
+   "line": "So why do bad things happen to good people? No one can give the full account. What can we keep?",
+   "opens": [
+    "keep"
+   ],
+   "closes": []
+  },
+  {
+   "start": 399,
+   "end": 614,
+   "stage": "final",
+   "line": "Three things to keep, then Kunti's own prayer",
+   "opens": [],
+   "closes": [
+    "main",
+    "keep"
+   ]
+  }
+ ]
+}

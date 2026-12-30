@@ -1,0 +1,153 @@
+{
+ "format": "long",
+ "duration": 249,
+ "bridge": [
+  "gate"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 16,
+   "stage": "hook",
+   "line": "Gods stop, a child walks on: why was he not afraid?",
+   "opens": [
+    "brave"
+   ],
+   "closes": []
+  },
+  {
+   "start": 16,
+   "end": 45,
+   "stage": "curiosity",
+   "line": "His enemy is his father, who has a boon against every death",
+   "opens": [
+    "boon"
+   ],
+   "closes": []
+  },
+  {
+   "start": 45,
+   "end": 72,
+   "stage": "curiosity",
+   "line": "A voice in his own house; elephants, snakes, fire",
+   "opens": [
+    "survive"
+   ],
+   "closes": []
+  },
+  {
+   "start": 72,
+   "end": 80,
+   "stage": "payoff",
+   "line": "Every time he lives, and the father starts to fear",
+   "opens": [],
+   "closes": [
+    "survive"
+   ]
+  },
+  {
+   "start": 80,
+   "end": 94,
+   "stage": "rehook",
+   "line": "If God is everywhere, why not in this pillar?",
+   "opens": [
+    "pillar"
+   ],
+   "closes": []
+  },
+  {
+   "start": 94,
+   "end": 105,
+   "stage": "payoff",
+   "line": "The roar, and Narasimha",
+   "opens": [],
+   "closes": [
+    "pillar"
+   ]
+  },
+  {
+   "start": 105,
+   "end": 109,
+   "stage": "rehook",
+   "line": "The boon still stands: how can he be killed?",
+   "opens": [
+    "how"
+   ],
+   "closes": []
+  },
+  {
+   "start": 109,
+   "end": 132,
+   "stage": "payoff",
+   "line": "Each condition is met, one by one",
+   "opens": [],
+   "closes": [
+    "boon",
+    "how"
+   ]
+  },
+  {
+   "start": 132,
+   "end": 155,
+   "stage": "rehook",
+   "line": "The enemy is dead, but the anger is not",
+   "opens": [
+    "anger"
+   ],
+   "closes": []
+  },
+  {
+   "start": 155,
+   "end": 179,
+   "stage": "payoff",
+   "line": "The child bows, the hand rests on his head",
+   "opens": [],
+   "closes": [
+    "anger"
+   ]
+  },
+  {
+   "start": 179,
+   "end": 187,
+   "stage": "rehook",
+   "line": "Nobody expected what he asked for",
+   "opens": [
+    "asked"
+   ],
+   "closes": []
+  },
+  {
+   "start": 187,
+   "end": 205,
+   "stage": "payoff",
+   "line": "He asks for his father",
+   "opens": [],
+   "closes": [
+    "asked"
+   ]
+  },
+  {
+   "start": 205,
+   "end": 209,
+   "stage": "rehook",
+   "line": "So why was Prahlada not afraid?",
+   "opens": [
+    "answer"
+   ],
+   "closes": []
+  },
+  {
+   "start": 209,
+   "end": 249,
+   "stage": "final",
+   "line": "Trust greater than fear; forgiving is not going on being hurt; bridge: the gatekeeper",
+   "opens": [
+    "gate"
+   ],
+   "closes": [
+    "brave",
+    "answer"
+   ]
+  }
+ ]
+}

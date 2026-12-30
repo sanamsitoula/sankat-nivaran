@@ -1,0 +1,157 @@
+{
+ "format": "long",
+ "duration": 166,
+ "bridge": [
+  "curse"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 8.3,
+   "stage": "hook",
+   "line": "Leg in the crocodile's jaws; his family is leaving",
+   "opens": [
+    "survive"
+   ],
+   "closes": []
+  },
+  {
+   "start": 8.3,
+   "end": 15.8,
+   "stage": "curiosity",
+   "line": "One call, and the Lord came. What was in that call?",
+   "opens": [
+    "call"
+   ],
+   "closes": []
+  },
+  {
+   "start": 15.8,
+   "end": 36.2,
+   "stage": "curiosity",
+   "line": "King of elephants, lions flee; a joyful family day at the lake",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 36.2,
+   "end": 52.6,
+   "stage": "curiosity",
+   "line": "Something seizes his leg; strength and family both fail",
+   "opens": [
+    "who"
+   ],
+   "closes": []
+  },
+  {
+   "start": 52.6,
+   "end": 64,
+   "stage": "curiosity",
+   "line": "A thousand years; the water is the enemy's home",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 64,
+   "end": 72.8,
+   "stage": "curiosity",
+   "line": "Neither my strength nor my family. Then who?",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 72.8,
+   "end": 80.5,
+   "stage": "curiosity",
+   "line": "A prayer wakes that he never learned in this life",
+   "opens": [
+    "prayer"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80.5,
+   "end": 96.1,
+   "stage": "payoff",
+   "line": "The lotus, the call, the sky opens: Vishnu on Garuda",
+   "opens": [],
+   "closes": [
+    "who"
+   ]
+  },
+  {
+   "start": 96.1,
+   "end": 106.5,
+   "stage": "payoff",
+   "line": "The Lord steps down, the chakra frees him",
+   "opens": [],
+   "closes": [
+    "survive"
+   ]
+  },
+  {
+   "start": 106.5,
+   "end": 111.4,
+   "stage": "rehook",
+   "line": "If that crocodile had truly been a crocodile",
+   "opens": [
+    "croc"
+   ],
+   "closes": []
+  },
+  {
+   "start": 111.4,
+   "end": 120.7,
+   "stage": "payoff",
+   "line": "It was Huhu, a cursed gandharva, and he is freed too",
+   "opens": [],
+   "closes": [
+    "croc"
+   ]
+  },
+  {
+   "start": 120.7,
+   "end": 125.7,
+   "stage": "rehook",
+   "line": "And Gajendra? He too had been someone else",
+   "opens": [
+    "king"
+   ],
+   "closes": []
+  },
+  {
+   "start": 125.7,
+   "end": 136.9,
+   "stage": "payoff",
+   "line": "King Indradyumna; the prayer came from that life",
+   "opens": [],
+   "closes": [
+    "king",
+    "prayer"
+   ]
+  },
+  {
+   "start": 136.9,
+   "end": 139.1,
+   "stage": "rehook",
+   "line": "So what was in that call?",
+   "opens": [
+    "answer"
+   ],
+   "closes": []
+  },
+  {
+   "start": 139.1,
+   "end": 166,
+   "stage": "final",
+   "line": "No bargain, only trust; ask for help, keep one name; next: the curse",
+   "opens": [
+    "curse"
+   ],
+   "closes": [
+    "call",
+    "answer"
+   ]
+  }
+ ]
+}

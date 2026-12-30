@@ -1,0 +1,290 @@
+{
+ "format": "calm",
+ "duration": 1075,
+ "bridge": [
+  "tusk"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 35,
+   "stage": "hook",
+   "line": "Work keeps getting stuck: what can help me go on?",
+   "opens": [
+    "help"
+   ],
+   "closes": []
+  },
+  {
+   "start": 35,
+   "end": 70,
+   "stage": "curiosity",
+   "line": "Refrain",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 70,
+   "end": 135,
+   "stage": "curiosity",
+   "line": "Tired feet, unfinished work",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 135,
+   "end": 200,
+   "stage": "curiosity",
+   "line": "A small mouse carries a heavy rider",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 200,
+   "end": 265,
+   "stage": "curiosity",
+   "line": "The broken tusk became a pen",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 265,
+   "end": 335,
+   "stage": "payoff",
+   "line": "Light in the mind, our own effort, His hand",
+   "opens": [],
+   "closes": [
+    "help"
+   ]
+  },
+  {
+   "start": 335,
+   "end": 350,
+   "stage": "rehook",
+   "line": "Narada named twelve names: what are they?",
+   "opens": [
+    "names"
+   ],
+   "closes": []
+  },
+  {
+   "start": 350,
+   "end": 380,
+   "stage": "rehook",
+   "line": "Verse 1 sung in Sanskrit",
+   "opens": [
+    "v0"
+   ],
+   "closes": []
+  },
+  {
+   "start": 380,
+   "end": 395,
+   "stage": "payoff",
+   "line": "Verse 1 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v0"
+   ]
+  },
+  {
+   "start": 395,
+   "end": 425,
+   "stage": "rehook",
+   "line": "Verse 2 sung in Sanskrit",
+   "opens": [
+    "v1"
+   ],
+   "closes": []
+  },
+  {
+   "start": 425,
+   "end": 440,
+   "stage": "payoff",
+   "line": "Verse 2 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v1"
+   ]
+  },
+  {
+   "start": 440,
+   "end": 470,
+   "stage": "rehook",
+   "line": "Verse 3 sung in Sanskrit",
+   "opens": [
+    "v2"
+   ],
+   "closes": []
+  },
+  {
+   "start": 470,
+   "end": 485,
+   "stage": "payoff",
+   "line": "Verse 3 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v2"
+   ]
+  },
+  {
+   "start": 485,
+   "end": 515,
+   "stage": "rehook",
+   "line": "Verse 4 sung in Sanskrit",
+   "opens": [
+    "v3"
+   ],
+   "closes": []
+  },
+  {
+   "start": 515,
+   "end": 530,
+   "stage": "payoff",
+   "line": "Verse 4 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v3",
+    "names"
+   ]
+  },
+  {
+   "start": 530,
+   "end": 560,
+   "stage": "rehook",
+   "line": "Verse 5 sung in Sanskrit",
+   "opens": [
+    "v4"
+   ],
+   "closes": []
+  },
+  {
+   "start": 560,
+   "end": 575,
+   "stage": "payoff",
+   "line": "Verse 5 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v4"
+   ]
+  },
+  {
+   "start": 575,
+   "end": 605,
+   "stage": "rehook",
+   "line": "Verse 6 sung in Sanskrit",
+   "opens": [
+    "v5"
+   ],
+   "closes": []
+  },
+  {
+   "start": 605,
+   "end": 620,
+   "stage": "payoff",
+   "line": "Verse 6 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v5"
+   ]
+  },
+  {
+   "start": 620,
+   "end": 650,
+   "stage": "rehook",
+   "line": "Verse 7 sung in Sanskrit",
+   "opens": [
+    "v6"
+   ],
+   "closes": []
+  },
+  {
+   "start": 650,
+   "end": 665,
+   "stage": "payoff",
+   "line": "Verse 7 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v6"
+   ]
+  },
+  {
+   "start": 665,
+   "end": 695,
+   "stage": "rehook",
+   "line": "Verse 8 sung in Sanskrit",
+   "opens": [
+    "v7"
+   ],
+   "closes": []
+  },
+  {
+   "start": 695,
+   "end": 710,
+   "stage": "payoff",
+   "line": "Verse 8 second line repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v7"
+   ]
+  },
+  {
+   "start": 710,
+   "end": 782,
+   "stage": "rehook",
+   "line": "Names, rounds 1-2: a blank page, will the pen move?",
+   "opens": [
+    "letter"
+   ],
+   "closes": []
+  },
+  {
+   "start": 782,
+   "end": 854,
+   "stage": "payoff",
+   "line": "Rounds 3-4, the first letter appears",
+   "opens": [],
+   "closes": [
+    "letter"
+   ]
+  },
+  {
+   "start": 854,
+   "end": 926,
+   "stage": "rehook",
+   "line": "Rounds 5-6: will the page be filled?",
+   "opens": [
+    "page"
+   ],
+   "closes": []
+  },
+  {
+   "start": 926,
+   "end": 998,
+   "stage": "curiosity",
+   "line": "Rounds 7-8, words flow",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 998,
+   "end": 1034,
+   "stage": "curiosity",
+   "line": "Round 9, last line",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 1034,
+   "end": 1075,
+   "stage": "final",
+   "line": "The page is full; how did a broken tusk become a pen?",
+   "opens": [
+    "tusk"
+   ],
+   "closes": [
+    "page"
+   ]
+  }
+ ]
+}

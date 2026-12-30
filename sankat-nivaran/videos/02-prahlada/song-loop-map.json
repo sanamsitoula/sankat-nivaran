@@ -1,0 +1,94 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "When fear stands before me, who will be with me?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Refrain: the plea",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "rehook",
+   "line": "What can hold me through this night?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "payoff",
+   "line": "A child held on to one name",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 140,
+   "end": 150,
+   "stage": "rehook",
+   "line": "Are You in this pillar too?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 150,
+   "end": 196,
+   "stage": "payoff",
+   "line": "In the pillar, in every breath, inside me",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 230,
+   "stage": "rehook",
+   "line": "Will You tell me too, do not fear?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 230,
+   "end": 300,
+   "stage": "final",
+   "line": "Fear may still be near, but \"You are with me\"; then a calm chant",
+   "opens": [],
+   "closes": [
+    "c",
+    "main"
+   ]
+  }
+ ]
+}

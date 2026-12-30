@@ -1,0 +1,314 @@
+{
+ "format": "calm",
+ "duration": 1015,
+ "bridge": [
+  "boy"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 35,
+   "stage": "hook",
+   "line": "Illness at home, a frightened heart: whom can I call?",
+   "opens": [
+    "call"
+   ],
+   "closes": []
+  },
+  {
+   "start": 35,
+   "end": 70,
+   "stage": "curiosity",
+   "line": "Refrain",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 70,
+   "end": 135,
+   "stage": "curiosity",
+   "line": "A long night beside the bed",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 135,
+   "end": 200,
+   "stage": "curiosity",
+   "line": "Hands that shake, hands that hold",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 200,
+   "end": 265,
+   "stage": "rehook",
+   "line": "A boy of sixteen held on to Shiva: what happened?",
+   "opens": [
+    "boy"
+   ],
+   "closes": []
+  },
+  {
+   "start": 265,
+   "end": 335,
+   "stage": "payoff",
+   "line": "Not alone; stay with me through this night",
+   "opens": [],
+   "closes": [
+    "call"
+   ]
+  },
+  {
+   "start": 335,
+   "end": 350,
+   "stage": "rehook",
+   "line": "The great mantra speaks of a ripe fruit: why?",
+   "opens": [
+    "fruit"
+   ],
+   "closes": []
+  },
+  {
+   "start": 350,
+   "end": 365,
+   "stage": "rehook",
+   "line": "Phrase 1 sung",
+   "opens": [
+    "p0"
+   ],
+   "closes": []
+  },
+  {
+   "start": 365,
+   "end": 380,
+   "stage": "payoff",
+   "line": "Phrase 1 repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "p0"
+   ]
+  },
+  {
+   "start": 380,
+   "end": 395,
+   "stage": "rehook",
+   "line": "Phrase 2 sung",
+   "opens": [
+    "p1"
+   ],
+   "closes": []
+  },
+  {
+   "start": 395,
+   "end": 410,
+   "stage": "payoff",
+   "line": "Phrase 2 repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "p1"
+   ]
+  },
+  {
+   "start": 410,
+   "end": 425,
+   "stage": "rehook",
+   "line": "Phrase 3 sung",
+   "opens": [
+    "p2"
+   ],
+   "closes": []
+  },
+  {
+   "start": 425,
+   "end": 440,
+   "stage": "payoff",
+   "line": "Phrase 3 repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "p2"
+   ]
+  },
+  {
+   "start": 440,
+   "end": 455,
+   "stage": "rehook",
+   "line": "Phrase 4 sung",
+   "opens": [
+    "p3"
+   ],
+   "closes": []
+  },
+  {
+   "start": 455,
+   "end": 470,
+   "stage": "payoff",
+   "line": "Phrase 4 repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "p3",
+    "fruit"
+   ]
+  },
+  {
+   "start": 470,
+   "end": 500,
+   "stage": "rehook",
+   "line": "Verse 1 sung",
+   "opens": [
+    "v1"
+   ],
+   "closes": []
+  },
+  {
+   "start": 500,
+   "end": 515,
+   "stage": "payoff",
+   "line": "Verse 1: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v1"
+   ]
+  },
+  {
+   "start": 515,
+   "end": 545,
+   "stage": "rehook",
+   "line": "Verse 2 sung",
+   "opens": [
+    "v2"
+   ],
+   "closes": []
+  },
+  {
+   "start": 545,
+   "end": 560,
+   "stage": "payoff",
+   "line": "Verse 2: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v2"
+   ]
+  },
+  {
+   "start": 560,
+   "end": 590,
+   "stage": "rehook",
+   "line": "Verse 4 sung",
+   "opens": [
+    "v4"
+   ],
+   "closes": []
+  },
+  {
+   "start": 590,
+   "end": 605,
+   "stage": "payoff",
+   "line": "Verse 4: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v4"
+   ]
+  },
+  {
+   "start": 605,
+   "end": 635,
+   "stage": "rehook",
+   "line": "Verse 10 sung",
+   "opens": [
+    "v10"
+   ],
+   "closes": []
+  },
+  {
+   "start": 635,
+   "end": 650,
+   "stage": "payoff",
+   "line": "Verse 10: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v10"
+   ]
+  },
+  {
+   "start": 650,
+   "end": 680,
+   "stage": "rehook",
+   "line": "Verse 13 sung",
+   "opens": [
+    "v13"
+   ],
+   "closes": []
+  },
+  {
+   "start": 680,
+   "end": 695,
+   "stage": "payoff",
+   "line": "Verse 13: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v13"
+   ]
+  },
+  {
+   "start": 695,
+   "end": 725,
+   "stage": "rehook",
+   "line": "Verse 15 sung",
+   "opens": [
+    "v15"
+   ],
+   "closes": []
+  },
+  {
+   "start": 725,
+   "end": 740,
+   "stage": "payoff",
+   "line": "Verse 15: meaning appears, chorus answers",
+   "opens": [],
+   "closes": [
+    "v15"
+   ]
+  },
+  {
+   "start": 740,
+   "end": 821,
+   "stage": "rehook",
+   "line": "Jaap rounds 1-9: a dark room, will the window lighten?",
+   "opens": [
+    "window"
+   ],
+   "closes": []
+  },
+  {
+   "start": 821,
+   "end": 902,
+   "stage": "payoff",
+   "line": "Rounds 10-18, the window turns blue",
+   "opens": [],
+   "closes": [
+    "window"
+   ]
+  },
+  {
+   "start": 902,
+   "end": 983,
+   "stage": "rehook",
+   "line": "Rounds 19-27: will morning come?",
+   "opens": [
+    "dawn"
+   ],
+   "closes": []
+  },
+  {
+   "start": 983,
+   "end": 1015,
+   "stage": "final",
+   "line": "Morning. Who was the boy of sixteen?",
+   "opens": [],
+   "closes": [
+    "dawn"
+   ]
+  }
+ ]
+}

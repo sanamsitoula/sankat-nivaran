@@ -1,0 +1,152 @@
+{
+ "format": "long",
+ "duration": 188,
+ "bridge": [
+  "first"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 10,
+   "stage": "hook",
+   "line": "He could stop the axe; he did not. Why?",
+   "opens": [
+    "why"
+   ],
+   "closes": []
+  },
+  {
+   "start": 10,
+   "end": 32,
+   "stage": "curiosity",
+   "line": "Parashurama reaches Shiva's door and is told to wait",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 32,
+   "end": 49,
+   "stage": "curiosity",
+   "line": "A quarrel, a thrown axe, and Ganesha recognises it",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 49,
+   "end": 63,
+   "stage": "payoff",
+   "line": "It was his father's gift, so he took the blow",
+   "opens": [],
+   "closes": [
+    "why"
+   ]
+  },
+  {
+   "start": 63,
+   "end": 75,
+   "stage": "rehook",
+   "line": "Parvati sees her son: what will she do?",
+   "opens": [
+    "parvati"
+   ],
+   "closes": []
+  },
+  {
+   "start": 75,
+   "end": 81,
+   "stage": "payoff",
+   "line": "She forgives; but what became of the tusk?",
+   "opens": [
+    "tusk"
+   ],
+   "closes": [
+    "parvati"
+   ]
+  },
+  {
+   "start": 81,
+   "end": 99,
+   "stage": "rehook",
+   "line": "Vyasa's great work is stuck: who will write it?",
+   "opens": [
+    "who",
+    "stuck"
+   ],
+   "closes": []
+  },
+  {
+   "start": 99,
+   "end": 110,
+   "stage": "payoff",
+   "line": "Ganesha comes, with an almost impossible condition",
+   "opens": [
+    "cond"
+   ],
+   "closes": [
+    "who"
+   ]
+  },
+  {
+   "start": 110,
+   "end": 120,
+   "stage": "payoff",
+   "line": "Vyasa answers with a condition of his own",
+   "opens": [],
+   "closes": [
+    "cond"
+   ]
+  },
+  {
+   "start": 120,
+   "end": 136,
+   "stage": "curiosity",
+   "line": "Hard verses make even Ganesha pause",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 136,
+   "end": 144,
+   "stage": "rehook",
+   "line": "The pen breaks, and writing must not stop",
+   "opens": [
+    "pen"
+   ],
+   "closes": []
+  },
+  {
+   "start": 144,
+   "end": 155,
+   "stage": "payoff",
+   "line": "The broken tusk becomes the pen",
+   "opens": [],
+   "closes": [
+    "tusk",
+    "pen"
+   ]
+  },
+  {
+   "start": 155,
+   "end": 159,
+   "stage": "rehook",
+   "line": "Your own work is stuck today: what then?",
+   "opens": [
+    "mine"
+   ],
+   "closes": []
+  },
+  {
+   "start": 159,
+   "end": 188,
+   "stage": "final",
+   "line": "Pausing is not defeat; next: why is he named first?",
+   "opens": [
+    "first"
+   ],
+   "closes": [
+    "stuck",
+    "mine"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,278 @@
+{
+ "format": "calm",
+ "duration": 1060,
+ "bridge": [
+  "child"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 35,
+   "stage": "hook",
+   "line": "A child stood alone before fear: what held him?",
+   "opens": [
+    "held"
+   ],
+   "closes": []
+  },
+  {
+   "start": 35,
+   "end": 70,
+   "stage": "curiosity",
+   "line": "Refrain",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 70,
+   "end": 135,
+   "stage": "curiosity",
+   "line": "A dark night, a small sound",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 135,
+   "end": 200,
+   "stage": "curiosity",
+   "line": "Fire and poison lost",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 200,
+   "end": 265,
+   "stage": "curiosity",
+   "line": "In the pillar, in my heartbeat",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 265,
+   "end": 335,
+   "stage": "payoff",
+   "line": "The hand on his head, asked for mine too",
+   "opens": [],
+   "closes": [
+    "held"
+   ]
+  },
+  {
+   "start": 335,
+   "end": 350,
+   "stage": "rehook",
+   "line": "These are the words he sang: what do they say?",
+   "opens": [
+    "words"
+   ],
+   "closes": []
+  },
+  {
+   "start": 350,
+   "end": 383,
+   "stage": "rehook",
+   "line": "7.9.12 sung in Sanskrit",
+   "opens": [
+    "v0"
+   ],
+   "closes": []
+  },
+  {
+   "start": 383,
+   "end": 400,
+   "stage": "payoff",
+   "line": "7.9.12 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v0"
+   ]
+  },
+  {
+   "start": 400,
+   "end": 433,
+   "stage": "rehook",
+   "line": "7.9.16 sung in Sanskrit",
+   "opens": [
+    "v1"
+   ],
+   "closes": []
+  },
+  {
+   "start": 433,
+   "end": 450,
+   "stage": "payoff",
+   "line": "7.9.16 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v1"
+   ]
+  },
+  {
+   "start": 450,
+   "end": 483,
+   "stage": "rehook",
+   "line": "7.9.18 sung in Sanskrit",
+   "opens": [
+    "v2"
+   ],
+   "closes": []
+  },
+  {
+   "start": 483,
+   "end": 500,
+   "stage": "payoff",
+   "line": "7.9.18 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v2"
+   ]
+  },
+  {
+   "start": 500,
+   "end": 533,
+   "stage": "rehook",
+   "line": "7.9.22 sung in Sanskrit",
+   "opens": [
+    "v3"
+   ],
+   "closes": []
+  },
+  {
+   "start": 533,
+   "end": 550,
+   "stage": "payoff",
+   "line": "7.9.22 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v3"
+   ]
+  },
+  {
+   "start": 550,
+   "end": 583,
+   "stage": "rehook",
+   "line": "7.9.26 sung in Sanskrit",
+   "opens": [
+    "v4"
+   ],
+   "closes": []
+  },
+  {
+   "start": 583,
+   "end": 600,
+   "stage": "payoff",
+   "line": "7.9.26 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v4"
+   ]
+  },
+  {
+   "start": 600,
+   "end": 633,
+   "stage": "rehook",
+   "line": "7.9.5 sung in Sanskrit",
+   "opens": [
+    "v5"
+   ],
+   "closes": []
+  },
+  {
+   "start": 633,
+   "end": 650,
+   "stage": "payoff",
+   "line": "7.9.5 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v5"
+   ]
+  },
+  {
+   "start": 650,
+   "end": 683,
+   "stage": "rehook",
+   "line": "7.10.10 sung in Sanskrit",
+   "opens": [
+    "v6"
+   ],
+   "closes": []
+  },
+  {
+   "start": 683,
+   "end": 700,
+   "stage": "payoff",
+   "line": "7.10.10 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v6"
+   ]
+  },
+  {
+   "start": 700,
+   "end": 733,
+   "stage": "rehook",
+   "line": "5.18.9 sung in Sanskrit",
+   "opens": [
+    "v7"
+   ],
+   "closes": []
+  },
+  {
+   "start": 733,
+   "end": 750,
+   "stage": "payoff",
+   "line": "5.18.9 second half repeats, meaning appears",
+   "opens": [],
+   "closes": [
+    "v7",
+    "words"
+   ]
+  },
+  {
+   "start": 750,
+   "end": 818,
+   "stage": "rehook",
+   "line": "Jaap 1-27: a closed door, will morning come?",
+   "opens": [
+    "door"
+   ],
+   "closes": []
+  },
+  {
+   "start": 818,
+   "end": 885,
+   "stage": "curiosity",
+   "line": "Jaap 28-54, lamps",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 885,
+   "end": 953,
+   "stage": "curiosity",
+   "line": "Jaap 55-81, chorus",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 953,
+   "end": 1020,
+   "stage": "curiosity",
+   "line": "Jaap 82-108, light under the door",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 1020,
+   "end": 1060,
+   "stage": "final",
+   "line": "The door opens; how did a child go where gods could not?",
+   "opens": [
+    "child"
+   ],
+   "closes": [
+    "door"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+:root{--indigo:#1b1f4b;--night:#11143a;--violet:#4b3b78;--copper:#e8954a;--rust:#9a4a12;--ivory:#fff4e0;--paper:#fffaf1;--ink:#24223a;--soft:#5d5870;--line:#e2d3b8;--sindoor:#b92d1c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.75 Mukta,"Nirmala UI","Noto Sans Devanagari",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{font-family:"Baloo 2",Mukta,"Nirmala UI",sans-serif;line-height:1.3;color:var(--indigo);text-wrap:balance}
+h1{font-size:clamp(1.9rem,5vw,3rem);margin:0}
+h2{font-size:clamp(1.4rem,3vw,1.85rem);margin:2.6rem 0 .6rem}
+h3{font-size:1.2rem;margin:1.6rem 0 .3rem}
+h4,h5,h6{font-size:1.02rem;margin:1.4rem 0 .3rem}
+p{margin:.5rem 0 1rem;max-width:68ch}
+a{color:var(--rust);text-underline-offset:.2em}
+a:hover{color:var(--sindoor)}
+:focus-visible{outline:3px solid var(--sindoor);outline-offset:3px;border-radius:3px}
+.wrap{width:min(1080px,100% - 2.4rem);margin-inline:auto}
+article.wrap{padding-bottom:3rem}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:1rem;top:1rem;background:var(--ivory);padding:.6rem 1rem;z-index:9}
+.top{background:var(--night);display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;align-items:center;justify-content:space-between;padding:.5rem max(1.2rem,(100% - 1080px)/2)}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--ivory);text-decoration:none;font:700 1.25rem "Baloo 2",Mukta,sans-serif;min-height:44px}
+.brand b,.hero h1 b{color:var(--copper)}
+.brand:hover{color:var(--ivory)}
+.top nav{display:flex;flex-wrap:wrap}
+.top nav a{color:var(--ivory);text-decoration:none;padding:.5rem .7rem;min-height:44px;display:flex;align-items:center}
+.top nav a:hover{color:var(--copper)}
+.hero{position:relative;overflow:hidden;color:var(--ivory);background:linear-gradient(var(--night),var(--indigo) 46%,var(--violet) 74%,var(--indigo))}
+.hero .wrap{position:relative;padding:clamp(3rem,9vw,6.5rem) 0 clamp(3rem,8vw,5.5rem)}
+.hero h1{color:var(--ivory);font-size:clamp(3rem,10vw,5.6rem);line-height:1.1}
+.hero p{max-width:34rem;font-size:1.15rem}
+.hero .tag{color:var(--copper);font-size:1.35rem;font-weight:600;margin:.2rem 0 1.2rem}
+.scene{position:absolute;right:max(1rem,(100% - 1080px)/2);bottom:-2%;width:min(40%,420px)}
+.scene img{width:100%;height:auto;display:block}
+.find label{display:block;font-weight:600;margin-bottom:.3rem}
+.find input{width:min(100%,30rem);min-height:52px;font:inherit;padding:.5rem 1rem;border:2px solid var(--copper);border-radius:6px;background:var(--ivory);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.chip,.copy{font:600 1rem Mukta,sans-serif;min-height:44px;padding:.3rem .95rem;border:1.5px solid var(--indigo);border-radius:6px;background:transparent;color:var(--indigo);cursor:pointer}
+.chip:hover{background:var(--ivory)}
+.chip[aria-pressed=true]{background:var(--indigo);color:var(--ivory)}
+.group small{color:var(--soft);font-weight:400}
+.rows{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,20rem),1fr));column-gap:2.2rem}
+.rows li{border-top:1px solid var(--line)}
+.rows a{display:block;padding:.75rem 0;text-decoration:none;color:var(--ink);min-height:44px}
+.rows strong{display:block;font-weight:600;line-height:1.5}
+.rows span{color:var(--soft);font-size:.95rem}
+.rows a:hover strong{color:var(--sindoor);text-decoration:underline;text-underline-offset:.2em}
+.band{background:var(--ivory);margin-top:3rem;padding:.6rem 0 2.6rem}
+.steps{padding-left:1.4rem;max-width:68ch}
+.steps b{color:var(--rust);margin-right:.4rem}
+.head{background:linear-gradient(var(--indigo),var(--violet));color:var(--ivory);padding:1.6rem 0 2rem}
+.head h1{color:var(--ivory)}
+.head .path,.head .path a{color:#f2d9b6}
+.path{margin:0 0 .5rem;font-size:.95rem}
+.mantra{font-family:"Tiro Devanagari Sanskrit",Mukta,"Nirmala UI",serif}
+.mantra.big{font-size:clamp(1.35rem,4vw,1.9rem);color:var(--copper);margin:.6rem 0 0}
+.lead{font-size:1.2rem;margin-top:1.8rem}
+table{border-collapse:collapse;width:100%;font-size:1rem}
+th,td{text-align:left;vertical-align:top;padding:.6rem .8rem;border-bottom:1px solid var(--line)}
+thead th{background:var(--ivory);color:var(--indigo)}
+.facts{max-width:44rem;margin:1.4rem 0}
+.facts th{width:6.5rem;color:var(--rust)}
+.facts .mantra{font-size:1.25rem}
+.scroll{overflow-x:auto;margin:1rem 0}
+.scroll table{min-width:34rem;overflow-wrap:normal}
+.lyrics p{font-size:1.15rem;line-height:1.9}
+.kit details{border-top:1px solid var(--line)}
+.kit details:last-of-type{border-bottom:1px solid var(--line)}
+.kit summary{cursor:pointer;font-weight:600;font-size:1.1rem;padding:.7rem 0;min-height:44px;color:var(--indigo)}
+.kit summary:hover{color:var(--sindoor)}
+.doc{padding-bottom:1.5rem}
+.copybox{margin:1rem 0 1.4rem}
+.copybox pre{margin:.5rem 0 0;padding:1rem;background:#f6ead3;border-radius:6px;white-space:pre-wrap;font:400 .97rem/1.7 Mukta,"Nirmala UI",sans-serif;max-height:26rem;overflow:auto}
+.copy{background:var(--indigo);color:var(--ivory)}
+.copy:hover{background:var(--violet)}
+code{background:#f6ead3;padding:.05rem .35rem;border-radius:4px;font-size:.93em}
+blockquote{margin:1rem 0;padding-left:1rem;border-left:4px solid var(--copper)}
+footer{background:var(--night);color:var(--ivory);padding:2rem 0 2.6rem;margin-top:2rem}
+footer h2{color:var(--ivory);font-size:1.15rem;margin:1.4rem 0 .4rem}
+footer .tag{color:var(--copper);font-weight:600;font-size:1.2rem}
+.links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.links a{color:var(--ivory);display:inline-flex;align-items:center;min-height:44px}
+.links a:hover{color:var(--copper)}
+.missing{padding:4rem 0}
+[hidden]{display:none!important}
+@media(max-width:760px){.scene{display:none}.find input{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,0 +1,206 @@
+{
+ "format": "long",
+ "duration": 321,
+ "bridge": [
+  "blue"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 23,
+   "stage": "hook",
+   "line": "Eleven nights without sleep; the boy on the calendar is not afraid of Yama. Why?",
+   "opens": [
+    "which",
+    "boy",
+    "maya"
+   ],
+   "closes": []
+  },
+  {
+   "start": 23,
+   "end": 41,
+   "stage": "curiosity",
+   "line": "The kitchen tap that hides a sound",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 41,
+   "end": 54,
+   "stage": "rehook",
+   "line": "What does the Mahamrityunjaya mantra really ask for?",
+   "opens": [
+    "ask"
+   ],
+   "closes": [
+    "which"
+   ]
+  },
+  {
+   "start": 54,
+   "end": 81,
+   "stage": "rehook",
+   "line": "Long life without virtue, or sixteen good years?",
+   "opens": [
+    "choice"
+   ],
+   "closes": []
+  },
+  {
+   "start": 81,
+   "end": 91,
+   "stage": "payoff",
+   "line": "They choose the virtuous son",
+   "opens": [],
+   "closes": [
+    "choice"
+   ]
+  },
+  {
+   "start": 91,
+   "end": 101,
+   "stage": "rehook",
+   "line": "Why do his parents weep?",
+   "opens": [
+    "weep"
+   ],
+   "closes": []
+  },
+  {
+   "start": 101,
+   "end": 112,
+   "stage": "payoff",
+   "line": "He learns the truth and goes to Shiva",
+   "opens": [],
+   "closes": [
+    "weep"
+   ]
+  },
+  {
+   "start": 112,
+   "end": 132,
+   "stage": "rehook",
+   "line": "Yama arrives",
+   "opens": [
+    "yama"
+   ],
+   "closes": []
+  },
+  {
+   "start": 132,
+   "end": 149,
+   "stage": "payoff",
+   "line": "Mahadev appears",
+   "opens": [],
+   "closes": [
+    "yama",
+    "boy"
+   ]
+  },
+  {
+   "start": 149,
+   "end": 156,
+   "stage": "rehook",
+   "line": "If Death stops, how will the world go on?",
+   "opens": [
+    "world"
+   ],
+   "closes": []
+  },
+  {
+   "start": 156,
+   "end": 169,
+   "stage": "payoff",
+   "line": "Yama lives again; fear was removed",
+   "opens": [],
+   "closes": [
+    "world"
+   ]
+  },
+  {
+   "start": 169,
+   "end": 219,
+   "stage": "rehook",
+   "line": "The mantra is sung. Why does it speak of a fruit?",
+   "opens": [
+    "fruit"
+   ],
+   "closes": []
+  },
+  {
+   "start": 219,
+   "end": 231,
+   "stage": "payoff",
+   "line": "Freed as a ripe fruit leaves its stem",
+   "opens": [],
+   "closes": [
+    "fruit",
+    "ask"
+   ]
+  },
+  {
+   "start": 231,
+   "end": 233,
+   "stage": "rehook",
+   "line": "How should this mantra be chanted?",
+   "opens": [
+    "how"
+   ],
+   "closes": []
+  },
+  {
+   "start": 233,
+   "end": 266,
+   "stage": "payoff",
+   "line": "Meaning, why, how, and where the full mantra is",
+   "opens": [],
+   "closes": [
+    "how"
+   ]
+  },
+  {
+   "start": 266,
+   "end": 269,
+   "stage": "rehook",
+   "line": "That night Maya did not give the two o'clock medicine. Why?",
+   "opens": [
+    "two"
+   ],
+   "closes": []
+  },
+  {
+   "start": 269,
+   "end": 281,
+   "stage": "payoff",
+   "line": "Her daughter did. Maya was asleep",
+   "opens": [],
+   "closes": [
+    "two",
+    "maya"
+   ]
+  },
+  {
+   "start": 281,
+   "end": 290,
+   "stage": "rehook",
+   "line": "And if someone in your home is ill?",
+   "opens": [
+    "you"
+   ],
+   "closes": []
+  },
+  {
+   "start": 290,
+   "end": 321,
+   "stage": "final",
+   "line": "Treatment, no blame, not alone; next: the blue throat",
+   "opens": [
+    "blue"
+   ],
+   "closes": [
+    "you"
+   ]
+  }
+ ]
+}

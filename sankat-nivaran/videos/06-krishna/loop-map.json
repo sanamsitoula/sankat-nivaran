@@ -1,0 +1,162 @@
+{
+ "format": "calm",
+ "duration": 1312,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 13,
+   "stage": "hook",
+   "line": "Two in the night. The body is tired. Why does the mind not sleep?",
+   "opens": [
+    "rest"
+   ],
+   "closes": []
+  },
+  {
+   "start": 13,
+   "end": 32,
+   "stage": "curiosity",
+   "line": "Arjuna had this complaint, and Krishna's answer is not what we expect",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 32,
+   "end": 67,
+   "stage": "curiosity",
+   "line": "Ramesh smiles all day and counts all night",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 67,
+   "end": 76,
+   "stage": "rehook",
+   "line": "Is something wrong with me?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 76,
+   "end": 94,
+   "stage": "curiosity",
+   "line": "Even the great archer loses his grip",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 94,
+   "end": 168,
+   "stage": "payoff",
+   "line": "Gita 6.34: the mind is hard to hold, like the wind. Nothing is wrong with you",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 168,
+   "end": 191,
+   "stage": "rehook",
+   "line": "If it is wind, can it never be calmed?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 191,
+   "end": 267,
+   "stage": "payoff",
+   "line": "Gita 6.35: Krishna agrees, and gives two supports",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 267,
+   "end": 297,
+   "stage": "rehook",
+   "line": "I stop it and it runs away again. How do I practise?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 297,
+   "end": 381,
+   "stage": "payoff",
+   "line": "Gita 6.26: running is not failure; bringing it back is the practice",
+   "opens": [],
+   "closes": [
+    "c"
+   ]
+  },
+  {
+   "start": 381,
+   "end": 411,
+   "stage": "rehook",
+   "line": "Tomorrow's work is real. What about that?",
+   "opens": [
+    "d"
+   ],
+   "closes": []
+  },
+  {
+   "start": 411,
+   "end": 489,
+   "stage": "payoff",
+   "line": "Gita 2.47: the work is yours, the fruit is not. One task on paper",
+   "opens": [],
+   "closes": [
+    "d"
+   ]
+  },
+  {
+   "start": 489,
+   "end": 504,
+   "stage": "rehook",
+   "line": "And the pain that is here right now?",
+   "opens": [
+    "e"
+   ],
+   "closes": []
+  },
+  {
+   "start": 504,
+   "end": 602,
+   "stage": "payoff",
+   "line": "Gita 2.14: it comes and goes. Do not bear it alone",
+   "opens": [],
+   "closes": [
+    "e"
+   ]
+  },
+  {
+   "start": 602,
+   "end": 622,
+   "stage": "rehook",
+   "line": "I did all of it, and it is still heavy?",
+   "opens": [
+    "f"
+   ],
+   "closes": []
+  },
+  {
+   "start": 622,
+   "end": 1312,
+   "stage": "final",
+   "line": "Gita 18.66: do not grieve. Put the load down; then ten minutes of rest with no new question",
+   "opens": [],
+   "closes": [
+    "f",
+    "rest"
+   ]
+  }
+ ]
+}

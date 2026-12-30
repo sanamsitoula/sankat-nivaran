@@ -1,0 +1,94 @@
+{
+ "format": "calm",
+ "duration": 312,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "On a long night, who will stay awake with me?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Refrain: the plea",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "rehook",
+   "line": "Someone at home is ill. Who cares for the one who cares?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "payoff",
+   "line": "The prayer is also for those who serve",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 140,
+   "end": 150,
+   "stage": "rehook",
+   "line": "In that moment of fear, who came near?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 150,
+   "end": 196,
+   "stage": "payoff",
+   "line": "Shiva came to the boy who held Him",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 230,
+   "stage": "rehook",
+   "line": "Whatever happens, will You stay?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 230,
+   "end": 312,
+   "stage": "final",
+   "line": "\"Hold my hand\" becomes \"You are holding my hand\"; then a calm chant",
+   "opens": [],
+   "closes": [
+    "c",
+    "main"
+   ]
+  }
+ ]
+}

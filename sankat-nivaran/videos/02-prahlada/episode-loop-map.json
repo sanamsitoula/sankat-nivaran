@@ -1,0 +1,265 @@
+{
+ "format": "long",
+ "duration": 447,
+ "bridge": [
+  "gate"
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "Shaking hands; why was one child not afraid?",
+   "opens": [
+    "which",
+    "fear",
+    "asha"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 36,
+   "stage": "curiosity",
+   "line": "Third attempt, and a silent house",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 36,
+   "end": 53,
+   "stage": "rehook",
+   "line": "Grandmother remembers a child when she is afraid. Which child, and why this mantra?",
+   "opens": [
+    "child",
+    "why"
+   ],
+   "closes": [
+    "which"
+   ]
+  },
+  {
+   "start": 53,
+   "end": 81,
+   "stage": "payoff",
+   "line": "Prahlada, whose enemy was his own father",
+   "opens": [],
+   "closes": [
+    "child"
+   ]
+  },
+  {
+   "start": 81,
+   "end": 96,
+   "stage": "rehook",
+   "line": "Nobody can defeat him. Then a voice rises in his own house",
+   "opens": [
+    "voice"
+   ],
+   "closes": []
+  },
+  {
+   "start": 96,
+   "end": 98,
+   "stage": "payoff",
+   "line": "It is his own son",
+   "opens": [],
+   "closes": [
+    "voice"
+   ]
+  },
+  {
+   "start": 98,
+   "end": 114,
+   "stage": "rehook",
+   "line": "He orders the child's death. Can the child live?",
+   "opens": [
+    "kill"
+   ],
+   "closes": []
+  },
+  {
+   "start": 114,
+   "end": 119,
+   "stage": "payoff",
+   "line": "Each time he lives, and the father begins to fear",
+   "opens": [],
+   "closes": [
+    "kill"
+   ]
+  },
+  {
+   "start": 119,
+   "end": 143,
+   "stage": "rehook",
+   "line": "Whose strength holds this child up?",
+   "opens": [
+    "whose"
+   ],
+   "closes": []
+  },
+  {
+   "start": 143,
+   "end": 155,
+   "stage": "payoff",
+   "line": "The pillar opens",
+   "opens": [],
+   "closes": [
+    "whose"
+   ]
+  },
+  {
+   "start": 155,
+   "end": 160,
+   "stage": "rehook",
+   "line": "The boon still stands. How can the tyrant fall?",
+   "opens": [
+    "boon"
+   ],
+   "closes": []
+  },
+  {
+   "start": 160,
+   "end": 185,
+   "stage": "payoff",
+   "line": "Every condition is met",
+   "opens": [],
+   "closes": [
+    "boon"
+   ]
+  },
+  {
+   "start": 185,
+   "end": 204,
+   "stage": "rehook",
+   "line": "The tyrant is gone. Why are the gods still afraid?",
+   "opens": [
+    "gods"
+   ],
+   "closes": []
+  },
+  {
+   "start": 204,
+   "end": 234,
+   "stage": "payoff",
+   "line": "The child walks forward",
+   "opens": [],
+   "closes": [
+    "gods"
+   ]
+  },
+  {
+   "start": 234,
+   "end": 242,
+   "stage": "rehook",
+   "line": "What does he ask for?",
+   "opens": [
+    "ask"
+   ],
+   "closes": []
+  },
+  {
+   "start": 242,
+   "end": 262,
+   "stage": "payoff",
+   "line": "He asks for his father's peace",
+   "opens": [],
+   "closes": [
+    "ask"
+   ]
+  },
+  {
+   "start": 262,
+   "end": 273,
+   "stage": "curiosity",
+   "line": "Forgiving is not staying silent",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 273,
+   "end": 340,
+   "stage": "rehook",
+   "line": "So why was he not afraid? The answer is in his own line",
+   "opens": [
+    "sing"
+   ],
+   "closes": []
+  },
+  {
+   "start": 340,
+   "end": 358,
+   "stage": "payoff",
+   "line": "In the same form he saw his own Lord",
+   "opens": [],
+   "closes": [
+    "sing",
+    "fear"
+   ]
+  },
+  {
+   "start": 358,
+   "end": 362,
+   "stage": "rehook",
+   "line": "How should this mantra be chanted?",
+   "opens": [
+    "how"
+   ],
+   "closes": []
+  },
+  {
+   "start": 362,
+   "end": 391,
+   "stage": "payoff",
+   "line": "Meaning, why, how, and where the full mantra is",
+   "opens": [],
+   "closes": [
+    "how",
+    "why"
+   ]
+  },
+  {
+   "start": 391,
+   "end": 394,
+   "stage": "rehook",
+   "line": "Did Asha's fear go away?",
+   "opens": [
+    "gone"
+   ],
+   "closes": []
+  },
+  {
+   "start": 394,
+   "end": 404,
+   "stage": "payoff",
+   "line": "No. But she began",
+   "opens": [],
+   "closes": [
+    "gone"
+   ]
+  },
+  {
+   "start": 404,
+   "end": 406,
+   "stage": "rehook",
+   "line": "What was her result?",
+   "opens": [
+    "res"
+   ],
+   "closes": []
+  },
+  {
+   "start": 406,
+   "end": 447,
+   "stage": "final",
+   "line": "She was not alone; get help when fear grows; next: the gatekeeper",
+   "opens": [
+    "gate"
+   ],
+   "closes": [
+    "res",
+    "asha"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five brand ideas</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Khand:wght@700&family=Mukta:wght@400;600&family=Rozha+One&family=Tiro+Devanagari+Hindi&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f1ec;color:#222;font:16px/1.5 Mukta,"Nirmala UI",sans-serif}
+main{max-width:1240px;margin:auto;padding:36px 24px}h1{font-size:30px;line-height:1.2;margin:0}main>p{margin:6px 0 28px;color:#555}
+section{background:#fff;border-radius:14px;overflow:hidden;margin-bottom:28px;display:grid;grid-template-columns:300px 1fr}
+.id{padding:28px 24px;display:flex;flex-direction:column;justify-content:center}.id svg{width:76px;height:76px;margin-bottom:14px}
+.hi{font-size:40px;line-height:1.25}.en{font-weight:600;font-size:17px}.tag{margin-top:10px}
+.work{padding:22px;min-width:0}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.thumb{aspect-ratio:16/9;border-radius:8px;position:relative;overflow:hidden;container-type:inline-size}
+.thumb .w{position:absolute;left:6%;top:24%;width:50%;font-size:12cqw;line-height:1.2}
+.thumb .t{position:absolute;left:6%;top:7%;padding:0 3%;border-radius:4px;font-weight:600;font-size:5cqw}
+.face{position:absolute;right:5%;top:12%;height:76%;aspect-ratio:3/4;border-radius:48% 48% 44% 44%;border:2px dashed;display:grid;place-items:center;font-size:4cqw;text-align:center}
+.cap{font-size:14px;margin:6px 0 0;color:#444}.sw{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px;font-size:13px}.sw i{display:inline-block;width:22px;height:22px;border-radius:50%;border:1px solid #0003;vertical-align:middle;margin-right:5px}
+.pick{font-size:13px;font-weight:600;margin-bottom:10px}
+@media(max-width:800px){section{grid-template-columns:1fr}}@media(max-width:480px){.pair{grid-template-columns:1fr}main{padding:24px 14px}}
+</style></head><body><main>
+<h1>Five brand ideas</h1><p>Rough sketches for choosing a direction. The dashed oval marks where the deity or character goes.</p><div id="b"></div>
+</main><script>
+const B=[
+["Kavach Katha","कवच कथा","मंत्र रक्षा का, कथा विश्वास की","'Baloo 2'",["#1B1F4B","#E8954A","#FFF4E0","#4B3B78"],["कवच","प्रभु, <b>रक्षा</b> करो","अनजाना डर सताता है? सुनें नरसिंह कवच"],["कथा","खंभे में <b>कौन?</b>","खंभे के भीतर कौन था? नरसिंह अवतार की कथा"],
+'<path d="M50 8 86 20v28H14V20z"/><path d="M14 55q22-6 36 6 14-12 36-6-4 26-36 38Q18 81 14 55z"/>',"Recommended"],
+["Sharan Katha","शरण कथा","जब कोई न सुने, प्रभु सुनते हैं","'Tiro Devanagari Hindi'",["#0F3D3E","#F2B84B","#FFF8EE","#6B3A4A"],["प्रार्थना","अब <b>थाम</b> लो प्रभु","अब और हिम्मत नहीं बची, प्रभु · गजेंद्र मोक्ष स्तुति"],["कथा","सब चले <b>गए</b>","सब साथ छोड़ गए, तब गजेंद्र ने किसे पुकारा?"],
+'<path d="M50 10q18 22 0 40-18-18 0-40z"/><path d="M8 48q10 34 38 42V70Q26 66 8 48zM92 48q-10 34-38 42V70q20-4 38-22z"/>'],
+["Vighna Vijay","विघ्न विजय","रुकावट से विजय तक","'Khand'",["#9E2018","#FFC93C","#FFFFFF","#2B1100"],["मंत्र","विघ्न <b>हरो</b> गणपति","हर काम अटक जाता है? संकटनाशन गणेश स्तोत्र"],["कथा","टूटा <b>दाँत</b> क्यों?","गणेश जी ने टूटा दाँत क्यों स्वीकार किया?"],
+'<path d="M30 10h26q26 4 26 34T54 80q-22 2-24-16h14q2 6 10 4 14-4 14-24T52 24H30z"/><circle cx="24" cy="86" r="8"/>'],
+["Abhay Dhun","अभय धुन","मन शांत, भय दूर","'Yatra One'",["#0B2A4A","#5CC8D7","#E8EEF7","#40367A"],["धुन","अब <b>शांत</b> हो मन","नींद नहीं आती? रात्रि सूक्तम् · शांत स्वर"],["कथा","नींद को <b>पुकारा</b>","ब्रह्मा जी ने नींद को क्यों पुकारा?"],
+'<path d="M60 8a34 34 0 1 0 22 50A30 30 0 0 1 60 8z"/><path d="M8 84h8v8H8zM24 78h8v14h-8zM40 82h8v10h-8zM56 76h8v16h-8zM72 80h8v12h-8z"/>'],
+["Har Sankat Ek Mantra","हर संकट एक मंत्र","समस्या आपकी, प्रार्थना साथ की","'Rozha One'",["#1F4D2B","#FF9F1C","#FFF9E6","#1D1D1B"],["मंत्र","लक्ष्मी <b>कृपा</b> करो","पैसा टिकता नहीं? महालक्ष्मी अष्टकम् · अर्थ सहित"],["कथा","लक्ष्मी क्यों <b>रूठीं?</b>","लक्ष्मी जी स्वर्ग छोड़कर क्यों चली गईं?"],
+'<path fill-rule="evenodd" d="M50 6a32 32 0 0 1 32 32c0 22-32 56-32 56S18 60 18 38A32 32 0 0 1 50 6zm0 18a14 14 0 1 0 0 28 14 14 0 0 0 0-28z"/>']];
+document.getElementById("b").innerHTML=B.map(([en,hi,tag,f,[bg,ac,li,st],A,S,svg,pick])=>{
+const th=([t,w,c],back)=>`<div><div class="thumb" style="background:${back};color:${li}"><span class="t" style="background:${ac};color:${bg}">${t}</span><div class="w" style="font-family:${f},'Nirmala UI'">${w.replace("<b>",`<b style="color:${ac};font-weight:inherit">`)}</div><div class="face" style="border-color:${ac}">face<br>here</div></div><p class="cap">${c}</p></div>`;
+return `<section><div class="id" style="background:${bg};color:${li}">${pick?`<div class="pick" style="color:${ac}">${pick}</div>`:""}<svg viewBox="0 0 100 100" fill="${ac}" aria-hidden="true">${svg}</svg><div class="hi" style="font-family:${f},'Nirmala UI'">${hi}</div><div class="en">${en}</div><div class="tag">${tag}</div></div><div class="work"><div class="pair">${th(A,bg)}${th(S,st)}</div><div class="sw">${[bg,ac,li,st].map(c=>`<span><i style="background:${c}"></i>${c}</span>`).join("")}</div></div></section>`}).join("");
+</script></body></html>

@@ -1,0 +1,94 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "When the road stops, what is the first step?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "Refrain: the plea",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "rehook",
+   "line": "So much is unfinished. How will we cross it?",
+   "opens": [
+    "a"
+   ],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "payoff",
+   "line": "Slowly, like the small mouse with a big rider",
+   "opens": [],
+   "closes": [
+    "a"
+   ]
+  },
+  {
+   "start": 140,
+   "end": 150,
+   "stage": "rehook",
+   "line": "Can a broken thing still be of use?",
+   "opens": [
+    "b"
+   ],
+   "closes": []
+  },
+  {
+   "start": 150,
+   "end": 196,
+   "stage": "payoff",
+   "line": "The broken tusk became a pen; pause, think, go on",
+   "opens": [],
+   "closes": [
+    "b"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 230,
+   "stage": "rehook",
+   "line": "Will Your hand stay with our effort?",
+   "opens": [
+    "c"
+   ],
+   "closes": []
+  },
+  {
+   "start": 230,
+   "end": 300,
+   "stage": "final",
+   "line": "\"We are stuck\" becomes \"we are walking with You\"; then a calm chant",
+   "opens": [],
+   "closes": [
+    "c",
+    "main"
+   ]
+  }
+ ]
+}
