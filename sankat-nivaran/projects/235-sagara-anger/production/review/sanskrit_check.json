@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: राम तीन रात सागर के सामने क्यों लेटे रहे?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीरामाय नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "शांति से कहा, किसी ने सुना नहीं?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, राम जी, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तीन दफ़ा मैं प्यार से बोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "द्वार किसी ने फिर भी न खोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम ने भी तो धनुष उठाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तब ही तो सागर सामने बोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, राम जी, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम तुम्हारा नाम सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "काँटों में भी पंथ सँवारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरज दे दो, सच पर चलें हम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन में रहे बस वास तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम तीन रात सागर के सामने क्यों लेटे रहे?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तीन दफ़ा मैं प्यार से बोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "द्वार किसी ने फिर भी न खोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम ने भी तो धनुष उठाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तब ही तो सागर सामने बोला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सागर बड़ा है, नाम सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही कंकड़, एक किनारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी मेरे हिस्से में आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन से करूँगा काम वो सारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह दिखी है, राम जी, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

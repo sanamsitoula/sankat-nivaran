@@ -1,0 +1,118 @@
+🪷 साँस अटकी, सूर्यदेव, धैर्य देना | Sankat Nivaran 172: सूर्य और संज्ञा की छाया
+
+Core Direction
+
+Problem: तेज़ स्वभाव से अपने दूर होते हैं?
+Mantra: ॐ सूर्याय नमः
+Story: सूर्य और संज्ञा की छाया
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/172-surya-sanjna/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ सूर्याय नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ सूर्याय नमः = om soor-yaa-ya na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ सूर्याय नमः
+
+तेज़ स्वभाव से अपने दूर होते हैं?
+
+[Chorus 1]
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+साँस अटकी, सूर्यदेव, धैर्य देना
+
+[Verse 1]
+तेज है मेरा, आँच भी मेरी
+घर में है फिर क्यों साँझ अँधेरी
+सूरज ने भी तो ताप घटाया
+पास बुलाया, की न थी देरी
+
+[Chorus 2]
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+साँस अटकी, सूर्यदेव, धैर्य देना
+
+[Verse 2]
+उगते हो तुम फिर हर सवेरे
+थकते नहीं हो काट अँधेरे
+हम भी उठें फिर, हम भी चलें फिर
+दिन ये नए हैं तेरे मेरे
+
+[Bridge]
+सूर्य की पत्नी अपनी जगह छाया को क्यों छोड़ गईं?
+
+[Verse 3]
+तेज है मेरा, आँच भी मेरी
+घर में है फिर क्यों साँझ अँधेरी
+सूरज ने भी तो ताप घटाया
+पास बुलाया, की न थी देरी
+
+[Instrumental]
+
+[Verse 4]
+दिन ये बुरे हैं, मैं तो नहीं हूँ
+आज जहाँ हूँ, ठीक यहीं हूँ
+काम करूँगा, नाम जपूँगा
+डर के भरोसे मैं तो नहीं हूँ
+
+[Final Chorus]
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+साँस शांत है, सूर्यदेव, धैर्य आया
+
+[Outro]
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+ॐ सूर्याय नमः
+
+ॐ सूर्याय नमः

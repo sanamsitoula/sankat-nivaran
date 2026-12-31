@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: दो हारे हुए आदमी जंगल में एक ही बात क्यों पूछ रहे थे?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ दुर्गायै नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "जिन्होंने निकाला, उन्हीं की चिंता होती है?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, मेरी माँ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जिसने निकाला, उसकी ही चिंता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन ये बेचारा उँगली पे गिनता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राजा भी बैठा, बनिया भी बैठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मोह का धागा सबको है बुनता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, मेरी माँ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सिंह पे बैठी जग की माता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तुमसे है साहस का नाता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सच के लिए हम सिर को उठाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ तुम्हारा साथ निभाता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दो हारे हुए आदमी जंगल में एक ही बात क्यों पूछ रहे थे?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जिसने निकाला, उसकी ही चिंता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन ये बेचारा उँगली पे गिनता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राजा भी बैठा, बनिया भी बैठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मोह का धागा सबको है बुनता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे भी भीतर ज्योत जली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बंद नहीं अब मेरी गली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ किसी का मैं भी पकड़ लूँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ से यही तो सीख मिली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, मेरी माँ, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

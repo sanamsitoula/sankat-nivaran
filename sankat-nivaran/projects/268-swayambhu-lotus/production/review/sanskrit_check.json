@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: कमल से जो ज्योति निकली, उसे किसने जलाया था?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीगुरुभ्यो नमः",
+    "pace about 2.3 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "भीड़ में मन को रोशनी नहीं मिलती?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस अटकी, गुरुदेव, धैर्य देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सड़कें हैं रोशन, मन में अँधेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ढूँढ रहा हूँ अपना सवेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आप ही जलता दीप कमल में",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे भी भीतर उसका बसेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस अटकी, गुरुदेव, धैर्य देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न हमारे छोटे या भारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तुमने सुने सब बारी बारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उत्तर से पहले चुप है सिखाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शिष्य रहूँ मैं उमर ये सारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "कमल से जो ज्योति निकली, उसे किसने जलाया था?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सड़कें हैं रोशन, मन में अँधेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ढूँढ रहा हूँ अपना सवेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आप ही जलता दीप कमल में",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे भी भीतर उसका बसेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे पहाड़ों की ये हवाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा धीमे से गाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "घर से मैं चाहे दूर रहूँ पर",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप ये मिलके रोज़ जलाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस शांत है, गुरुदेव, धैर्य आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

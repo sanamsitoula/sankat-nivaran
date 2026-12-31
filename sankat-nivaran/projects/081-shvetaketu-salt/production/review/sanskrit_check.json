@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: पिता ने बेटे से नमक पानी में डालकर, अगले दिन वापस क्यों माँगा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ सरस्वत्यै नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "पढ़ा सब, पर समझ नहीं आया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, शारदे माँ, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रट ली किताबें, बात न समझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शब्द हैं पूरे, गाँठ न सुलझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पानी में देखो घुल गया नमक जो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "चख लिया तब ही बात ये उलझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, शारदे माँ, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वीणा की धुन में ज्ञान की धारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शब्द तुम्हारा दीप हमारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरे ही सही, पर सीखते जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन को मिले फिर नया उजियारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पिता ने बेटे से नमक पानी में डालकर, अगले दिन वापस क्यों माँगा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रट ली किताबें, बात न समझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शब्द हैं पूरे, गाँठ न सुलझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पानी में देखो घुल गया नमक जो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "चख लिया तब ही बात ये उलझी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न से अपने अब न लजाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी न आए, पूछ के आऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप ज़रा सा मुझको मिला है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "और किसी को राह दिखाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "सुन लिया है, शारदे माँ, तुमने मुझे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सरस्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

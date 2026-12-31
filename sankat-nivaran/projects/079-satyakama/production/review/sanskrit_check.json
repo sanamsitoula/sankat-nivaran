@@ -1,0 +1,199 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: अपने परिवार के बारे में बताने में झिझक हो?",
+    "Hindi line longer than 8 words: गुरु ने गोत्र पूछा। बालक के पास उत्तर नहीं था। उसने क्या कहा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीगुरुभ्यो नमः",
+    "pace about 2.4 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "अपने परिवार के बारे में बताने में झिझक हो?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, गुरुदेव, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम का ख़ाना ख़ाली पड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पेन भी मेरा वहीं अड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ का ही बेटा, सच जो कहा तो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गुरु ने कहा, तू सबसे बड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, गुरुदेव, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न हमारे छोटे या भारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तुमने सुने सब बारी बारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उत्तर से पहले चुप है सिखाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शिष्य रहूँ मैं उमर ये सारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गुरु ने गोत्र पूछा। बालक के पास उत्तर नहीं था। उसने क्या कहा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम का ख़ाना ख़ाली पड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पेन भी मेरा वहीं अड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ का ही बेटा, सच जो कहा तो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गुरु ने कहा, तू सबसे बड़ा है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न से अपने अब न लजाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी न आए, पूछ के आऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप ज़रा सा मुझको मिला है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "और किसी को राह दिखाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह दिखी है, गुरुदेव, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

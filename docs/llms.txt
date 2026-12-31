@@ -1,6 +1,6 @@
 # Sankat Nivaran
 
-> Hindi devotional project: 365 everyday problems, each with a suggested mantra, a story and its source. No result is promised.
+> Hindi devotional project: 366 everyday problems, each with a suggested mantra, a story and its source. No result is promised.
 
 - [365 topics: the full plan](https://sanamsitoula.github.io/sankat-nivaran/plan/): The full plan: every problem, mantra, story and source, and the topics to make next.
 - [References](https://sanamsitoula.github.io/sankat-nivaran/references/): Sources for the first seven topics, with links and what is still not confirmed.
@@ -379,3 +379,4 @@
 - [लोग कहते हैं, यह तुम्हारे बस का नहीं?](https://sanamsitoula.github.io/sankat-nivaran/topics/363-tulsidas-manas/): तुलसीदास ने आम भाषा क्यों चुनी
 - [पूजा का समय नहीं, बस काम है?](https://sanamsitoula.github.io/sankat-nivaran/topics/364-kabir-loom/): कबीर का करघा
 - [इस साल को कैसे विदा करूँ?](https://sanamsitoula.github.io/sankat-nivaran/topics/365-new-year-katha/): नैमिषारण्य में कथा शुरू हुई
+- [चारों ओर अन्याय दिखे, तो मन कैसे टिके?](https://sanamsitoula.github.io/sankat-nivaran/topics/366-yada-yada-dharmasya/): अर्जुन का प्रश्न और युग-युग का वचन

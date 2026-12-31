@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: बड़े पत्थरों के बीच राम ने किसे गोद में उठाया?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीरामाय नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मेरा योगदान बहुत छोटा है?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन ये भारी, राम जी, थाम लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोरे हैं भारी, हाथ है छोटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "साबुन का टुकड़ा, वो भी है मोटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रेत के कण से पुल था बनाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्यार से देखा, राम ने लौटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन ये भारी, राम जी, थाम लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "चौदह बरस का वन भी तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वचन न टूटा, प्रेम न हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सबको गले से तुमने लगाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हमको भी दे दो वैसा किनारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बड़े पत्थरों के बीच राम ने किसे गोद में उठाया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोरे हैं भारी, हाथ है छोटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "साबुन का टुकड़ा, वो भी है मोटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रेत के कण से पुल था बनाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्यार से देखा, राम ने लौटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सेवा में जितना आज करूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम न चाहूँ, काज करूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "कोई तो अपना राह तके है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उसकी सुनूँगा, साथ चलूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन है हल्का, राम जी, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

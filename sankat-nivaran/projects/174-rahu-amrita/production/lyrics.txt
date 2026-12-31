@@ -1,0 +1,118 @@
+🪷 मन ये भारी, नवग्रह देव, थाम लेना | Sankat Nivaran 174: राहु और अमृत
+
+Core Direction
+
+Problem: कोई भेस बदलकर घर में घुसा?
+Mantra: ॐ नवग्रहेभ्यो नमः
+Story: राहु और अमृत
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/174-rahu-amrita/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ नवग्रहेभ्यो नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ नवग्रहेभ्यो नमः = om na-va-gra-he-bhyo na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ नवग्रहेभ्यो नमः
+
+कोई भेस बदलकर घर में घुसा?
+
+[Chorus 1]
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+मन ये भारी, नवग्रह देव, थाम लेना
+
+[Verse 1]
+पास में बैठा मीठा सा चेहरा
+मन की ये बातें, कौन दे पहरा
+चाँद ने देखा, सूरज ने जाना
+झूठ का रंग न टिकता ये गहरा
+
+[Chorus 2]
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+मन ये भारी, नवग्रह देव, थाम लेना
+
+[Verse 2]
+नभ में चलते, नियम निभाते
+समय का सबको पाठ पढ़ाते
+हम भी अपनी राह पे चलकर
+कर्म का अपना दीप जलाते
+
+[Bridge]
+अमृत की पंक्ति में ग़लत आदमी कौन बैठा था?
+
+[Verse 3]
+पास में बैठा मीठा सा चेहरा
+मन की ये बातें, कौन दे पहरा
+चाँद ने देखा, सूरज ने जाना
+झूठ का रंग न टिकता ये गहरा
+
+[Instrumental]
+
+[Verse 4]
+दिन ये बुरे हैं, मैं तो नहीं हूँ
+आज जहाँ हूँ, ठीक यहीं हूँ
+काम करूँगा, नाम जपूँगा
+डर के भरोसे मैं तो नहीं हूँ
+
+[Final Chorus]
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+मन है हल्का, नवग्रह देव, साथ हो तुम
+
+[Outro]
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+ॐ नवग्रहेभ्यो नमः
+
+ॐ नवग्रहेभ्यो नमः

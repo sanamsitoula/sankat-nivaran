@@ -1,0 +1,123 @@
+🪷 जब-जब धर्म घटे, तुम आते हो | Sankat Nivaran 366: अर्जुन का प्रश्न और युग-युग का वचन
+
+Core Direction
+
+Problem: चारों ओर अन्याय दिखे, तो मन कैसे टिके?
+Mantra: यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
+Story: अर्जुन का प्रश्न और युग-युग का वचन
+Genre: Hindi bhajan with Sanskrit verses, slow, about 72 BPM, new original melody. Tanpura, bansuri, soft pakhawaj, santoor, light manjira, a soft conch-like low drone at the very start only. Voice always clearly louder than instruments. Begins quiet and troubled, ends steady and peaceful.
+Tempo: 72 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/366-yada-yada-dharmasya/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT lines: the two Gita verses (four lines) and ॐ नमो भगवते वासुदेवाय. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ग्लानिर्भवति = glaa-nir-bha-va-ti, one joined word, no pause inside.
+अभ्युत्थानमधर्मस्य = a-bhyut-thaa-na-ma-dhar-mas-ya, one joined word.
+तदात्मानं सृजाम्यहम् = ta-daat-maa-nam sri-jaam-ya-ham.
+परित्राणाय साधूनां = pa-ri-traa-naa-ya saa-dhoo-naam.
+दुष्कृताम् = dush-kri-taam.
+धर्मसंस्थापनार्थाय = dhar-ma-sam-sthaa-pa-naar-thaa-ya, one joined word.
+सम्भवामि युगे युगे = sam-bha-vaa-mi yu-ge yu-ge.
+ॐ नमो भगवते वासुदेवाय = om na-mo bha-ga-va-te vaa-su-de-vaa-ya.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with Sanskrit verses, slow, about 72 BPM, new original melody. Tanpura, bansuri, soft pakhawaj, santoor, light manjira, a soft conch-like low drone at the very start only. Voice always clearly louder than instruments. Begins quiet and troubled, ends steady and peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, war drums, battle sounds, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft, the second verse of the Gita
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, war drums, battle sounds, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
+
+चारों ओर अन्याय दिखे, तो मन कैसे टिके?
+
+[Chorus 1]
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
+अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्
+जब-जब धर्म घटे, तुम आते हो
+
+[Verse 1]
+ख़बरों में धोखा, राहों में डर
+सच्चा भी चुप है अपने ही घर
+मन पूछे, क्या अच्छाई हारी?
+दीप कहे, बस थोड़ा ठहर
+
+[Chorus 2]
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
+अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्
+जब-जब धर्म घटे, तुम आते हो
+
+[Verse 2]
+रण में खड़े अर्जुन ने पूछा
+सूरज पुराना, तुम हो नए
+कृष्ण हँसे, बोले, सुनो पार्थ
+जन्म हमारे कितने गए
+
+[Bridge]
+तो कृष्ण बार-बार क्यों आते हैं?
+
+[Verse 3]
+परित्राणाय साधूनां विनाशाय च दुष्कृताम्
+धर्मसंस्थापनार्थाय सम्भवामि युगे युगे
+
+[Instrumental]
+
+[Verse 4]
+रक्षा का वचन, युग-युग पुराना
+मुझको भी अपना धर्म निभाना
+छोटा सा सच, छोटी सी सेवा
+हर दिन यही है दीप जलाना
+
+[Final Chorus]
+यदा यदा हि धर्मस्य ग्लानिर्भवति भारत
+अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्
+तुम हो, तो डर क्या, युग-युग साथी
+
+[Outro]
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+
+धर्मसंस्थापनार्थाय सम्भवामि युगे युगे

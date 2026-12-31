@@ -1,0 +1,118 @@
+🪷 साँस अटकी, मेरी माँ, धैर्य देना | Sankat Nivaran 202: महिषासुर और देवी
+
+Core Direction
+
+Problem: जिससे सब डरते हैं, उसका सामना कैसे करूँ?
+Mantra: ॐ दुर्गायै नमः
+Story: महिषासुर और देवी
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/202-mahishasura/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ दुर्गायै नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ दुर्गायै नमः = om dur-gaa-yai na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ दुर्गायै नमः
+
+जिससे सब डरते हैं, उसका सामना कैसे करूँ?
+
+[Chorus 1]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+साँस अटकी, मेरी माँ, धैर्य देना
+
+[Verse 1]
+डरते हैं सारे, चुप हैं ज़ुबानें
+किसकी ये बारी, कौन ये जाने
+तेज सभी का एक हुआ जब
+माँ आ गई थीं धरती बचाने
+
+[Chorus 2]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+साँस अटकी, मेरी माँ, धैर्य देना
+
+[Verse 2]
+नौ रूपों में एक ही ज्योति
+माँ की नज़र में बेटी न छोटी
+हाथ पकड़ लो, आगे बढ़ूँ मैं
+हिम्मत तुम्हीं से साँस है होती
+
+[Bridge]
+हारे हुए देवताओं के क्रोध से कौन प्रकट हुईं?
+
+[Verse 3]
+डरते हैं सारे, चुप हैं ज़ुबानें
+किसकी ये बारी, कौन ये जाने
+तेज सभी का एक हुआ जब
+माँ आ गई थीं धरती बचाने
+
+[Instrumental]
+
+[Verse 4]
+माँ मेरी मुझको याद दिलाना
+अपना भी थोड़ा मान बचाना
+धीमी सही, पर बोलूँगी मैं
+साथ में मेरे सुर तुम मिलाना
+
+[Final Chorus]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+साँस शांत है, मेरी माँ, धैर्य आया
+
+[Outro]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+
+ॐ दुर्गायै नमः

@@ -1,0 +1,118 @@
+🪷 हूँ अकेला, पशुपतिनाथ, पास आना | Sankat Nivaran 266: गाय और पशुपतिनाथ
+
+Core Direction
+
+Problem: मेरी बात पर कोई यक़ीन नहीं करता?
+Mantra: ॐ पशुपतये नमः
+Story: गाय और पशुपतिनाथ
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/266-pashupati-cow/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ पशुपतये नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ पशुपतये नमः = om pa-shu-pa-ta-ye na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ पशुपतये नमः
+
+मेरी बात पर कोई यक़ीन नहीं करता?
+
+[Chorus 1]
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+हूँ अकेला, पशुपतिनाथ, पास आना
+
+[Verse 1]
+रोज़ कहूँ मैं, कोई न माने
+बात ये मेरी कौन है जाने
+गाय ने जैसे राह दिखाई
+मिट्टी में निकले सच के ख़ज़ाने
+
+[Chorus 2]
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+हूँ अकेला, पशुपतिनाथ, पास आना
+
+[Verse 2]
+बागमती के तट पे बसेरा
+हर जीव का है तू ही तो डेरा
+बोल न पाएँ, उनकी भी सुनना
+मन में हमारे कर दे सवेरा
+
+[Bridge]
+एक गाय रोज़ उसी टीले पर दूध क्यों गिराती थी?
+
+[Verse 3]
+रोज़ कहूँ मैं, कोई न माने
+बात ये मेरी कौन है जाने
+गाय ने जैसे राह दिखाई
+मिट्टी में निकले सच के ख़ज़ाने
+
+[Instrumental]
+
+[Verse 4]
+मेरे पहाड़ों की ये हवाएँ
+नाम तुम्हारा धीमे से गाएँ
+घर से मैं चाहे दूर रहूँ पर
+दीप ये मिलके रोज़ जलाएँ
+
+[Final Chorus]
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+अब अकेला मैं नहीं, पशुपतिनाथ
+
+[Outro]
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+ॐ पशुपतये नमः
+
+ॐ पशुपतये नमः

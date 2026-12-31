@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: माँ ने अंडा समय से पहले क्यों तोड़ दिया?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ सूर्याय नमः",
+    "pace about 2.0 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "जल्दबाज़ी में काम बिगड़ गया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, सूर्यदेव, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वक़्त से पहले खोल दी मुट्ठी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ में मेरे टूटी थी रोटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक अधूरा, सूरज को लाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरज की दूजी बात थी मोटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, सूर्यदेव, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उगते हो तुम फिर हर सवेरे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "थकते नहीं हो काट अँधेरे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हम भी उठें फिर, हम भी चलें फिर",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दिन ये नए हैं तेरे मेरे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ ने अंडा समय से पहले क्यों तोड़ दिया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वक़्त से पहले खोल दी मुट्ठी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ में मेरे टूटी थी रोटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक अधूरा, सूरज को लाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरज की दूजी बात थी मोटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रात के पीछे भोर खड़ी है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ में मेरे एक घड़ी है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आज का छोटा काम करूँ मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "कल की ये चिंता किसने पढ़ी है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, सूर्यदेव, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ सूर्याय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

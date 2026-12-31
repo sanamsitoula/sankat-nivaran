@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: एक पर्वत ने सूरज का रास्ता रोक दिया। उसे किसने झुकाया?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ नमः शिवाय",
+    "pace about 1.9 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "कोई बड़ा होकर रास्ता रोके?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, भोलेनाथ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ऊँची दीवारें राह में आईं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धूप भी जैसे हुई पराई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोल मधुर थे ऋषि के ऐसे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्वत ने भी गरदन झुकाई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, भोलेनाथ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भोले तुम हो, सबके सहारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "डूबते को तुमने किनारे उतारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप जलाकर बैठे हैं हम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सुन लो प्रभु, हम भी तुम्हारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक पर्वत ने सूरज का रास्ता रोक दिया। उसे किसने झुकाया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ऊँची दीवारें राह में आईं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धूप भी जैसे हुई पराई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोल मधुर थे ऋषि के ऐसे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्वत ने भी गरदन झुकाई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरे ही धीरे राह बनेगी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही सीढ़ी आज चढ़ेगी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा साथ है मेरे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रात ये काली कब तक रहेगी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, भोलेनाथ, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

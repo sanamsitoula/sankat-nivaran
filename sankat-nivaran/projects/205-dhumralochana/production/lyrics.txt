@@ -1,0 +1,118 @@
+🪷 राह धुँधली, मेरी माँ, दीप देना | Sankat Nivaran 205: शुंभ का प्रस्ताव
+
+Core Direction
+
+Problem: कोई ज़बरदस्ती हाँ कराना चाहे?
+Mantra: ॐ दुर्गायै नमः
+Story: शुंभ का प्रस्ताव
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/205-dhumralochana/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ दुर्गायै नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ दुर्गायै नमः = om dur-gaa-yai na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ दुर्गायै नमः
+
+कोई ज़बरदस्ती हाँ कराना चाहे?
+
+[Chorus 1]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+राह धुँधली, मेरी माँ, दीप देना
+
+[Verse 1]
+ना जो कहा था, फिर भी वो आया
+लालच का उसने जाल बिछाया
+हँसके जो माँ ने उत्तर दिया था
+मैंने भी अपना सिर है उठाया
+
+[Chorus 2]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+राह धुँधली, मेरी माँ, दीप देना
+
+[Verse 2]
+नौ रूपों में एक ही ज्योति
+माँ की नज़र में बेटी न छोटी
+हाथ पकड़ लो, आगे बढ़ूँ मैं
+हिम्मत तुम्हीं से साँस है होती
+
+[Bridge]
+देवी ने शक्तिशाली राजा के दूत से क्या कहा?
+
+[Verse 3]
+ना जो कहा था, फिर भी वो आया
+लालच का उसने जाल बिछाया
+हँसके जो माँ ने उत्तर दिया था
+मैंने भी अपना सिर है उठाया
+
+[Instrumental]
+
+[Verse 4]
+मेरे भी भीतर ज्योत जली है
+बंद नहीं अब मेरी गली है
+हाथ किसी का मैं भी पकड़ लूँ
+माँ से यही तो सीख मिली है
+
+[Final Chorus]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+राह दिखी है, मेरी माँ, साथ हो तुम
+
+[Outro]
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+ॐ दुर्गायै नमः
+
+ॐ दुर्गायै नमः

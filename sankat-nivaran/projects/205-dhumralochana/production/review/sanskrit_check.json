@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: देवी ने शक्तिशाली राजा के दूत से क्या कहा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ दुर्गायै नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "कोई ज़बरदस्ती हाँ कराना चाहे?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, मेरी माँ, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ना जो कहा था, फिर भी वो आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "लालच का उसने जाल बिछाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हँसके जो माँ ने उत्तर दिया था",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मैंने भी अपना सिर है उठाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, मेरी माँ, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नौ रूपों में एक ही ज्योति",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ की नज़र में बेटी न छोटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ पकड़ लो, आगे बढ़ूँ मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हिम्मत तुम्हीं से साँस है होती",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "देवी ने शक्तिशाली राजा के दूत से क्या कहा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ना जो कहा था, फिर भी वो आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "लालच का उसने जाल बिछाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हँसके जो माँ ने उत्तर दिया था",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मैंने भी अपना सिर है उठाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे भी भीतर ज्योत जली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बंद नहीं अब मेरी गली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ किसी का मैं भी पकड़ लूँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ से यही तो सीख मिली है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह दिखी है, मेरी माँ, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ दुर्गायै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

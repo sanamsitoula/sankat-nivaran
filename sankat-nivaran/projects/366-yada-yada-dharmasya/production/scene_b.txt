@@ -1,0 +1,92 @@
+# 🪷 SCENE SHEET (rounds 2 and 3: the story, the prayer) | जब-जब धर्म घटे, तुम आते हो | Sankat Nivaran 366
+Song: 366-yada-yada-dharmasya | Sankat Nivaran · संकट निवारण | 16:9 1080p
+
+Made by `python -m pipeline scaffold` from the gold standard projects/366-yada-yada-dharmasya/video/song-scene-prompts.md (read-only). Image prompts are word
+for word. Changed only: camera moves (no push-in, glide, zoom or pan) and 4 camera beats per scene. Quiet, dignified
+sadness is allowed; no crying; the video ends in peace.
+
+> **MASTER STYLE:** Two styles, named at the start of every prompt: hand-painted Indian miniature illustration for deities and the story; photorealistic Indian documentary film still for the person's life. Calm, natural motion, 16:9, the same faces in every shot.
+>
+> **CHARACTER LOCK:** The person; कृष्ण; अर्जुन (faces as in reference/character_prompts.md)
+>
+> **NEGATIVE:** text, logo, watermark, plastic skin, extra fingers, glowing particles, neon, wounds, crying, tears, loud crying, zoom, pan, push-in, pull-back, gore
+
+## SCENE 5 — Round 2 (5:00 to 6:20)
+**Section:** Intro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Krishna with calm blue skin, gold crown with one peacock feather, yellow silk, holding the chariot reins, and Arjuna, a young warrior prince with a long bow, simple gold armour over white cloth, on a golden chariot between two still armies at dawn. Arjuna turns towards Krishna in surprise. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The chariot flags move in the wind; the armies stay still. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The chariot flags move in the wind; the armies stay still
+
+---
+
+## SCENE 6 — Round 2 (6:20 to 7:40)
+**Section:** Chorus 2 (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Krishna listening as Arjuna asks a question, one hand open. In the sky above, a faint golden sun disc. Krishna with calm blue skin, gold crown with one peacock feather, yellow silk, holding the chariot reins. Arjuna, a young warrior prince with a long bow, simple gold armour over white cloth. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Arjuna's hand opens slowly; Krishna's eyes stay calm. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Arjuna's hand opens slowly; Krishna's eyes stay calm
+
+---
+
+## SCENE 7 — Round 2 (7:40 to 9:00)
+**Section:** Interlude (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Krishna and Arjuna under a deep indigo sky full of stars, as if many ages pass above them. Krishna with calm blue skin, gold crown with one peacock feather, yellow silk, holding the chariot reins. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Stars slowly turn across the sky. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Stars slowly turn across the sky
+
+---
+
+## SCENE 8 — Round 2 (9:00 to 10:00)
+**Section:** Outro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Krishna raising one hand in blessing, warm dawn light on his face, Arjuna bowing his head. Krishna with calm blue skin, gold crown with one peacock feather, yellow silk, holding the chariot reins. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Dawn light grows across the field. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Dawn light grows across the field
+
+---
+
+## SCENE 9 — Round 3 (10:00 to 11:20)
+**Section:** Intro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Portrait of Krishna with calm blue skin, gold crown with one peacock feather, yellow silk, holding the chariot reins, kind half-smile, plain indigo background, one small lamp below. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The lamp flame leans, then stands straight. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The lamp flame leans, then stands straight
+
+---
+
+## SCENE 10 — Round 3 (11:20 to 12:40)
+**Section:** Chorus 2 (repeat)
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. 45-year-old Indian woman school teacher, hair in a low bun with a few grey strands, thin gold-rimmed glasses, plain maroon cotton sari, small bindi, a steel watch, sitting on the floor with her family, palms joined, a lamp in the middle. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The family sings gently together. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The family sings gently together
+
+---
+
+## SCENE 11 — Round 3 (12:40 to 14:00)
+**Section:** Interlude (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A lotus pond at sunrise, one lamp floating on calm water. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The lamp drifts slowly; small ripples spread. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The lamp drifts slowly; small ripples spread
+
+---
+
+## SCENE 12 — Round 3 (14:00 to 15:00)
+**Section:** Outro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A wide dawn over quiet fields, a small temple flag moving in the wind. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The flag moves gently; light reaches the fields. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The flag moves gently; light reaches the fields
+
+---

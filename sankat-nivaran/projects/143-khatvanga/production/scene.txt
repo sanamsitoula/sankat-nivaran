@@ -1,0 +1,52 @@
+# 🪷 SCENE SHEET (round 1: the person) | थक गया मन, नारायण, छाँव देना | Sankat Nivaran 143
+Song: 143-khatvanga | Sankat Nivaran · संकट निवारण | 16:9 1080p
+
+Made by `python -m pipeline scaffold` from the gold standard projects/143-khatvanga/video/song-scene-prompts.md (read-only). Image prompts are word
+for word. Changed only: camera moves (no push-in, glide, zoom or pan) and 4 camera beats per scene. Quiet, dignified
+sadness is allowed; no crying; the video ends in peace.
+
+> **MASTER STYLE:** Two styles, named at the start of every prompt: hand-painted Indian miniature illustration for deities and the story; photorealistic Indian documentary film still for the person's life. Calm, natural motion, 16:9, the same faces in every shot.
+>
+> **CHARACTER LOCK:** The person; विष्णु (faces as in reference/character_prompts.md)
+>
+> **NEGATIVE:** text, logo, watermark, plastic skin, extra fingers, glowing particles, neon, wounds, crying, tears, loud crying, zoom, pan, push-in, pull-back, gore
+
+## SCENE 1 — Round 1 (0:00 to 1:20)
+**Section:** Intro
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. 55-year-old father and son on a railway platform, Indian, alone with the worry, eyes lowered. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Small natural breathing. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Small natural breathing
+
+---
+
+## SCENE 2 — Round 1 (1:20 to 2:20)
+**Section:** Chorus 2
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. Close view of the hands of 55-year-old father and son on a railway platform, Indian, a small brass lamp nearby. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The lamp flame moves gently. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The lamp flame moves gently
+
+---
+
+## SCENE 3 — Round 1 (2:20 to 3:40)
+**Section:** Interlude
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Portrait of विष्णु watching with kindness. Vishnu with calm blue skin, four arms holding conch, discus, mace and lotus, yellow silk. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Soft light grows. Eyes stay calm. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Soft light grows. Eyes stay calm
+
+---
+
+## SCENE 4 — Round 1 (3:40 to 5:00)
+**Section:** Outro
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. 55-year-old father and son on a railway platform, Indian, a little calmer, morning light on the face. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The shoulders relax. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The shoulders relax
+
+---

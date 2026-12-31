@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: रावण विद्वान था, वीर था। फिर वह किस एक बात से हारा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीरामाय नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ज्ञान है, पर आदत नहीं छूटती?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, राम जी, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ज्ञान भी इतना, फिर भी मैं हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही आदत, जीवन ये सारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम ने उसका मान भी रक्खा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बैर को छोड़ा, तीर जो मारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, राम जी, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "चौदह बरस का वन भी तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वचन न टूटा, प्रेम न हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सबको गले से तुमने लगाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हमको भी दे दो वैसा किनारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रावण विद्वान था, वीर था। फिर वह किस एक बात से हारा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ज्ञान भी इतना, फिर भी मैं हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही आदत, जीवन ये सारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम ने उसका मान भी रक्खा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बैर को छोड़ा, तीर जो मारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भीड़ से थोड़ा वक़्त बचाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बूढ़े पिता के पास मैं जाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्व वही है, प्रेम जहाँ हो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही दीपक मन से जलाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह दिखी है, राम जी, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

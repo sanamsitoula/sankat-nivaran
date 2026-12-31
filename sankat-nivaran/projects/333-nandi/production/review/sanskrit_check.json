@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: हर शिव मंदिर के बाहर एक बैल सदियों से क्या कर रहा है?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ नमः शिवाय",
+    "pace about 2.0 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "इंतज़ार में बैठे रहने का धैर्य?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, भोलेनाथ, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नंबर है दूर, घड़ी है भारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बैठे हैं सारे, सबकी है बारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नंदी के जैसे बैठूँ मैं चुप सा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आँख तुम्हीं पर ठहरे हमारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, भोलेनाथ, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गंगा को तुमने शीश पे धारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "विष को भी पीकर जग को उबारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भस्म रमाकर हँसते हो बाबा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सीखूँ मैं तुमसे धैर्य तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हर शिव मंदिर के बाहर एक बैल सदियों से क्या कर रहा है?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नंबर है दूर, घड़ी है भारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बैठे हैं सारे, सबकी है बारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नंदी के जैसे बैठूँ मैं चुप सा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आँख तुम्हीं पर ठहरे हमारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न रहे, पर मन न रुलाए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हर इक कथा में दीप दिखाए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जितना समझा, उतना ही जी लूँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बाक़ी तुम्हारी राह बताए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "सुन लिया है, भोलेनाथ, तुमने मुझे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

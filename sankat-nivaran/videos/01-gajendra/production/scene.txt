@@ -1,0 +1,113 @@
+# 🪷 SCENE SHEET (round 1: the person) | कोई नहीं है साथ, प्रभु तुम आ जाओ | Sankat Nivaran 01 (Gajendra)
+Song: 01-gajendra | Sankat Nivaran · संकट निवारण | 16:9 1080p
+
+Made by convert_scenes.py from the gold standard `videos/01-gajendra/song-scene-prompts.md` (read-only).
+Image prompts are word for word. Changed only: camera moves (no push-in, no glide, no zoom or pan), and each
+scene has 4 camera beats (wide, medium, close detail, another angle) as the gold standard asks: "Long scenes
+need 3 or 4 clips; use a new angle". Quiet, dignified sadness is allowed; no crying; the video ends in peace.
+
+> **MASTER STYLE:** Two styles, named at the start of every prompt: hand-painted Indian miniature illustration for Vishnu, Gajendra and the story; photorealistic Indian documentary film still for Hari's home. Calm, natural motion, 16:9, the same faces in every shot.
+>
+> **CHARACTER LOCK:** Hari (an ordinary 62-year-old Indian man, thin grey hair combed back, short grey moustache, gentle tired eyes, light brown skin with natural wrinkles, faded cream cotton shirt, brown sleeveless sweater, dark trousers, old steel wristwatch); Vishnu (calm blue skin, four arms holding conch, discus, mace and lotus, yellow silk, simple gold crown, kind half-smile); Gajendra (the elephant king, Indian miniature style).
+>
+> **NEGATIVE:** text, logo, watermark, plastic skin, extra fingers, glowing particles, neon, wounds, crying, tears, loud crying, zoom, pan, push-in, pull-back, gore
+
+## SCENE 1 — Opening line and spoken question (0:00 to 0:20)
+**Section:** Intro
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Very close on an elephant king's wet, tired eye above dark water, one small golden reflection in it. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The eye slowly opens and looks up; ripples pass below. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the golden reflection trembling in the eye -> Another angle as the line ends, camera still
+**ANIMATION:** The eye slowly opens and looks up; ripples pass below
+
+---
+
+## SCENE 2 — Chorus (0:20 to 0:48)
+**Section:** Chorus 1
+**Style:** documentary still (Hari)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. Hari sits alone at a kitchen table at dusk beside a silent phone, one empty chair opposite. Hari is an ordinary 62-year-old Indian man, thin grey hair combed back, short grey moustache, gentle tired eyes, light brown skin with natural wrinkles, faded cream cotton shirt, brown sleeveless sweater, dark trousers, old steel wristwatch. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: He looks at the phone, then at the empty chair. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: his thumb resting on the dark phone -> Another angle as the line ends, camera still
+**ANIMATION:** He looks at the phone, then at the empty chair
+
+---
+
+## SCENE 3 — Verse 1 (0:48 to 1:20)
+**Section:** Verse 1
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A herd of elephants walks away along a misty shore, one elephant left behind in the lake. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The herd moves slowly out of frame; the lone elephant stays. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: footprints filling with water -> Another angle as the line ends, camera still
+**ANIMATION:** The herd moves slowly out of frame; the lone elephant stays
+
+---
+
+## SCENE 4 — Chorus (1:20 to 1:48)
+**Section:** Chorus 2
+**Style:** documentary still (Hari)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. Hari stands at a window in evening light, his faint reflection beside him. Hari is an ordinary 62-year-old Indian man, thin grey hair combed back, short grey moustache, gentle tired eyes, light brown skin with natural wrinkles, faded cream cotton shirt, brown sleeveless sweater, dark trousers, old steel wristwatch. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: He breathes out and lowers his eyes. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: rain drops sliding down the glass -> Another angle as the line ends, camera still
+**ANIMATION:** He breathes out and lowers his eyes
+
+---
+
+## SCENE 5 — Verse 2 (1:48 to 2:20)
+**Section:** Verse 2
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A trembling elephant trunk lifts one fresh pink lotus above dark water. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The trunk rises slowly, water falling from it. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: one drop hanging from a petal -> Another angle as the line ends, camera still
+**ANIMATION:** The trunk rises slowly, water falling from it
+
+---
+
+## SCENE 6 — Break line (2:20 to 2:30)
+**Section:** Bridge
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. One lotus held up against a huge empty indigo sky, nothing else in view. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Almost still; only the petals move. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the empty sky, one star appearing -> Another angle as the line ends, camera still
+**ANIMATION:** Almost still; only the petals move
+
+---
+
+## SCENE 7 — Verse 3 and instrumental (2:30 to 3:16)
+**Section:** Verse 3
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. The lake becomes perfectly still, the elephant's eyes closed in prayer. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Ripples fade until the water is a mirror. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the lotus reflected in still water -> Another angle as the line ends, camera still
+**ANIMATION:** Ripples fade until the water is a mirror
+
+---
+
+## SCENE 8 — Verse 4 (3:16 to 3:50)
+**Section:** Verse 4
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A warm golden light appears far away over the lake, the shape of great wings inside it. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The light grows slowly and touches the water. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: golden light moving across the elephant's forehead -> Another angle as the line ends, camera still
+**ANIMATION:** The light grows slowly and touches the water
+
+---
+
+## SCENE 9 — Final chorus (3:50 to 4:25)
+**Section:** Chorus 3
+**Style:** documentary still (Hari)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. Hari opens his front door in morning light; an old friend stands there with two steel cups. Hari is an ordinary 62-year-old Indian man, thin grey hair combed back, short grey moustache, gentle tired eyes, light brown skin with natural wrinkles, faded cream cotton shirt, brown sleeveless sweater, dark trousers, old steel wristwatch. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The friend smiles, Hari steps aside to let him in. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: two steel cups placed side by side, steam rising -> Another angle as the line ends, camera still
+**ANIMATION:** The friend smiles, Hari steps aside to let him in
+
+---
+
+## SCENE 10 — Chant and closing line (4:25 to 5:00)
+**Section:** Outro
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. One lotus floating on calm morning water, soft sunrise. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The lotus drifts slowly towards us. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: sunlight reaching the centre of the flower -> Another angle as the line ends, camera still
+**ANIMATION:** The lotus drifts slowly towards us
+
+---

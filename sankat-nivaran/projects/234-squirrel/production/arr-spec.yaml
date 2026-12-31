@@ -1,0 +1,50 @@
+# ARR-SPEC (mc-workflow format). Made by `python -m pipeline scaffold` from projects/234-squirrel/music/song-single.md.
+# Bars are set from the chosen take, never guessed.
+title: "मन ये भारी, राम जी, थाम लेना"
+topic: "234"
+problem: "मेरा योगदान बहुत छोटा है?"
+mantra: "श्रीरामाय नमः"
+channel: "Sankat Nivaran · संकट निवारण"
+bpm: 68
+meter: "4/4, slow and steady"
+key: null
+lead_voice: "One mature Indian male devotional singer, warm, deep, natural and close"
+instruments: "Tanpura, bansuri, soft tabla, santoor, light manjira"
+loudness_target: "-14 LUFS"
+true_peak_limit: "-1.0 dBTP"
+vocal_over_music_db: "+1 dB or more (audit), +3 to +6 dB aimed"
+length: "5:00 (played three times = about 15:00)"
+structure:
+  - section: "Intro"
+    bars: null
+    texture: "solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear"
+  - section: "Chorus 1"
+    bars: null
+  - section: "Verse 1"
+    bars: null
+    texture: "solo voice, light tabla"
+  - section: "Chorus 2"
+    bars: null
+  - section: "Verse 2"
+    bars: null
+    texture: "bansuri between lines"
+  - section: "Bridge"
+    bars: null
+    texture: "line 1 SPOKEN, not sung: music almost stops"
+  - section: "Verse 3"
+    bars: null
+    texture: "very soft"
+  - section: "Instrumental"
+    bars: null
+    texture: "short bansuri and santoor"
+  - section: "Verse 4"
+    bars: null
+    texture: "warm, small chorus joins"
+  - section: "Chorus 3"
+    bars: null
+  - section: "Outro"
+    bars: null
+    texture: "the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade"
+rules:
+  - "no riser, bass drop or cliffhanger inside a mantra (brand-guidelines.md section 3)"
+  - "one voice or one clean unison at a time"

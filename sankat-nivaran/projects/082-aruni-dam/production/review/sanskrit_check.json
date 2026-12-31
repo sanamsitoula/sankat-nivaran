@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: एक शिष्य रात भर खेत में लेटा क्यों रहा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीगुरुभ्यो नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "काम छोटा है, पर टिकना मुश्किल?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस अटकी, गुरुदेव, धैर्य देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोज़ नई इक राह पकड़ता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दो ही कदम पर मन है उखड़ता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बहते हुए उस जल के आगे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक था बालक, जो न सरकता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस अटकी, गुरुदेव, धैर्य देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ पकड़कर चलना सिखाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भूल हुई तो फिर समझाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ज्ञान का दीपक तुमसे जला है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सिर ये हमारा तुमने उठाया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक शिष्य रात भर खेत में लेटा क्यों रहा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोज़ नई इक राह पकड़ता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दो ही कदम पर मन है उखड़ता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बहते हुए उस जल के आगे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक था बालक, जो न सरकता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही पन्ना आज पढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भूल हुई तो फिर से गढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "अंक से मेरा मोल न होगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सीख लिया तो आगे बढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "साँस शांत है, गुरुदेव, धैर्य आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीगुरुभ्यो नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+# 🪷 SCENE SHEET (rounds 2 and 3: the story, the prayer) | साँस अटकी, गुरुदेव, धैर्य देना | Sankat Nivaran 082
+Song: 082-aruni-dam | Sankat Nivaran · संकट निवारण | 16:9 1080p
+
+Made by `python -m pipeline scaffold` from the gold standard projects/082-aruni-dam/video/song-scene-prompts.md (read-only). Image prompts are word
+for word. Changed only: camera moves (no push-in, glide, zoom or pan) and 4 camera beats per scene. Quiet, dignified
+sadness is allowed; no crying; the video ends in peace.
+
+> **MASTER STYLE:** Two styles, named at the start of every prompt: hand-painted Indian miniature illustration for deities and the story; photorealistic Indian documentary film still for the person's life. Calm, natural motion, 16:9, the same faces in every shot.
+>
+> **CHARACTER LOCK:** The person; गुरु (faces as in reference/character_prompts.md)
+>
+> **NEGATIVE:** text, logo, watermark, plastic skin, extra fingers, glowing particles, neon, wounds, crying, tears, loud crying, zoom, pan, push-in, pull-back, gore
+
+## SCENE 5 — Round 2 (5:00 to 6:20)
+**Section:** Intro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. Rainwater breaking a field bank. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Cloth and leaves move in a light wind. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Cloth and leaves move in a light wind
+
+---
+
+## SCENE 6 — Round 2 (6:20 to 7:40)
+**Section:** Chorus 2 (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A boy lying across the gap at night. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: One small gesture. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** One small gesture
+
+---
+
+## SCENE 7 — Round 2 (7:40 to 9:00)
+**Section:** Interlude (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A teacher calling across fields at dawn. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Warm light arrives slowly. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Warm light arrives slowly
+
+---
+
+## SCENE 8 — Round 2 (9:00 to 10:00)
+**Section:** Outro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. A teacher calling across fields at dawn, seen from far away, quiet landscape. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Only clouds and water move. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Only clouds and water move
+
+---
+
+## SCENE 9 — Round 3 (10:00 to 11:20)
+**Section:** Intro (repeat)
+**Style:** Indian miniature (deity and story)
+**IMAGE + VIDEO PROMPT:**
+Hand-painted Indian miniature illustration, soft watercolour paper texture, traditional features and ornaments, restrained gold, deep indigo and earth colours. गुरु in a simple shrine with one lamp. an elderly sage with a white beard, saffron cloth, seated under a banyan tree. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: The flame moves. Everything else is still. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** The flame moves. Everything else is still
+
+---
+
+## SCENE 10 — Round 3 (11:20 to 12:40)
+**Section:** Chorus 2 (repeat)
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. An ordinary Indian family sitting together and singing softly near a lamp. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: They sway very slightly. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** They sway very slightly
+
+---
+
+## SCENE 11 — Round 3 (12:40 to 14:00)
+**Section:** Interlude (repeat)
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. 21-year-old man with headphones and a laptop, Indian, folded hands, eyes closed, peaceful. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Slow breathing. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera almost still -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Slow breathing
+
+---
+
+## SCENE 12 — Round 3 (14:00 to 15:00)
+**Section:** Outro (repeat)
+**Style:** documentary still (person)
+**IMAGE + VIDEO PROMPT:**
+Photorealistic Indian documentary film still, natural skin, lived-in Indian home, window light and lamps, muted earth tones. One small lamp on dark water before sunrise. 16:9. No text, no logo, no watermark, no plastic skin, no extra fingers, no glowing particles, no neon, no wounds. Motion: Tiny ripples. Light grows slowly. Calm, natural speed. Keep the same face, clothes and place. No talking, no flashing, no text.
+**CAMERA:** Wide view, camera still; the movement comes from the scene itself -> Medium view of the same moment, from a new angle -> Close detail: the main object of this scene, very close -> Another angle as the line ends, camera still
+**ANIMATION:** Tiny ripples. Light grows slowly
+
+---

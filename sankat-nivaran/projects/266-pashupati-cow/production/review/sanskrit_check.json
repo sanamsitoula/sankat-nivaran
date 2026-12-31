@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: एक गाय रोज़ उसी टीले पर दूध क्यों गिराती थी?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ पशुपतये नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मेरी बात पर कोई यक़ीन नहीं करता?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "हूँ अकेला, पशुपतिनाथ, पास आना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोज़ कहूँ मैं, कोई न माने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बात ये मेरी कौन है जाने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गाय ने जैसे राह दिखाई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मिट्टी में निकले सच के ख़ज़ाने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "हूँ अकेला, पशुपतिनाथ, पास आना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बागमती के तट पे बसेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हर जीव का है तू ही तो डेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोल न पाएँ, उनकी भी सुनना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन में हमारे कर दे सवेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक गाय रोज़ उसी टीले पर दूध क्यों गिराती थी?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोज़ कहूँ मैं, कोई न माने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बात ये मेरी कौन है जाने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "गाय ने जैसे राह दिखाई",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मिट्टी में निकले सच के ख़ज़ाने",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेरे पहाड़ों की ये हवाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा धीमे से गाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "घर से मैं चाहे दूर रहूँ पर",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप ये मिलके रोज़ जलाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "अब अकेला मैं नहीं, पशुपतिनाथ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पशुपतये नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

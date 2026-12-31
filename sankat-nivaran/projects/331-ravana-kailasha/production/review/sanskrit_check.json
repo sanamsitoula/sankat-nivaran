@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: रावण ने कैलाश क्यों उठाया, और उसका हाथ कैसे दबा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ नमः शिवाय",
+    "pace about 1.9 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "जल्दी सफल होकर अकड़ आ गई?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, भोलेनाथ, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ऊँचा चढ़ा तो नाम ही भूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्वत उठाने हाथ ये फूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही अँगूठा भारी पड़ा था",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोया तो मन का खुल गया झूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह धुँधली, भोलेनाथ, दीप देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भोले तुम हो, सबके सहारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "डूबते को तुमने किनारे उतारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप जलाकर बैठे हैं हम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सुन लो प्रभु, हम भी तुम्हारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रावण ने कैलाश क्यों उठाया, और उसका हाथ कैसे दबा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ऊँचा चढ़ा तो नाम ही भूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्वत उठाने हाथ ये फूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही अँगूठा भारी पड़ा था",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रोया तो मन का खुल गया झूला",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रश्न रहे, पर मन न रुलाए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हर इक कथा में दीप दिखाए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जितना समझा, उतना ही जी लूँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बाक़ी तुम्हारी राह बताए",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "राह दिखी है, भोलेनाथ, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

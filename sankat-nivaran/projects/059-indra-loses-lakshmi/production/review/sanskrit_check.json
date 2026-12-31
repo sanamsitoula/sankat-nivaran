@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: एक फूलों की माला से देवराज का वैभव कैसे चला गया?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ महालक्ष्म्यै नमः",
+    "pace about 2.3 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "जो मिला, उसकी क़द्र नहीं की?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, लक्ष्मी माँ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ में था तो बोझ लगा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आज नहीं तो रोज़ जगा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माला गिरी थी, भाग्य भी रूठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "फिर से बुनूँगा जो है फटा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, लक्ष्मी माँ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "कमल पे बैठी शुभ की माता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मेहनत का फल मान दिलाता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बाँट सकें हम, इतना देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "लोभ न छीने घर का नाता",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक फूलों की माला से देवराज का वैभव कैसे चला गया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "हाथ में था तो बोझ लगा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आज नहीं तो रोज़ जगा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माला गिरी थी, भाग्य भी रूठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "फिर से बुनूँगा जो है फटा वो",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "आज नहीं तो कल भी करूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ईमान अपना साथ रखूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पूछ के लूँगा राय किसी से",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "चुप ही अकेले अब न डरूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, लक्ष्मी माँ, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ महालक्ष्म्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

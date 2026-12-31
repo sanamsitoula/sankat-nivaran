@@ -1,0 +1,118 @@
+🪷 हूँ अकेला, कान्हा, पास आना | Sankat Nivaran 332: मुकुट में मोरपंख
+
+Core Direction
+
+Problem: सादगी में भी सुंदर लग सकते हैं?
+Mantra: ॐ नमो भगवते वासुदेवाय
+Story: मुकुट में मोरपंख
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/332-peacock-feather/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ नमो भगवते वासुदेवाय. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ नमो भगवते वासुदेवाय = om na-mo bha-ga-va-te vaa-su-de-vaa-ya.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ नमो भगवते वासुदेवाय
+
+सादगी में भी सुंदर लग सकते हैं?
+
+[Chorus 1]
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+हूँ अकेला, कान्हा, पास आना
+
+[Verse 1]
+हीरे न मोती, एक ही कलियाँ
+फिर भी महकतीं मन की ये गलियाँ
+पंख किसी ने प्यार से छोड़ा
+मुकुट में सजतीं वन की ही डलियाँ
+
+[Chorus 2]
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+हूँ अकेला, कान्हा, पास आना
+
+[Verse 2]
+रथ की लगामें हाथ सँभाले
+राह दिखाए, प्रश्न न टाले
+शोर बहुत है मन के रण में
+धीमे से बोलो, मुरली वाले
+
+[Bridge]
+सोने के मुकुट में कृष्ण पक्षी का गिरा हुआ पंख क्यों लगाते हैं?
+
+[Verse 3]
+हीरे न मोती, एक ही कलियाँ
+फिर भी महकतीं मन की ये गलियाँ
+पंख किसी ने प्यार से छोड़ा
+मुकुट में सजतीं वन की ही डलियाँ
+
+[Instrumental]
+
+[Verse 4]
+कथा पुरानी, बात नई है
+मन की गली में रात नई है
+सुनके मैं आज ऐसे चलूँगा
+जैसे कि कोई भोर नई है
+
+[Final Chorus]
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+अब अकेला मैं नहीं, कान्हा
+
+[Outro]
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+ॐ नमो भगवते वासुदेवाय
+
+ॐ नमो भगवते वासुदेवाय

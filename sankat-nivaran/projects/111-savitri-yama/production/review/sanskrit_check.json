@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: यमराज आगे चल रहे थे। सावित्री पीछे क्यों चलती रहीं?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ धर्मराजाय नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "जीवनसाथी बीमार है, हिम्मत कहाँ से लाऊँ?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, धर्मराज, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "साँस तुम्हारी गिनती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रात के संग संग जलती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक कदम भी पीछे न छूटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा जपती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "आँख नम है, धर्मराज, सुन तो लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धर्म के राजा, न्याय तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "समय ने सबको पार उतारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी मिला है, प्रेम से जी लें",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "इतना सिखा दो, यही सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "यमराज आगे चल रहे थे। सावित्री पीछे क्यों चलती रहीं?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "साँस तुम्हारी गिनती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रात के संग संग जलती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक कदम भी पीछे न छूटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा जपती रही मैं",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रूठे हुए को पास बुलाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भूल हुई जो, मान भी जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जहाँ न सुरक्षा, दूर भी जाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रेम में अपना मान बचाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "सुन लिया है, धर्मराज, तुमने मुझे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

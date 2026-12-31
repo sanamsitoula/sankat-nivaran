@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: शत्रु का भाई द्वार पर खड़ा था। राम ने किसकी सलाह नहीं मानी?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: श्रीरामाय नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "सही कहा, तो अपनों ने निकाल दिया?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, राम जी, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सच जो कहा तो द्वार है छूटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "अपना ही धागा हाथ से टूटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक दफ़ा जो शरण में आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम का उससे प्यार न रूठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, राम जी, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम तुम्हारा नाम सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "काँटों में भी पंथ सँवारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धीरज दे दो, सच पर चलें हम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन में रहे बस वास तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "शत्रु का भाई द्वार पर खड़ा था। राम ने किसकी सलाह नहीं मानी?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सच जो कहा तो द्वार है छूटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "अपना ही धागा हाथ से टूटा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक दफ़ा जो शरण में आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राम का उससे प्यार न रूठा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सागर बड़ा है, नाम सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही कंकड़, एक किनारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी मेरे हिस्से में आया",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन से करूँगा काम वो सारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, राम जी, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "श्रीरामाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

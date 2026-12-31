@@ -1,0 +1,113 @@
+🪷 कोई नहीं है साथ, प्रभु तुम आ जाओ | Sankat Nivaran 01: गजेंद्र की पुकार
+
+Core Direction
+
+Problem: loneliness, "nobody is with me"
+Mantra: नारायणाखिलगुरो भगवन्नमस्ते (Bhagavata Purana 8.3) · ॐ नमो नारायणाय
+Story: Gajendra Moksha
+Genre: slow Hindi-Sanskrit bhajan, new original melody, tanpura, bansuri, soft tabla, santoor, light manjira; one mature male voice; begins alone and pleading, ends peaceful
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a low, comfortable male key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: copied from the gold standard videos/01-gajendra/song-single.md (read-only). Sung words are word for word.
+Changed only for the Gokul pipeline: directions moved out of the [brackets] into the ARRANGEMENT MAP, and the vocal-
+clarity lines of the Gokul rules added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT lines: नारायणाखिलगुरो भगवन्नमस्ते and ॐ नमो नारायणाय. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi: साथ is "saath", not "saa-tha".
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+नारायणाखिलगुरो = naa-raa-ya-naa-khi-la-gu-ro, one joined word, no pause inside. Curl the tongue for ण.
+भगवन्नमस्ते = bha-ga-van-na-mas-te, double n, never "bhagavaan".
+ॐ नमो नारायणाय = om na-mo naa-raa-ya-naa-ya. Sound the final "ya".
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi-Sanskrit bhajan, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+VOCAL CLARITY (Gokul rules): lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once. Line 1 sung slowly; line 2 SPOKEN softly and clearly, not sung.
+- Chorus 1 and Chorus 2: the same two Sanskrit lines, then the Hindi plea.
+- Verse 1: solo voice, light tabla.
+- Verse 2: bansuri between lines.
+- Bridge: music almost stops, solo voice.
+- Verse 3: very soft.
+- Instrumental: short bansuri and santoor.
+- Verse 4: warm, a small chorus joins.
+- Final Chorus: small family chorus.
+- Outro: lines 1-4 are the chant, steady, voice and small chorus together in one clean unison; line 5 solo voice and tanpura, gentle fade.
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+नारायणाखिलगुरो भगवन्नमस्ते
+जब कोई न सुने, तब कौन सुनेगा?
+
+[Chorus 1]
+नारायणाखिलगुरो भगवन्नमस्ते
+नारायणाखिलगुरो भगवन्नमस्ते
+कोई नहीं है साथ, प्रभु तुम आ जाओ
+
+[Verse 1]
+गहरा है पानी, दूर किनारा
+थक गया मन, कोई न सहारा
+जो भी था अपना, लौट गया है
+अब तो प्रभु बस नाम तुम्हारा
+
+[Chorus 2]
+नारायणाखिलगुरो भगवन्नमस्ते
+नारायणाखिलगुरो भगवन्नमस्ते
+कोई नहीं है साथ, प्रभु तुम आ जाओ
+
+[Verse 2]
+बल का भरोसा जल में डूबा
+मान का मोती हाथ से छूटा
+एक कमल था काँपती सूँड़ में
+टूट गया सब, विश्वास न टूटा
+
+[Bridge]
+क्या पहुँचेगी मेरी पुकार?
+
+[Verse 3]
+ना कोई सौदा, ना कोई गहना
+बस इतना है तुमसे कहना
+लहरें उठें तो थामे रहना
+डर जब आए, पास ही रहना
+
+[Instrumental]
+
+[Verse 4]
+तुमने सुनी थी गज की पुकार
+गरुड़ से उतरे, किया उद्धार
+आज भी द्वार पे दीप जला है
+मेरी भी सुन लो, पालनहार
+
+[Final Chorus]
+नारायणाखिलगुरो भगवन्नमस्ते
+नारायणाखिलगुरो भगवन्नमस्ते
+तुम हो मेरे साथ, प्रभु तुम हो मेरे साथ
+
+[Outro]
+ॐ नमो नारायणाय
+ॐ नमो नारायणाय
+ॐ नमो नारायणाय
+ॐ नमो नारायणाय
+नारायणाखिलगुरो भगवन्नमस्ते

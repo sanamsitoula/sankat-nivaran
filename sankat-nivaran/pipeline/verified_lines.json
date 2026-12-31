@@ -1,0 +1,9 @@
+{
+ "note": "Sanskrit lines whose spelling was checked against two printed editions. Being listed means the spelling matches; it does not certify the singing. Lines in the table of sanskrit_pronunciation.md section 5 are read from there automatically.",
+ "lines": [
+  {"text": "यदा यदा हि धर्मस्य ग्लानिर्भवति भारत", "source": "Bhagavad Gita 4.7", "checked": "holy-bhagavad-gita.org and vivekavani.com, 2026-12-31"},
+  {"text": "अभ्युत्थानमधर्मस्य तदात्मानं सृजाम्यहम्", "source": "Bhagavad Gita 4.7", "checked": "holy-bhagavad-gita.org and vivekavani.com, 2026-12-31"},
+  {"text": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्", "source": "Bhagavad Gita 4.8", "checked": "holy-bhagavad-gita.org and vivekavani.com, 2026-12-31"},
+  {"text": "धर्मसंस्थापनार्थाय सम्भवामि युगे युगे", "source": "Bhagavad Gita 4.8", "checked": "holy-bhagavad-gita.org and vivekavani.com, 2026-12-31"}
+ ]
+}

@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: राक्षसी को भाई ने मारने भेजा था। वह बचाने क्यों लगी?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ पार्वत्यै नमः",
+    "pace about 2.2 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "अलग समाज में प्यार हुआ?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन ये भारी, गौरी माँ, थाम लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोली है न्यारी, रीत है न्यारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "फिर भी तो अपनी एक सवारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वन की वो बेटी, प्यार में सच्ची",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ ने भी उसकी नज़र उतारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन ये भारी, गौरी माँ, थाम लेना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पर्वत की बेटी, धीरज की रानी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "तप ने तुम्हारी लिख दी कहानी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "घर में हमारे प्रेम बसाना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मीठी रहे सबकी ही वाणी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "राक्षसी को भाई ने मारने भेजा था। वह बचाने क्यों लगी?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बोली है न्यारी, रीत है न्यारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "फिर भी तो अपनी एक सवारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "वन की वो बेटी, प्यार में सच्ची",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "माँ ने भी उसकी नज़र उतारी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "कथा पुरानी, बात नई है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "मन की गली में रात नई है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सुनके मैं आज ऐसे चलूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जैसे कि कोई भोर नई है",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन है हल्का, गौरी माँ, साथ हो तुम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ पार्वत्यै नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

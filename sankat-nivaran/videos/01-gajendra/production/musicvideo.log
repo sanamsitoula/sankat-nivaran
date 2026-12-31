@@ -1,0 +1,2 @@
+2026-12-31T12:20:55+05:45	copy	Gokul-style production folder made from the gold standard videos/01-gajendra (read-only): lyrics.txt (33 sung lines identical), scene.txt (10 scenes) + scene_b.txt (14 scenes) by convert_scenes.py, look, arr-spec, references, choreography. Nothing generated.
+2026-12-31T13:01:42+05:45	move	moved from gokul-style/sankat01_gajendra to videos/01-gajendra/production (Sanam: production folder inside the topic folder). Song slug is now 01-gajendra.

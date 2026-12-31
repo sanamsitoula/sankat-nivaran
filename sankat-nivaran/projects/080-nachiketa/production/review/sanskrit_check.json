@@ -1,0 +1,199 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: मन में सवाल हैं, पर सब टाल देते हैं?",
+    "Hindi line longer than 8 words: एक बालक यमराज के द्वार पर तीन रात क्यों बैठा रहा?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ धर्मराजाय नमः",
+    "pace about 2.1 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मन में सवाल हैं, पर सब टाल देते हैं?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "हूँ अकेला, धर्मराज, पास आना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पूछूँ तो सब चुप हो जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बात बदलकर मुझे मनाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "यम के भी द्वारे बैठा था बालक",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उत्तर मिले बिन कैसे जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "हूँ अकेला, धर्मराज, पास आना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "धर्म के राजा, न्याय तुम्हारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "समय ने सबको पार उतारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जो भी मिला है, प्रेम से जी लें",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "इतना सिखा दो, यही सहारा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक बालक यमराज के द्वार पर तीन रात क्यों बैठा रहा?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "पूछूँ तो सब चुप हो जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बात बदलकर मुझे मनाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "यम के भी द्वारे बैठा था बालक",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "उत्तर मिले बिन कैसे जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "एक ही पन्ना आज पढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भूल हुई तो फिर से गढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "अंक से मेरा मोल न होगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सीख लिया तो आगे बढ़ूँगा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "अब अकेला मैं नहीं, धर्मराज",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ धर्मराजाय नमः",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

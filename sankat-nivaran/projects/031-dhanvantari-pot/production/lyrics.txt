@@ -1,0 +1,118 @@
+🪷 राह धुँधली, धन्वंतरि, दीप देना | Sankat Nivaran 031: धन्वंतरि और अमृत कलश
+
+Core Direction
+
+Problem: इलाज लंबा चल रहा है?
+Mantra: ॐ धन्वन्तरये नमः
+Story: धन्वंतरि और अमृत कलश
+Genre: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+Tempo: 68 BPM
+Key: not set in the gold standard; choose a comfortable key and write it here once the take is chosen
+Length: 5:00
+Full video: the same recording three times (about 15 minutes), new pictures each round (scene.txt, scene_b.txt)
+
+Source: made by `python -m pipeline scaffold` from the gold standard projects/031-dhanvantari-pot/music/song-single.md (read-only). Sung words are
+word for word. Changed only: directions moved out of the [brackets] into the ARRANGEMENT MAP, vocal-clarity lines
+added. Sanskrit spelling stays as in the Sankat pronunciation guide (Sanam, 2026-12-31).
+
+🎧 MUSIC MASTER PROMPT
+
+Create ONE complete devotional song, about 5 minutes, from the exact lyrics below. Singing starts in the first second.
+
+STRICT LYRICS RULE: Sing every line exactly as written, in the same order, the same number of times. Do not add, skip, change, translate, rephrase or repeat any word. No extra "Om", no humming, no ad-libs. If melody and words conflict, change the melody, never the words.
+
+PRONUNCIATION, MOST IMPORTANT:
+- Speak every syllable clearly, like a trained Indian Sanskrit reciter. No English accent. No slurring. No swallowed line endings.
+- SANSKRIT line: ॐ धन्वन्तरये नमः. Long vowels take two beats, short vowels one.
+- HINDI lines are all the others. Use natural, clear spoken Hindi.
+- Give clear breath to letters like ख, थ, ध and भ.
+
+SYLLABLE GUIDE, DO NOT SING THIS PART:
+ॐ धन्वन्तरये नमः = om dhan-van-ta-ra-ye na-mah.
+
+VOICE: One mature Indian male devotional singer, warm, deep, natural and close. Steady pitch, gentle emotion. One clear note for most syllables; small ornaments only on long vowels. Short breath after each line, never inside a word.
+
+MUSIC: Hindi bhajan with a Sanskrit mantra, slow, about 68 BPM, new original melody. Tanpura, bansuri, soft tabla, santoor, light manjira. Voice always clearly louder than instruments. Begins alone and pleading, ends peaceful.
+
+AVOID: autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words.
+
+VOCAL CLARITY: lead voice in front of the mix, dry and close, clearly louder than every instrument in every section; instruments soft under the singing, filling only the gaps between lines. Strictly ONE voice or one clean unison at a time: no overlapping lines. Unhurried, one word per beat in the Sanskrit lines.
+
+ARRANGEMENT MAP (directions only, NEVER sing these):
+- Intro: solo male voice, tanpura only, starts at once; line 2 SPOKEN, not sung: soft and clear
+- Verse 1: solo voice, light tabla
+- Verse 2: bansuri between lines
+- Bridge: line 1 SPOKEN, not sung: music almost stops
+- Verse 3: very soft
+- Instrumental: short bansuri and santoor
+- Verse 4: warm, small chorus joins
+- Final Chorus: small family chorus
+- Outro: the chant: steady, voice and small chorus together; line 9 onwards: solo voice and tanpura, gentle fade
+
+NEGATIVE PROMPT
+autotune, heavy echo, long vocal runs, fast singing, electronic beat, loud drums, large cinematic choir, robotic voice, English words, buried vocals, music louder than the voice, mumbled words, swallowed syllables, rushed vocals, slurred words, overlapping lyrics, two voices at once
+
+Words in [square brackets] are section labels, never words to sing. Sing ONLY the exact Hindi and Sanskrit lines below.
+
+🎼 FULL LYRICS
+
+[Intro]
+ॐ धन्वन्तरये नमः
+
+इलाज लंबा चल रहा है?
+
+[Chorus 1]
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+राह धुँधली, धन्वंतरि, दीप देना
+
+[Verse 1]
+गिनती के दिन हैं, लंबी हैं रातें
+दीवारें करतीं मुझसे ही बातें
+सागर से आया कलश जो आख़िर
+धीरज से मिलती हैं सौग़ातें
+
+[Chorus 2]
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+राह धुँधली, धन्वंतरि, दीप देना
+
+[Verse 2]
+कलश लिए तुम सागर से आए
+सेवा का सुंदर अर्थ सिखाए
+वैद्य के हाथों को स्थिर रखना
+मन ये हमारा हार न जाए
+
+[Bridge]
+इतने मंथन के बाद सबसे अंत में क्या निकला?
+
+[Verse 3]
+गिनती के दिन हैं, लंबी हैं रातें
+दीवारें करतीं मुझसे ही बातें
+सागर से आया कलश जो आख़िर
+धीरज से मिलती हैं सौग़ातें
+
+[Instrumental]
+
+[Verse 4]
+जिसने मुझे हर रात सँभाला
+उसको भी देना थोड़ा उजाला
+थक जो गए हैं हाथ सभी के
+मिलके उठाएँ फिर ये निवाला
+
+[Final Chorus]
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+राह दिखी है, धन्वंतरि, साथ हो तुम
+
+[Outro]
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+ॐ धन्वन्तरये नमः
+
+ॐ धन्वन्तरये नमः

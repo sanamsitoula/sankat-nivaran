@@ -1,0 +1,198 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    "Hindi line longer than 8 words: बिना बुलावे के सती अपने पिता के घर क्यों गईं?"
+  ],
+  "notes": [
+    "not in the verified list, a Sanskrit teacher must check it: ॐ नमः शिवाय",
+    "pace about 2.0 sung letters a second (slow mantra bhajans sit below 4)"
+  ],
+  "lines": [
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "मायके में पति का अपमान हुआ?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, भोलेनाथ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "घर था मेरा, दर भी था मेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा क्यों नहीं फेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बीच में दोनों के मैं ही टूटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जोड़ दो मेरा फिर से बसेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "थक गया मन, भोलेनाथ, छाँव देना",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भोले तुम हो, सबके सहारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "डूबते को तुमने किनारे उतारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "दीप जलाकर बैठे हैं हम",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "सुन लो प्रभु, हम भी तुम्हारे",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बिना बुलावे के सती अपने पिता के घर क्यों गईं?",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "घर था मेरा, दर भी था मेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "नाम तुम्हारा क्यों नहीं फेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "बीच में दोनों के मैं ही टूटी",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जोड़ दो मेरा फिर से बसेरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "रूठे हुए को पास बुलाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "भूल हुई जो, मान भी जाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "जहाँ न सुरक्षा, दूर भी जाऊँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "प्रेम में अपना मान बचाएँ",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "छाँव मिली है, भोलेनाथ, मन ये ठहरा",
+      "language": "Hindi",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    },
+    {
+      "text": "ॐ नमः शिवाय",
+      "language": "Sanskrit",
+      "verified": ""
+    }
+  ]
+}

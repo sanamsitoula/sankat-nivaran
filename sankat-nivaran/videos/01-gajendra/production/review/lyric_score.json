@@ -1,0 +1,56 @@
+{
+ "brief": "lyrics.txt",
+ "score": 7,
+ "checks": [
+  {
+   "rule": "1 clean lyric sheet",
+   "passed": true,
+   "detail": "33 sung lines"
+  },
+  {
+   "rule": "2 Devanagari only (Hindi/Nepali), kids-safe words",
+   "passed": true,
+   "detail": "ok"
+  },
+  {
+   "rule": "3 hook by 0:15",
+   "passed": true,
+   "detail": "first chorus is section 2, intro 2 lines"
+  },
+  {
+   "rule": "4 no worn 'कौन ...?' hook",
+   "passed": false,
+   "detail": "जब कोई न सुने, तब कौन सुनेगा?"
+  },
+  {
+   "rule": "5 lines not copied from other songs",
+   "passed": true,
+   "detail": "every line is new"
+  },
+  {
+   "rule": "6 opening unlike other songs",
+   "passed": true,
+   "detail": "unique opening"
+  },
+  {
+   "rule": "7 choruses evolve",
+   "passed": false,
+   "detail": "3 choruses, 2 different"
+  },
+  {
+   "rule": "8 singable pace",
+   "passed": false,
+   "detail": "~3.6 sung chars/s (aim 4.0-5.5)"
+  },
+  {
+   "rule": "9 story shape",
+   "passed": true,
+   "detail": "4 verses, bridge True, final chorus True"
+  },
+  {
+   "rule": "10 own musical identity",
+   "passed": true,
+   "detail": "68 bpm / not set in the gold standard; choose a low, comfortable male key and write it here once the take is chosen / slow hindi-sanskrit bhajan, new original melody, tanpura, ba"
+  }
+ ]
+}

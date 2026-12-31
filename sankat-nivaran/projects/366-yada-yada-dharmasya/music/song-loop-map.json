@@ -1,0 +1,87 @@
+{
+ "format": "calm",
+ "duration": 300,
+ "bridge": [],
+ "beats": [
+  {
+   "start": 0,
+   "end": 20,
+   "stage": "hook",
+   "line": "चारों ओर अन्याय दिखे, तो मन कैसे टिके?",
+   "opens": [
+    "main"
+   ],
+   "closes": []
+  },
+  {
+   "start": 20,
+   "end": 48,
+   "stage": "curiosity",
+   "line": "जब-जब धर्म घटे, तुम आते हो",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 48,
+   "end": 80,
+   "stage": "curiosity",
+   "line": "ख़बरों में धोखा, राहों में डर",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 80,
+   "end": 108,
+   "stage": "curiosity",
+   "line": "Refrain returns",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 108,
+   "end": 140,
+   "stage": "curiosity",
+   "line": "रण में खड़े अर्जुन ने पूछा",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 140,
+   "end": 152,
+   "stage": "rehook",
+   "line": "तो कृष्ण बार-बार क्यों आते हैं?",
+   "opens": [
+    "why"
+   ],
+   "closes": []
+  },
+  {
+   "start": 152,
+   "end": 196,
+   "stage": "payoff",
+   "line": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्",
+   "opens": [],
+   "closes": [
+    "why"
+   ]
+  },
+  {
+   "start": 196,
+   "end": 232,
+   "stage": "rehook",
+   "line": "मुझको भी अपना धर्म निभाना",
+   "opens": [],
+   "closes": []
+  },
+  {
+   "start": 232,
+   "end": 300,
+   "stage": "final",
+   "line": "तुम हो, तो डर क्या, युग-युग साथी",
+   "opens": [],
+   "closes": [
+    "main"
+   ]
+  }
+ ]
+}

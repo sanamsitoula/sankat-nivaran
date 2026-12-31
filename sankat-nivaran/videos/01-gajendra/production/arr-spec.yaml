@@ -1,0 +1,55 @@
+# ARR-SPEC for 01-gajendra (mc-workflow format, as in gokulkritan/kb37_suraj_aam_hanuman/arr-spec.yaml)
+# Source: gold standard videos/01-gajendra/song-single.md. Bars are set from the chosen take, never guessed.
+title: "कोई नहीं है साथ, प्रभु तुम आ जाओ"
+deity: "Vishnu (Narayana)"
+series: "Sankat Nivaran 365 topics"
+source_number: 1
+channel: "Sankat Nivaran · संकट निवारण"
+problem: "loneliness"
+genre: "Slow Hindi-Sanskrit bhajan, new original melody"
+bpm: 68
+meter: "4/4, slow and steady"
+key: null            # not in the gold standard: write it once the take is chosen
+lead_voice: "one mature Indian male devotional singer, warm, deep, close"
+instruments: "tanpura, bansuri, soft tabla, santoor, light manjira"
+loudness_target: "-14 LUFS"
+true_peak_limit: "-1.0 dBTP"
+vocal_over_music_db: "+1 dB or more (audit), +3 to +6 dB aimed"
+length: "5:00 (played three times = about 15:00)"
+energy_curve: "alone and pleading -> very soft -> warm -> family chorus -> peaceful chant"
+structure:
+  - section: "Intro"
+    bars: null
+    texture: "solo voice, tanpura only; line 2 spoken"
+  - section: "Chorus 1"
+    bars: null
+  - section: "Verse 1"
+    bars: null
+    texture: "solo voice, light tabla"
+  - section: "Chorus 2"
+    bars: null
+  - section: "Verse 2"
+    bars: null
+    texture: "bansuri between lines"
+  - section: "Bridge"
+    bars: null
+    drums: "NONE"
+    texture: "music almost stops, solo voice"
+  - section: "Verse 3"
+    bars: null
+    texture: "very soft"
+  - section: "Instrumental"
+    bars: null
+    texture: "short bansuri and santoor"
+  - section: "Verse 4"
+    bars: null
+    texture: "warm, small chorus joins"
+  - section: "Final Chorus"
+    bars: null
+    texture: "small family chorus"
+  - section: "Outro"
+    bars: null
+    texture: "chant in clean unison, then solo voice and tanpura, gentle fade"
+rules:
+  - "no riser, bass drop or cliffhanger inside a mantra (brand-guidelines.md section 3)"
+  - "one voice or one clean unison at a time"
